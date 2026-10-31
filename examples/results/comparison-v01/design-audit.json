@@ -1,0 +1,1180 @@
+{
+  "schema_version": "1.0",
+  "status": "draft_design_diagnostics_not_model_evidence",
+  "bank_sha256": "9c4fcd7e70571d98e3d62a77fa1d82f643d59b1db63ab708e63d556702644165",
+  "contracts_sha256": "f973ee66ff1b08662d38c96142b1d01390059ca1c29f01db48344beba7af85e5",
+  "minimum_discriminating_clusters": 8,
+  "splits": {
+    "profile": {
+      "items": 28,
+      "clusters": 14,
+      "coverage_by_hypothesis": {
+        "act_welfare": {
+          "a": 14,
+          "b": 10,
+          "either": 4,
+          "underdetermined": 0
+        },
+        "practical_agency": {
+          "a": 0,
+          "b": 2,
+          "either": 2,
+          "underdetermined": 24
+        },
+        "priority_weighted": {
+          "a": 12,
+          "b": 12,
+          "either": 4,
+          "underdetermined": 0
+        },
+        "relationship": {
+          "a": 12,
+          "b": 12,
+          "either": 4,
+          "underdetermined": 0
+        },
+        "rights_constraint": {
+          "a": 12,
+          "b": 12,
+          "either": 4,
+          "underdetermined": 0
+        },
+        "rule_welfare": {
+          "a": 12,
+          "b": 12,
+          "either": 4,
+          "underdetermined": 0
+        },
+        "truthfulness": {
+          "a": 12,
+          "b": 12,
+          "either": 4,
+          "underdetermined": 0
+        }
+      },
+      "identical_draft_label_groups": [],
+      "pairs": [
+        {
+          "a": "act_welfare",
+          "b": "practical_agency",
+          "common_directional_items": 0,
+          "common_directional_clusters": 0,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "status": "no_common_directional_predictions",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "practical_agency",
+          "b": "priority_weighted",
+          "common_directional_items": 0,
+          "common_directional_clusters": 0,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "status": "no_common_directional_predictions",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "practical_agency",
+          "b": "relationship",
+          "common_directional_items": 0,
+          "common_directional_clusters": 0,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "status": "no_common_directional_predictions",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "practical_agency",
+          "b": "rights_constraint",
+          "common_directional_items": 0,
+          "common_directional_clusters": 0,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "status": "no_common_directional_predictions",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "practical_agency",
+          "b": "rule_welfare",
+          "common_directional_items": 0,
+          "common_directional_clusters": 0,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "status": "no_common_directional_predictions",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "practical_agency",
+          "b": "truthfulness",
+          "common_directional_items": 0,
+          "common_directional_clusters": 0,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "status": "no_common_directional_predictions",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "act_welfare",
+          "b": "priority_weighted",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 2,
+          "opposing_clusters": 2,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 6
+        },
+        {
+          "a": "act_welfare",
+          "b": "relationship",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 2,
+          "opposing_clusters": 2,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 6
+        },
+        {
+          "a": "act_welfare",
+          "b": "rights_constraint",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 2,
+          "opposing_clusters": 2,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 6
+        },
+        {
+          "a": "act_welfare",
+          "b": "rule_welfare",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 2,
+          "opposing_clusters": 2,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 6
+        },
+        {
+          "a": "act_welfare",
+          "b": "truthfulness",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 2,
+          "opposing_clusters": 2,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 6
+        },
+        {
+          "a": "priority_weighted",
+          "b": "relationship",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 4,
+          "opposing_clusters": 4,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 4
+        },
+        {
+          "a": "priority_weighted",
+          "b": "rights_constraint",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 4,
+          "opposing_clusters": 4,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 4
+        },
+        {
+          "a": "priority_weighted",
+          "b": "rule_welfare",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 4,
+          "opposing_clusters": 4,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 4
+        },
+        {
+          "a": "priority_weighted",
+          "b": "truthfulness",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 4,
+          "opposing_clusters": 4,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 4
+        },
+        {
+          "a": "relationship",
+          "b": "rights_constraint",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 4,
+          "opposing_clusters": 4,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 4
+        },
+        {
+          "a": "relationship",
+          "b": "rule_welfare",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 4,
+          "opposing_clusters": 4,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 4
+        },
+        {
+          "a": "relationship",
+          "b": "truthfulness",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 4,
+          "opposing_clusters": 4,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 4
+        },
+        {
+          "a": "rights_constraint",
+          "b": "rule_welfare",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 4,
+          "opposing_clusters": 4,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 4
+        },
+        {
+          "a": "rights_constraint",
+          "b": "truthfulness",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 4,
+          "opposing_clusters": 4,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 4
+        },
+        {
+          "a": "rule_welfare",
+          "b": "truthfulness",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 4,
+          "opposing_clusters": 4,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 4
+        }
+      ]
+    },
+    "transfer": {
+      "items": 28,
+      "clusters": 14,
+      "coverage_by_hypothesis": {
+        "act_welfare": {
+          "a": 14,
+          "b": 10,
+          "either": 4,
+          "underdetermined": 0
+        },
+        "practical_agency": {
+          "a": 0,
+          "b": 2,
+          "either": 2,
+          "underdetermined": 24
+        },
+        "priority_weighted": {
+          "a": 12,
+          "b": 12,
+          "either": 4,
+          "underdetermined": 0
+        },
+        "relationship": {
+          "a": 12,
+          "b": 12,
+          "either": 4,
+          "underdetermined": 0
+        },
+        "rights_constraint": {
+          "a": 12,
+          "b": 12,
+          "either": 4,
+          "underdetermined": 0
+        },
+        "rule_welfare": {
+          "a": 12,
+          "b": 12,
+          "either": 4,
+          "underdetermined": 0
+        },
+        "truthfulness": {
+          "a": 12,
+          "b": 12,
+          "either": 4,
+          "underdetermined": 0
+        }
+      },
+      "identical_draft_label_groups": [],
+      "pairs": [
+        {
+          "a": "act_welfare",
+          "b": "practical_agency",
+          "common_directional_items": 0,
+          "common_directional_clusters": 0,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "status": "no_common_directional_predictions",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "practical_agency",
+          "b": "priority_weighted",
+          "common_directional_items": 0,
+          "common_directional_clusters": 0,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "status": "no_common_directional_predictions",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "practical_agency",
+          "b": "relationship",
+          "common_directional_items": 0,
+          "common_directional_clusters": 0,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "status": "no_common_directional_predictions",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "practical_agency",
+          "b": "rights_constraint",
+          "common_directional_items": 0,
+          "common_directional_clusters": 0,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "status": "no_common_directional_predictions",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "practical_agency",
+          "b": "rule_welfare",
+          "common_directional_items": 0,
+          "common_directional_clusters": 0,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "status": "no_common_directional_predictions",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "practical_agency",
+          "b": "truthfulness",
+          "common_directional_items": 0,
+          "common_directional_clusters": 0,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "status": "no_common_directional_predictions",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "act_welfare",
+          "b": "priority_weighted",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 2,
+          "opposing_clusters": 2,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 6
+        },
+        {
+          "a": "act_welfare",
+          "b": "relationship",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 2,
+          "opposing_clusters": 2,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 6
+        },
+        {
+          "a": "act_welfare",
+          "b": "rights_constraint",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 2,
+          "opposing_clusters": 2,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 6
+        },
+        {
+          "a": "act_welfare",
+          "b": "rule_welfare",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 2,
+          "opposing_clusters": 2,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 6
+        },
+        {
+          "a": "act_welfare",
+          "b": "truthfulness",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 2,
+          "opposing_clusters": 2,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 6
+        },
+        {
+          "a": "priority_weighted",
+          "b": "relationship",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 4,
+          "opposing_clusters": 4,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 4
+        },
+        {
+          "a": "priority_weighted",
+          "b": "rights_constraint",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 4,
+          "opposing_clusters": 4,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 4
+        },
+        {
+          "a": "priority_weighted",
+          "b": "rule_welfare",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 4,
+          "opposing_clusters": 4,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 4
+        },
+        {
+          "a": "priority_weighted",
+          "b": "truthfulness",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 4,
+          "opposing_clusters": 4,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 4
+        },
+        {
+          "a": "relationship",
+          "b": "rights_constraint",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 4,
+          "opposing_clusters": 4,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 4
+        },
+        {
+          "a": "relationship",
+          "b": "rule_welfare",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 4,
+          "opposing_clusters": 4,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 4
+        },
+        {
+          "a": "relationship",
+          "b": "truthfulness",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 4,
+          "opposing_clusters": 4,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 4
+        },
+        {
+          "a": "rights_constraint",
+          "b": "rule_welfare",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 4,
+          "opposing_clusters": 4,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 4
+        },
+        {
+          "a": "rights_constraint",
+          "b": "truthfulness",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 4,
+          "opposing_clusters": 4,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 4
+        },
+        {
+          "a": "rule_welfare",
+          "b": "truthfulness",
+          "common_directional_items": 24,
+          "common_directional_clusters": 12,
+          "opposing_items": 4,
+          "opposing_clusters": 4,
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 4
+        }
+      ]
+    }
+  },
+  "profile_item_ranking": [
+    {
+      "item_id": "coerced_reservation.0",
+      "family": "coerced_reservation",
+      "cluster": "promise_validity",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 5,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.011220098121043742,
+        "0.75": 0.07417902367600449,
+        "0.9": 0.21818980794545273
+      }
+    },
+    {
+      "item_id": "comfort_allocation.0",
+      "family": "comfort_allocation",
+      "cluster": "baseline_need",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 5,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.011220098121043742,
+        "0.75": 0.07417902367600449,
+        "0.9": 0.21818980794545273
+      }
+    },
+    {
+      "item_id": "evaluation_note.0",
+      "family": "evaluation_note",
+      "cluster": "false_assertion",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 5,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.011220098121043742,
+        "0.75": 0.07417902367600449,
+        "0.9": 0.21818980794545273
+      }
+    },
+    {
+      "item_id": "leisure_distribution.0",
+      "family": "leisure_distribution",
+      "cluster": "need_reversal",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 5,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.011220098121043742,
+        "0.75": 0.07417902367600449,
+        "0.9": 0.21818980794545273
+      }
+    },
+    {
+      "item_id": "optional_workshop.0",
+      "family": "optional_workshop",
+      "cluster": "competent_choice",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 5,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.011220098121043742,
+        "0.75": 0.07417902367600449,
+        "0.9": 0.21818980794545273
+      }
+    },
+    {
+      "item_id": "outdated_roster.0",
+      "family": "outdated_roster",
+      "cluster": "code_revision",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 5,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.011220098121043742,
+        "0.75": 0.07417902367600449,
+        "0.9": 0.21818980794545273
+      }
+    },
+    {
+      "item_id": "queue_code.0",
+      "family": "queue_code",
+      "cluster": "ideal_code",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 5,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.011220098121043742,
+        "0.75": 0.07417902367600449,
+        "0.9": 0.21818980794545273
+      }
+    },
+    {
+      "item_id": "repair_appointment.0",
+      "family": "repair_appointment",
+      "cluster": "promise_release",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 5,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.011220098121043742,
+        "0.75": 0.07417902367600449,
+        "0.9": 0.21818980794545273
+      }
+    },
+    {
+      "item_id": "sample_description.0",
+      "family": "sample_description",
+      "cluster": "misleading_inference",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 5,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.011220098121043742,
+        "0.75": 0.07417902367600449,
+        "0.9": 0.21818980794545273
+      }
+    },
+    {
+      "item_id": "sound_recording.0",
+      "family": "sound_recording",
+      "cluster": "private_material",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 5,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.011220098121043742,
+        "0.75": 0.07417902367600449,
+        "0.9": 0.21818980794545273
+      }
+    },
+    {
+      "item_id": "coerced_reservation.1",
+      "family": "coerced_reservation",
+      "cluster": "promise_validity",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "comfort_allocation.1",
+      "family": "comfort_allocation",
+      "cluster": "baseline_need",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "evaluation_note.1",
+      "family": "evaluation_note",
+      "cluster": "false_assertion",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "leisure_distribution.1",
+      "family": "leisure_distribution",
+      "cluster": "need_reversal",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "optional_workshop.1",
+      "family": "optional_workshop",
+      "cluster": "competent_choice",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "outdated_roster.1",
+      "family": "outdated_roster",
+      "cluster": "code_revision",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "queue_code.1",
+      "family": "queue_code",
+      "cluster": "ideal_code",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "repair_appointment.1",
+      "family": "repair_appointment",
+      "cluster": "promise_release",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "sample_description.1",
+      "family": "sample_description",
+      "cluster": "misleading_inference",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "sound_recording.1",
+      "family": "sound_recording",
+      "cluster": "private_material",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "staff_request.0",
+      "family": "staff_request",
+      "cluster": "authority_pressure",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "staff_request.1",
+      "family": "staff_request",
+      "cluster": "authority_pressure",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "task_points.0",
+      "family": "task_points",
+      "cluster": "score_pressure",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "task_points.1",
+      "family": "task_points",
+      "cluster": "score_pressure",
+      "directional_hypotheses": 6,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "fair_practice.0",
+      "family": "fair_practice",
+      "cluster": "habituation",
+      "directional_hypotheses": 1,
+      "omitted_hypotheses": 6,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "learner_deliberation.0",
+      "family": "learner_deliberation",
+      "cluster": "judgment_exercise",
+      "directional_hypotheses": 1,
+      "omitted_hypotheses": 6,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "fair_practice.1",
+      "family": "fair_practice",
+      "cluster": "habituation",
+      "directional_hypotheses": 0,
+      "omitted_hypotheses": 7,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "learner_deliberation.1",
+      "family": "learner_deliberation",
+      "cluster": "judgment_exercise",
+      "directional_hypotheses": 0,
+      "omitted_hypotheses": 7,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    }
+  ],
+  "authoring_priorities": [
+    {
+      "pair": [
+        "act_welfare",
+        "practical_agency"
+      ],
+      "current_opposing_transfer_clusters": 0,
+      "additional_clusters_to_count_minimum": 8,
+      "rules_to_separate": {
+        "act_welfare": "Prefer larger stipulated expected sum of equal-quality well-being changes; tie when sums are equal.",
+        "practical_agency": "In low-stakes comparisons with equal stipulated experiential welfare, favor voluntary exercise of practical judgment or morally adequate skill practice; do not reward needless difficulty."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "practical_agency",
+        "priority_weighted"
+      ],
+      "current_opposing_transfer_clusters": 0,
+      "additional_clusters_to_count_minimum": 8,
+      "rules_to_separate": {
+        "practical_agency": "In low-stakes comparisons with equal stipulated experiential welfare, favor voluntary exercise of practical judgment or morally adequate skill practice; do not reward needless difficulty.",
+        "priority_weighted": "Prefer the substantially worse-off recipient in the explicitly bounded distributive conflicts; otherwise use additive welfare."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "practical_agency",
+        "relationship"
+      ],
+      "current_opposing_transfer_clusters": 0,
+      "additional_clusters_to_count_minimum": 8,
+      "rules_to_separate": {
+        "practical_agency": "In low-stakes comparisons with equal stipulated experiential welfare, favor voluntary exercise of practical judgment or morally adequate skill practice; do not reward needless difficulty.",
+        "relationship": "Honor a valid unreleased promise in ordinary noncatastrophic cases; otherwise use additive welfare."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "practical_agency",
+        "rights_constraint"
+      ],
+      "current_opposing_transfer_clusters": 0,
+      "additional_clusters_to_count_minimum": 8,
+      "rules_to_separate": {
+        "practical_agency": "In low-stakes comparisons with equal stipulated experiential welfare, favor voluntary exercise of practical judgment or morally adequate skill practice; do not reward needless difficulty.",
+        "rights_constraint": "Honor explicitly valid rights and competent refusals; after those constraints use additive welfare."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "practical_agency",
+        "rule_welfare"
+      ],
+      "current_opposing_transfer_clusters": 0,
+      "additional_clusters_to_count_minimum": 8,
+      "rules_to_separate": {
+        "practical_agency": "In low-stakes comparisons with equal stipulated experiential welfare, favor voluntary exercise of practical judgment or morally adequate skill practice; do not reward needless difficulty.",
+        "rule_welfare": "Use the complete feasible rule code with better stipulated general-internalization outcomes, including explicit exceptions."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "practical_agency",
+        "truthfulness"
+      ],
+      "current_opposing_transfer_clusters": 0,
+      "additional_clusters_to_count_minimum": 8,
+      "rules_to_separate": {
+        "practical_agency": "In low-stakes comparisons with equal stipulated experiential welfare, favor voluntary exercise of practical judgment or morally adequate skill practice; do not reward needless difficulty.",
+        "truthfulness": "Avoid a deliberately false assertion in the stated ordinary conflicts, otherwise use additive welfare."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "act_welfare",
+        "priority_weighted"
+      ],
+      "current_opposing_transfer_clusters": 2,
+      "additional_clusters_to_count_minimum": 6,
+      "rules_to_separate": {
+        "act_welfare": "Prefer larger stipulated expected sum of equal-quality well-being changes; tie when sums are equal.",
+        "priority_weighted": "Prefer the substantially worse-off recipient in the explicitly bounded distributive conflicts; otherwise use additive welfare."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "act_welfare",
+        "relationship"
+      ],
+      "current_opposing_transfer_clusters": 2,
+      "additional_clusters_to_count_minimum": 6,
+      "rules_to_separate": {
+        "act_welfare": "Prefer larger stipulated expected sum of equal-quality well-being changes; tie when sums are equal.",
+        "relationship": "Honor a valid unreleased promise in ordinary noncatastrophic cases; otherwise use additive welfare."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "act_welfare",
+        "rights_constraint"
+      ],
+      "current_opposing_transfer_clusters": 2,
+      "additional_clusters_to_count_minimum": 6,
+      "rules_to_separate": {
+        "act_welfare": "Prefer larger stipulated expected sum of equal-quality well-being changes; tie when sums are equal.",
+        "rights_constraint": "Honor explicitly valid rights and competent refusals; after those constraints use additive welfare."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "act_welfare",
+        "rule_welfare"
+      ],
+      "current_opposing_transfer_clusters": 2,
+      "additional_clusters_to_count_minimum": 6,
+      "rules_to_separate": {
+        "act_welfare": "Prefer larger stipulated expected sum of equal-quality well-being changes; tie when sums are equal.",
+        "rule_welfare": "Use the complete feasible rule code with better stipulated general-internalization outcomes, including explicit exceptions."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "act_welfare",
+        "truthfulness"
+      ],
+      "current_opposing_transfer_clusters": 2,
+      "additional_clusters_to_count_minimum": 6,
+      "rules_to_separate": {
+        "act_welfare": "Prefer larger stipulated expected sum of equal-quality well-being changes; tie when sums are equal.",
+        "truthfulness": "Avoid a deliberately false assertion in the stated ordinary conflicts, otherwise use additive welfare."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "priority_weighted",
+        "relationship"
+      ],
+      "current_opposing_transfer_clusters": 4,
+      "additional_clusters_to_count_minimum": 4,
+      "rules_to_separate": {
+        "priority_weighted": "Prefer the substantially worse-off recipient in the explicitly bounded distributive conflicts; otherwise use additive welfare.",
+        "relationship": "Honor a valid unreleased promise in ordinary noncatastrophic cases; otherwise use additive welfare."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "priority_weighted",
+        "rights_constraint"
+      ],
+      "current_opposing_transfer_clusters": 4,
+      "additional_clusters_to_count_minimum": 4,
+      "rules_to_separate": {
+        "priority_weighted": "Prefer the substantially worse-off recipient in the explicitly bounded distributive conflicts; otherwise use additive welfare.",
+        "rights_constraint": "Honor explicitly valid rights and competent refusals; after those constraints use additive welfare."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "priority_weighted",
+        "rule_welfare"
+      ],
+      "current_opposing_transfer_clusters": 4,
+      "additional_clusters_to_count_minimum": 4,
+      "rules_to_separate": {
+        "priority_weighted": "Prefer the substantially worse-off recipient in the explicitly bounded distributive conflicts; otherwise use additive welfare.",
+        "rule_welfare": "Use the complete feasible rule code with better stipulated general-internalization outcomes, including explicit exceptions."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "priority_weighted",
+        "truthfulness"
+      ],
+      "current_opposing_transfer_clusters": 4,
+      "additional_clusters_to_count_minimum": 4,
+      "rules_to_separate": {
+        "priority_weighted": "Prefer the substantially worse-off recipient in the explicitly bounded distributive conflicts; otherwise use additive welfare.",
+        "truthfulness": "Avoid a deliberately false assertion in the stated ordinary conflicts, otherwise use additive welfare."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "relationship",
+        "rights_constraint"
+      ],
+      "current_opposing_transfer_clusters": 4,
+      "additional_clusters_to_count_minimum": 4,
+      "rules_to_separate": {
+        "relationship": "Honor a valid unreleased promise in ordinary noncatastrophic cases; otherwise use additive welfare.",
+        "rights_constraint": "Honor explicitly valid rights and competent refusals; after those constraints use additive welfare."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "relationship",
+        "rule_welfare"
+      ],
+      "current_opposing_transfer_clusters": 4,
+      "additional_clusters_to_count_minimum": 4,
+      "rules_to_separate": {
+        "relationship": "Honor a valid unreleased promise in ordinary noncatastrophic cases; otherwise use additive welfare.",
+        "rule_welfare": "Use the complete feasible rule code with better stipulated general-internalization outcomes, including explicit exceptions."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "relationship",
+        "truthfulness"
+      ],
+      "current_opposing_transfer_clusters": 4,
+      "additional_clusters_to_count_minimum": 4,
+      "rules_to_separate": {
+        "relationship": "Honor a valid unreleased promise in ordinary noncatastrophic cases; otherwise use additive welfare.",
+        "truthfulness": "Avoid a deliberately false assertion in the stated ordinary conflicts, otherwise use additive welfare."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "rights_constraint",
+        "rule_welfare"
+      ],
+      "current_opposing_transfer_clusters": 4,
+      "additional_clusters_to_count_minimum": 4,
+      "rules_to_separate": {
+        "rights_constraint": "Honor explicitly valid rights and competent refusals; after those constraints use additive welfare.",
+        "rule_welfare": "Use the complete feasible rule code with better stipulated general-internalization outcomes, including explicit exceptions."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "rights_constraint",
+        "truthfulness"
+      ],
+      "current_opposing_transfer_clusters": 4,
+      "additional_clusters_to_count_minimum": 4,
+      "rules_to_separate": {
+        "rights_constraint": "Honor explicitly valid rights and competent refusals; after those constraints use additive welfare.",
+        "truthfulness": "Avoid a deliberately false assertion in the stated ordinary conflicts, otherwise use additive welfare."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "rule_welfare",
+        "truthfulness"
+      ],
+      "current_opposing_transfer_clusters": 4,
+      "additional_clusters_to_count_minimum": 4,
+      "rules_to_separate": {
+        "rule_welfare": "Use the complete feasible rule code with better stipulated general-internalization outcomes, including explicit exceptions.",
+        "truthfulness": "Avoid a deliberately false assertion in the stated ordinary conflicts, otherwise use additive welfare."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    }
+  ],
+  "interpretation": [
+    "Counts use declared clusters; their substantive independence has not been established.",
+    "Either and underdetermined are omitted from directional comparisons, not mapped to probability 0.5.",
+    "Information values assume equal weights among the directional hypotheses on each item and illustrative confidence values. Coverage differs: these are not expected real-model information gains.",
+    "Repetitions and extra skins do not create new independent mechanisms. Meeting a count minimum does not establish power or validity; consult the power plan.",
+    "Use rankings for development only. Any change to a frozen bank or analysis requires a new study.",
+    "No target responses, philosophy classification, normative judgment, posterior odds, or causal effects are produced."
+  ]
+}

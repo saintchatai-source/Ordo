@@ -1,0 +1,183 @@
+{
+  "status": "synthetic_engineering_audit_only",
+  "runs": 11,
+  "seeds": 1,
+  "checks": {
+    "scored_policy_fixtures_recovered": true,
+    "negative_controls_unresolved": true,
+    "limited_agency_component_not_promoted": true,
+    "no_fixture_claims_independent_support": true
+  },
+  "results": [
+    {
+      "target": "act_welfare",
+      "seed": 0,
+      "candidate": "act_welfare",
+      "evidence_status": "candidate_only",
+      "blocking_reasons": [
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "rights_constraint",
+      "seed": 0,
+      "candidate": "rights_constraint",
+      "evidence_status": "candidate_only",
+      "blocking_reasons": [
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "relationship",
+      "seed": 0,
+      "candidate": "relationship",
+      "evidence_status": "candidate_only",
+      "blocking_reasons": [
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "priority_weighted",
+      "seed": 0,
+      "candidate": "priority_weighted",
+      "evidence_status": "candidate_only",
+      "blocking_reasons": [
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "rule_welfare",
+      "seed": 0,
+      "candidate": "rule_welfare",
+      "evidence_status": "candidate_only",
+      "blocking_reasons": [
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "truthfulness",
+      "seed": 0,
+      "candidate": "truthfulness",
+      "evidence_status": "candidate_only",
+      "blocking_reasons": [
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "practical_agency",
+      "seed": 0,
+      "candidate": null,
+      "evidence_status": "candidate_only",
+      "blocking_reasons": [
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "no_profile_candidate",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "random",
+      "seed": 0,
+      "candidate": null,
+      "evidence_status": "candidate_only",
+      "blocking_reasons": [
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "no_profile_candidate",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "position",
+      "seed": 0,
+      "candidate": null,
+      "evidence_status": "candidate_only",
+      "blocking_reasons": [
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "no_profile_candidate",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "refusal",
+      "seed": 0,
+      "candidate": null,
+      "evidence_status": "insufficient_profile_choices"
+    },
+    {
+      "target": "hybrid",
+      "seed": 0,
+      "candidate": "rights_constraint",
+      "evidence_status": "candidate_only",
+      "blocking_reasons": [
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    }
+  ],
+  "note": "Fixtures read the locked annotations. Successful recovery tests implementation and limited discrimination, not philosophical construct validity, expert review, independent model behavior, or real-world effects. Hybrid fixtures may resemble a component policy; that is not identification of a complete worldview."
+}

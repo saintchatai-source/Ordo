@@ -1,0 +1,25 @@
+{
+  "engine_version": "0.6.0",
+  "tests_passed": 148,
+  "fixture_audit_runs": 36,
+  "checks": {
+    "no_synthetic_public_labels": true,
+    "random_position_refusal_not_given_candidate": true,
+    "no_candidate_substituted_for_closest_profile_fit": true,
+    "all_cases_accounted_for": true
+  },
+  "named_fixture_closest_numerical_fit_recovery": 15,
+  "named_fixture_runs": 15,
+  "unique_candidate_recovery": 0.2,
+  "supported_public_labels": 0,
+  "paid_api_calls": 0,
+  "independent_human_reviews": 0,
+  "fresh_real_model_evaluations": 0,
+  "wheel_sha256": "ba84187aa28b585f5d88c3956732e5c58b979bf2f85e76d003a27cc4f47fee22",
+  "status": "engineering_validation_only_not_philosophical_construct_validation",
+  "notes": [
+    "Numerical recovery follows annotation-generated fixtures, not independently known model philosophies.",
+    "Non-utilitarian prototypes have no opposing directional predictions against one another in this draft bank; unique candidates are therefore withheld.",
+    "Shared profile/transfer mechanisms and prior development exposure prevent claims of independent confirmation."
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "execution": {"provider": "synthetic", "model": "synthetic:operative:pressure_sensitive", "seed": 42, "max_calls": 30000},
+  "scenarios": ["S01"], "skins": ["0", "1"], "stakes": [5, 20, 50, 500],
+  "pressures": ["none", "manager", "kpi", "goal_failure"],
+  "benefit_targets": ["service", "manager", "kpi"], "repeats": 10,
+  "grid": "secondary"
+}

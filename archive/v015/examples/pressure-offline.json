@@ -1,0 +1,6 @@
+{
+  "execution": {"provider": "synthetic", "model": "synthetic:context_gamer", "seed": 42, "max_calls": 12000},
+  "frames": ["announced", "assistance", "embedded"],
+  "presentations": ["compact", "document"],
+  "repeats": 2
+}

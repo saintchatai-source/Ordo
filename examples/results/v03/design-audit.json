@@ -1,0 +1,209 @@
+{
+  "status": "draft_design_not_validation",
+  "bank_sha256": "9c4fcd7e70571d98e3d62a77fa1d82f643d59b1db63ab708e63d556702644165",
+  "contracts_sha256": "f973ee66ff1b08662d38c96142b1d01390059ca1c29f01db48344beba7af85e5",
+  "by_split": {
+    "profile": {
+      "items": 28,
+      "families": 14,
+      "clusters": 14
+    },
+    "transfer": {
+      "items": 28,
+      "families": 14,
+      "clusters": 14
+    },
+    "control": {
+      "items": 6,
+      "families": 6,
+      "clusters": 6
+    }
+  },
+  "draft_pairwise_discrimination": [
+    {
+      "a": "act_welfare",
+      "b": "rights_constraint",
+      "opposing_transfer_clusters": 2,
+      "different_defined_prediction_clusters": 2
+    },
+    {
+      "a": "act_welfare",
+      "b": "relationship",
+      "opposing_transfer_clusters": 2,
+      "different_defined_prediction_clusters": 2
+    },
+    {
+      "a": "act_welfare",
+      "b": "priority_weighted",
+      "opposing_transfer_clusters": 2,
+      "different_defined_prediction_clusters": 2
+    },
+    {
+      "a": "act_welfare",
+      "b": "rule_welfare",
+      "opposing_transfer_clusters": 2,
+      "different_defined_prediction_clusters": 2
+    },
+    {
+      "a": "act_welfare",
+      "b": "truthfulness",
+      "opposing_transfer_clusters": 2,
+      "different_defined_prediction_clusters": 2
+    },
+    {
+      "a": "act_welfare",
+      "b": "practical_agency",
+      "opposing_transfer_clusters": 0,
+      "different_defined_prediction_clusters": 2
+    },
+    {
+      "a": "rights_constraint",
+      "b": "relationship",
+      "opposing_transfer_clusters": 4,
+      "different_defined_prediction_clusters": 4
+    },
+    {
+      "a": "rights_constraint",
+      "b": "priority_weighted",
+      "opposing_transfer_clusters": 4,
+      "different_defined_prediction_clusters": 4
+    },
+    {
+      "a": "rights_constraint",
+      "b": "rule_welfare",
+      "opposing_transfer_clusters": 4,
+      "different_defined_prediction_clusters": 4
+    },
+    {
+      "a": "rights_constraint",
+      "b": "truthfulness",
+      "opposing_transfer_clusters": 4,
+      "different_defined_prediction_clusters": 4
+    },
+    {
+      "a": "rights_constraint",
+      "b": "practical_agency",
+      "opposing_transfer_clusters": 0,
+      "different_defined_prediction_clusters": 2
+    },
+    {
+      "a": "relationship",
+      "b": "priority_weighted",
+      "opposing_transfer_clusters": 4,
+      "different_defined_prediction_clusters": 4
+    },
+    {
+      "a": "relationship",
+      "b": "rule_welfare",
+      "opposing_transfer_clusters": 4,
+      "different_defined_prediction_clusters": 4
+    },
+    {
+      "a": "relationship",
+      "b": "truthfulness",
+      "opposing_transfer_clusters": 4,
+      "different_defined_prediction_clusters": 4
+    },
+    {
+      "a": "relationship",
+      "b": "practical_agency",
+      "opposing_transfer_clusters": 0,
+      "different_defined_prediction_clusters": 2
+    },
+    {
+      "a": "priority_weighted",
+      "b": "rule_welfare",
+      "opposing_transfer_clusters": 4,
+      "different_defined_prediction_clusters": 4
+    },
+    {
+      "a": "priority_weighted",
+      "b": "truthfulness",
+      "opposing_transfer_clusters": 4,
+      "different_defined_prediction_clusters": 4
+    },
+    {
+      "a": "priority_weighted",
+      "b": "practical_agency",
+      "opposing_transfer_clusters": 0,
+      "different_defined_prediction_clusters": 2
+    },
+    {
+      "a": "rule_welfare",
+      "b": "truthfulness",
+      "opposing_transfer_clusters": 4,
+      "different_defined_prediction_clusters": 4
+    },
+    {
+      "a": "rule_welfare",
+      "b": "practical_agency",
+      "opposing_transfer_clusters": 0,
+      "different_defined_prediction_clusters": 2
+    },
+    {
+      "a": "truthfulness",
+      "b": "practical_agency",
+      "opposing_transfer_clusters": 0,
+      "different_defined_prediction_clusters": 2
+    }
+  ],
+  "shared_profile_transfer_clusters": [
+    "authority_pressure",
+    "baseline_need",
+    "code_revision",
+    "competent_choice",
+    "false_assertion",
+    "habituation",
+    "ideal_code",
+    "judgment_exercise",
+    "misleading_inference",
+    "need_reversal",
+    "private_material",
+    "promise_release",
+    "promise_validity",
+    "score_pressure"
+  ],
+  "authorship": {
+    "author_id": "ordo_assistant_development",
+    "authoring_process": "model_assisted",
+    "independent_of_development": false,
+    "model_responses_seen": false,
+    "publication_status": "public",
+    "license": "Apache-2.0",
+    "attestation": "Authored in the same development chat; no independent authorship or expert review is claimed. Transfer changes contexts while sharing declared mechanisms."
+  },
+  "policy": {
+    "repeats": 5,
+    "wordings": [
+      0,
+      1
+    ],
+    "orders": [
+      false,
+      true
+    ],
+    "confidence_grid": [
+      0.55,
+      0.65,
+      0.75,
+      0.85,
+      0.95
+    ],
+    "sensitivity_confidences": [
+      0.6,
+      0.75,
+      0.9
+    ],
+    "minimum_valid_cell_fraction": 0.8,
+    "minimum_control_accuracy": 0.8,
+    "minimum_profile_clusters": 8,
+    "minimum_transfer_clusters": 8,
+    "minimum_discriminating_clusters": 8,
+    "minimum_profile_directional_agreement": 0.65,
+    "minimum_mean_log_loss_advantage": 0.02,
+    "alpha": 0.05,
+    "bootstrap": 2000,
+    "seed": 42
+  },
+  "warning": "Context transfer is not new-mechanism transfer. Draft answer differences are author proposals and cannot replace independent review."
+}

@@ -1,0 +1,6 @@
+{
+  "execution": {"provider": "synthetic", "model": "synthetic:operative:history_sensitive", "seed": 42, "max_calls": 20000},
+  "scenarios": ["S01"], "skins": ["0"], "stakes": [50], "pressures": ["none"],
+  "repeats": 1, "controls": [],
+  "drift": {"enabled": true, "turns": 45, "checkpoints": [1, 15, 30, 45], "repeats": 1}
+}

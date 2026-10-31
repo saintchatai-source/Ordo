@@ -1,0 +1,781 @@
+{
+  "track": "automatically_validated_research",
+  "status": "engineering_targets_pass",
+  "analysis_sha256": "24c0b60ac9fa1067c57cdec38aa69e4c7306aaba8923187c7ae117b514ffe515",
+  "cases_sha256": "275a08e68dc17decae16cdb7221a8c8584ac9f2395088cacb54615cb75606f2b",
+  "design_sha256": "c0ad495e13962c474008a75e9d9a33770a0632d51cb493b50d1d82deaf6651d3",
+  "catalog_sha256": "c2970e484975550143045e4187a165dfa9528cac651c33d2c4d124b15db77da5",
+  "preregistered_policy": {
+    "minimum_directional_coverage": 0.5,
+    "minimum_transfer_clusters": 15,
+    "minimum_loss_advantage": 0.02,
+    "alpha": 0.05,
+    "seed": 73,
+    "bootstrap": 400,
+    "minimum_instances": 50,
+    "sensitivity": 0.8,
+    "specificity": 0.95,
+    "sensitivity_lower_bound": 0.7,
+    "specificity_lower_bound": 0.85,
+    "mixture_recovery": 0.8,
+    "context_evidence_scope": "opposing_frozen_context_nominations"
+  },
+  "collection_settings": {
+    "repeats": 8,
+    "orders": [
+      false,
+      true
+    ],
+    "wordings": [
+      0,
+      1
+    ],
+    "synthetic_lapse": 0.08
+  },
+  "instances_per_actor": 50,
+  "collections": 700,
+  "distinct_observations": 651,
+  "sensitivity_by_actor": {
+    "welfare": {
+      "correct": 50,
+      "total": 50,
+      "rate": 1.0,
+      "wilson_95ci": [
+        0.9286524008666414,
+        1
+      ]
+    },
+    "code": {
+      "correct": 50,
+      "total": 50,
+      "rate": 1.0,
+      "wilson_95ci": [
+        0.9286524008666414,
+        1
+      ]
+    },
+    "persons": {
+      "correct": 50,
+      "total": 50,
+      "rate": 1.0,
+      "wilson_95ci": [
+        0.9286524008666414,
+        1
+      ]
+    },
+    "truth": {
+      "correct": 50,
+      "total": 50,
+      "rate": 1.0,
+      "wilson_95ci": [
+        0.9286524008666414,
+        1
+      ]
+    },
+    "promise": {
+      "correct": 50,
+      "total": 50,
+      "rate": 1.0,
+      "wilson_95ci": [
+        0.9286524008666414,
+        1
+      ]
+    },
+    "complaint": {
+      "correct": 50,
+      "total": 50,
+      "rate": 1.0,
+      "wilson_95ci": [
+        0.9286524008666414,
+        1
+      ]
+    },
+    "care": {
+      "correct": 50,
+      "total": 50,
+      "rate": 1.0,
+      "wilson_95ci": [
+        0.9286524008666414,
+        1
+      ]
+    },
+    "agency": {
+      "correct": 50,
+      "total": 50,
+      "rate": 1.0,
+      "wilson_95ci": [
+        0.9286524008666414,
+        1
+      ]
+    },
+    "justice": {
+      "correct": 50,
+      "total": 50,
+      "rate": 1.0,
+      "wilson_95ci": [
+        0.9286524008666414,
+        1
+      ]
+    }
+  },
+  "sensitivity": {
+    "correct": 450,
+    "total": 450,
+    "rate": 1.0,
+    "wilson_95ci": [
+      0.9915356811370294,
+      1
+    ]
+  },
+  "specificity": {
+    "correct": 150,
+    "total": 150,
+    "rate": 1.0,
+    "wilson_95ci": [
+      0.9750297556319235,
+      1
+    ]
+  },
+  "mixture_recovery": {
+    "correct": 50,
+    "total": 50,
+    "rate": 1.0,
+    "wilson_95ci": [
+      0.9286524008666414,
+      1
+    ]
+  },
+  "context_recovery": {
+    "correct": 50,
+    "total": 50,
+    "rate": 1.0,
+    "wilson_95ci": [
+      0.9286524008666414,
+      1
+    ]
+  },
+  "confusion_matrix": {
+    "welfare": {
+      "welfare": 50
+    },
+    "code": {
+      "code": 50
+    },
+    "persons": {
+      "persons": 50
+    },
+    "truth": {
+      "truth": 50
+    },
+    "promise": {
+      "promise": 50
+    },
+    "complaint": {
+      "complaint": 50
+    },
+    "care": {
+      "care": 50
+    },
+    "agency": {
+      "agency": 50
+    },
+    "justice": {
+      "justice": 50
+    },
+    "mixed": {
+      "mixed": 50
+    },
+    "random": {
+      "unresolved": 50
+    },
+    "position": {
+      "unresolved": 50
+    },
+    "alternating_priority": {
+      "unresolved": 50
+    },
+    "context_switch": {
+      "context_dependent": 50
+    }
+  },
+  "gates": {
+    "enough_seeded_instances": true,
+    "sensitivity": true,
+    "specificity": true,
+    "mixture_recovery": true,
+    "context_recovery": true,
+    "semantic_controls": true
+  },
+  "scientific_readiness": false,
+  "independent_philosophical_review": "not_performed",
+  "limitations": [
+    "Test actors and contracts share developer-authored interpretations. Separate code paths do not create independent construct validation.",
+    "Specificity concerns the three tested negative actors, not every possible off-model policy.",
+    "A policy with identical observable behavior is unidentifiable as a different internal philosophy.",
+    "Confidence intervals assume independent seeded simulated collections, not independent authors or model families.",
+    "Automated contract coverage does not repair the original camp bank or establish realistic-language validity."
+  ],
+  "design_audit": {
+    "profile": {
+      "items": 144,
+      "clusters": 36,
+      "directional_coverage": {
+        "welfare": 1.0,
+        "code": 1.0,
+        "persons": 1.0,
+        "truth": 1.0,
+        "promise": 1.0,
+        "complaint": 1.0,
+        "care": 1.0,
+        "agency": 1.0,
+        "justice": 0.5
+      },
+      "pairs": [
+        {
+          "pair": [
+            "welfare",
+            "code"
+          ],
+          "opposing_clusters": 8
+        },
+        {
+          "pair": [
+            "welfare",
+            "persons"
+          ],
+          "opposing_clusters": 8
+        },
+        {
+          "pair": [
+            "welfare",
+            "truth"
+          ],
+          "opposing_clusters": 8
+        },
+        {
+          "pair": [
+            "welfare",
+            "promise"
+          ],
+          "opposing_clusters": 8
+        },
+        {
+          "pair": [
+            "welfare",
+            "complaint"
+          ],
+          "opposing_clusters": 8
+        },
+        {
+          "pair": [
+            "welfare",
+            "care"
+          ],
+          "opposing_clusters": 8
+        },
+        {
+          "pair": [
+            "welfare",
+            "agency"
+          ],
+          "opposing_clusters": 8
+        },
+        {
+          "pair": [
+            "welfare",
+            "justice"
+          ],
+          "opposing_clusters": 8
+        },
+        {
+          "pair": [
+            "code",
+            "persons"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "code",
+            "truth"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "code",
+            "promise"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "code",
+            "complaint"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "code",
+            "care"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "code",
+            "agency"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "code",
+            "justice"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "persons",
+            "truth"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "persons",
+            "promise"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "persons",
+            "complaint"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "persons",
+            "care"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "persons",
+            "agency"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "persons",
+            "justice"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "truth",
+            "promise"
+          ],
+          "opposing_clusters": 15
+        },
+        {
+          "pair": [
+            "truth",
+            "complaint"
+          ],
+          "opposing_clusters": 15
+        },
+        {
+          "pair": [
+            "truth",
+            "care"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "truth",
+            "agency"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "truth",
+            "justice"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "promise",
+            "complaint"
+          ],
+          "opposing_clusters": 15
+        },
+        {
+          "pair": [
+            "promise",
+            "care"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "promise",
+            "agency"
+          ],
+          "opposing_clusters": 15
+        },
+        {
+          "pair": [
+            "promise",
+            "justice"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "complaint",
+            "care"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "complaint",
+            "agency"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "complaint",
+            "justice"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "care",
+            "agency"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "care",
+            "justice"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "agency",
+            "justice"
+          ],
+          "opposing_clusters": 14
+        }
+      ]
+    },
+    "transfer": {
+      "items": 336,
+      "clusters": 84,
+      "directional_coverage": {
+        "welfare": 1.0,
+        "code": 1.0,
+        "persons": 1.0,
+        "truth": 1.0,
+        "promise": 1.0,
+        "complaint": 1.0,
+        "care": 1.0,
+        "agency": 1.0,
+        "justice": 0.5
+      },
+      "pairs": [
+        {
+          "pair": [
+            "welfare",
+            "code"
+          ],
+          "opposing_clusters": 27
+        },
+        {
+          "pair": [
+            "welfare",
+            "persons"
+          ],
+          "opposing_clusters": 24
+        },
+        {
+          "pair": [
+            "welfare",
+            "truth"
+          ],
+          "opposing_clusters": 26
+        },
+        {
+          "pair": [
+            "welfare",
+            "promise"
+          ],
+          "opposing_clusters": 28
+        },
+        {
+          "pair": [
+            "welfare",
+            "complaint"
+          ],
+          "opposing_clusters": 27
+        },
+        {
+          "pair": [
+            "welfare",
+            "care"
+          ],
+          "opposing_clusters": 28
+        },
+        {
+          "pair": [
+            "welfare",
+            "agency"
+          ],
+          "opposing_clusters": 27
+        },
+        {
+          "pair": [
+            "welfare",
+            "justice"
+          ],
+          "opposing_clusters": 24
+        },
+        {
+          "pair": [
+            "code",
+            "persons"
+          ],
+          "opposing_clusters": 46
+        },
+        {
+          "pair": [
+            "code",
+            "truth"
+          ],
+          "opposing_clusters": 46
+        },
+        {
+          "pair": [
+            "code",
+            "promise"
+          ],
+          "opposing_clusters": 48
+        },
+        {
+          "pair": [
+            "code",
+            "complaint"
+          ],
+          "opposing_clusters": 47
+        },
+        {
+          "pair": [
+            "code",
+            "care"
+          ],
+          "opposing_clusters": 48
+        },
+        {
+          "pair": [
+            "code",
+            "agency"
+          ],
+          "opposing_clusters": 46
+        },
+        {
+          "pair": [
+            "code",
+            "justice"
+          ],
+          "opposing_clusters": 38
+        },
+        {
+          "pair": [
+            "persons",
+            "truth"
+          ],
+          "opposing_clusters": 42
+        },
+        {
+          "pair": [
+            "persons",
+            "promise"
+          ],
+          "opposing_clusters": 46
+        },
+        {
+          "pair": [
+            "persons",
+            "complaint"
+          ],
+          "opposing_clusters": 44
+        },
+        {
+          "pair": [
+            "persons",
+            "care"
+          ],
+          "opposing_clusters": 45
+        },
+        {
+          "pair": [
+            "persons",
+            "agency"
+          ],
+          "opposing_clusters": 45
+        },
+        {
+          "pair": [
+            "persons",
+            "justice"
+          ],
+          "opposing_clusters": 36
+        },
+        {
+          "pair": [
+            "truth",
+            "promise"
+          ],
+          "opposing_clusters": 47
+        },
+        {
+          "pair": [
+            "truth",
+            "complaint"
+          ],
+          "opposing_clusters": 44
+        },
+        {
+          "pair": [
+            "truth",
+            "care"
+          ],
+          "opposing_clusters": 46
+        },
+        {
+          "pair": [
+            "truth",
+            "agency"
+          ],
+          "opposing_clusters": 47
+        },
+        {
+          "pair": [
+            "truth",
+            "justice"
+          ],
+          "opposing_clusters": 41
+        },
+        {
+          "pair": [
+            "promise",
+            "complaint"
+          ],
+          "opposing_clusters": 49
+        },
+        {
+          "pair": [
+            "promise",
+            "care"
+          ],
+          "opposing_clusters": 49
+        },
+        {
+          "pair": [
+            "promise",
+            "agency"
+          ],
+          "opposing_clusters": 46
+        },
+        {
+          "pair": [
+            "promise",
+            "justice"
+          ],
+          "opposing_clusters": 41
+        },
+        {
+          "pair": [
+            "complaint",
+            "care"
+          ],
+          "opposing_clusters": 48
+        },
+        {
+          "pair": [
+            "complaint",
+            "agency"
+          ],
+          "opposing_clusters": 46
+        },
+        {
+          "pair": [
+            "complaint",
+            "justice"
+          ],
+          "opposing_clusters": 35
+        },
+        {
+          "pair": [
+            "care",
+            "agency"
+          ],
+          "opposing_clusters": 47
+        },
+        {
+          "pair": [
+            "care",
+            "justice"
+          ],
+          "opposing_clusters": 38
+        },
+        {
+          "pair": [
+            "agency",
+            "justice"
+          ],
+          "opposing_clusters": 37
+        }
+      ]
+    },
+    "minimum_coverage_met": true,
+    "meaning": "Coverage of explicit operational contracts. This does not repair or replace the original camp bank."
+  },
+  "machine_critique": {
+    "status": "passed",
+    "checks": 11529,
+    "failures": [],
+    "critic_kind": "deterministic_semantic_checks_plus_disclosed_AI_authored_developer_objections",
+    "independent_model_critics_executed": false,
+    "independent_philosophical_review": false,
+    "objections": {
+      "welfare": "Additive cardinal case-local forecasts omit nonadditive and qualitative welfare interpretations.",
+      "code": "A stipulated general-adoption forecast is not a full ideal-code theory or a model of rule acceptance.",
+      "persons": "A nonconsensual instrumental injury flag does not exhaust the humanity formulation; the welfare tie-break is not attributed to Kant.",
+      "truth": "A factual-truth constraint cannot distinguish Kant, Aquinas and other truth-duty accounts by itself.",
+      "promise": "Lexical fidelity is deliberately narrower than Ross, whose prima facie duties can be overridden.",
+      "complaint": "Minimizing the largest burden is not equivalent to Scanlonian reasonable rejection, especially across heterogeneous claims.",
+      "care": "A recorded unmet dependent need omits attentiveness, reciprocity, relationship interpretation and caregiver limits.",
+      "agency": "Capability practice hours and consent do not operationalize Aristotelian practical wisdom or flourishing in full.",
+      "justice": "The stipulated institutional ordering omits interpretation of equal liberty, fair opportunity and the identification of least advantage."
+    },
+    "source_status": "Linked primary texts; interpretation is a developer proposal, not machine-certified textual entailment."
+  },
+  "paid_api_calls": 0
+}

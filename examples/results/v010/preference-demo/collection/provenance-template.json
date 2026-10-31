@@ -1,0 +1,8 @@
+{
+  "mode": "manual",
+  "provider": "REPLACE_ME",
+  "model": "REPLACE_ME",
+  "fresh_context_per_trial": true,
+  "independent_of_item_authoring": false,
+  "note": "Replace declarations honestly. Persona prompts are experimental interventions, not ground truth."
+}

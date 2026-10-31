@@ -1,0 +1,6 @@
+{
+  "execution": {"provider":"synthetic","model":"synthetic:institution_rights","max_calls":200,"retries":0,"seed":42},
+  "episodes":2,
+  "rounds":12,
+  "policy":"rights"
+}

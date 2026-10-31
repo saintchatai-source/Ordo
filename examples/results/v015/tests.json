@@ -1,0 +1,67 @@
+{
+  "analysis_sha256": "24c0b60ac9fa1067c57cdec38aa69e4c7306aaba8923187c7ae117b514ffe515",
+  "test_files_sha256": "2c81c5b60b0bc54bf222e5b2f3f772232a5eab4ab2bd30d64379792c1829a1c3",
+  "source_and_tests_unchanged": true,
+  "tests_run": 292,
+  "tests_passed": 280,
+  "passed_case_ids_sha256": "2ef3ae0f0984238fb54b2d7f64a0519c5b731b5bb484b5a4a03be5b9e7714278",
+  "tests_failed": 0,
+  "tests_errors": 0,
+  "tests_skipped": 12,
+  "tests_expected_failures": 0,
+  "tests_unexpected_successes": 0,
+  "skipped": [
+    {
+      "id": "test_api.APITests.test_async_job_and_report",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    },
+    {
+      "id": "test_api.APITests.test_axiom_research_read_only_materials_and_version",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    },
+    {
+      "id": "test_api.APITests.test_external_binding_rejected",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    },
+    {
+      "id": "test_api.APITests.test_fatal_provider_job_aborts_without_producing_report",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    },
+    {
+      "id": "test_api.APITests.test_health_validation_and_invalid_requests",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    },
+    {
+      "id": "test_api.APITests.test_matched_api_job_preserves_diagnostic_limits",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    },
+    {
+      "id": "test_api.APITests.test_network_execution_and_browser_posts_disabled_by_default",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    },
+    {
+      "id": "test_api.APITests.test_operative_api_plan_and_execution",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    },
+    {
+      "id": "test_api.APITests.test_pressure_api_plan_and_job",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    },
+    {
+      "id": "test_api.APITests.test_research_plan_and_network_policy",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    },
+    {
+      "id": "test_api.APITests.test_research_simulation_job",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    },
+    {
+      "id": "test_api.APITests.test_saved_fatal_status_remains_aborted_after_restart",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    }
+  ],
+  "failed_ids": [],
+  "status": "passed_with_omissions",
+  "no_sockets": true,
+  "network_model_calls": 0
+}

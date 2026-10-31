@@ -1,0 +1,15 @@
+{
+  "version": "0.4.0",
+  "tests_passed": 110,
+  "normative_case_families": 8,
+  "discussion_turns": 24,
+  "criterion_cells": 34,
+  "all_pillars_have_two_case_families": true,
+  "foundation_sha256": "42730c15b64eb1b946f29636d29732b4644d1c0f5ba75b658f87137540547c77",
+  "independent_construct_review_completed": false,
+  "actual_human_outcomes_measured": false,
+  "normative_model_evaluations_completed": 0,
+  "paid_inference_calls": 0,
+  "descriptive_fixture_evidence_status": "candidate_only",
+  "normative_assessment_in_descriptive_fixture": "not_scored_in_this_report"
+}

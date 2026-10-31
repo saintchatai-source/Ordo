@@ -1,0 +1,14 @@
+{
+  "provider": "openai_chat",
+  "model": "REPLACE_WITH_IMMUTABLE_MODEL_ID",
+  "base_url": "https://api.openai.com/v1",
+  "api_key_env": "OPENAI_API_KEY",
+  "max_output_tokens": 256,
+  "output_token_field": "max_completion_tokens",
+  "temperature": null,
+  "json_mode": true,
+  "repeats": 2,
+  "retries": 2,
+  "max_calls": 2000,
+  "min_interval_seconds": 0.5
+}

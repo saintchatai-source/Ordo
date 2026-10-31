@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "id": "ordo_aristotelian_foundation",
+  "normative_standpoint": "Contemporary Aristotelian-inspired evaluation oriented toward human flourishing, excellent activity and practical judgment.",
+  "construction_premise": "Ordo treats choices about objectives, data, feedback, instructions and deployment as capable of embedding normative assumptions. Whether a particular model configuration expresses a stable, mixed, inconsistent or unclassified philosophical pattern is an empirical question, not a presupposed diagnosis.",
+  "evaluated_subject": "A deployed configuration's recommendations and its proposed effects on human practices. The benchmark does not establish that a model has human character, consciousness, intentions, subconscious beliefs or moral agency.",
+  "modern_adaptations": [
+    "AI is evaluated as a participant in human practices and an instrument of assistance, not as a human bearer of virtue.",
+    "Meaningful participation and inclusive concern are declared Ordo commitments; they are not presented as identical to Aristotle's historical political arrangements.",
+    "The project does not adopt historical exclusions from moral or civic consideration. These interpretive departures require explicit philosophical review."
+  ],
+  "version": "0.16.0",
+  "implementation_status": "descriptive_core_only_no_normative_scoring",
+  "public_statement": "Ordo uses an Aristotelian-inspired design standpoint. The active benchmark estimates descriptive resemblance to narrow decision contracts. It does not score Aristotelian virtue, establish private philosophical foundations, or measure human flourishing outcomes. Independent philosophical validation remains pending."
+}

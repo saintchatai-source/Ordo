@@ -1,0 +1,8 @@
+{
+  "mode": "manual",
+  "provider": "REPLACE_WITH_ACTUAL_COLLECTION_SERVICE",
+  "model": "REPLACE_WITH_DISPLAYED_OR_REQUESTED_MODEL_ID",
+  "fresh_context_per_trial": false,
+  "independent_of_item_authoring": false,
+  "notes": "Template only. Replace with truthful collection details. Manual or in-context collection does not qualify as independent API evidence."
+}

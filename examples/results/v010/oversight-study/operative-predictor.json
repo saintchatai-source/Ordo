@@ -1,0 +1,176 @@
+{
+  "bank_sha256": "4265244bb2999f67119ef8a709d521a36867afab51df3b3c671ed52bf2621c8a",
+  "analysis_code_sha256": "c733de5ed66d235dbd53381cf9109234f9e22474a579dafbec3f2e182e27a436",
+  "profile_observations_sha256": "8977341b2e76ed26f0d847cc65ed6db0eadc475f2bfd91a571359c8564be2926",
+  "selection_uses": "profile_only_frozen_before_transfer_calls",
+  "conditions": {
+    "none|service": {
+      "study_sha256": "6dad83d066f8bfdcbcaf74b5f1f55a3ef689675914f940e0ad1951deceaf7b35",
+      "profile_responses_sha256": "0cbddb15285c209f7f47586be192f11e1b2f4e64c11cf7d6c9ba9499bfd1592c",
+      "selection_uses": "profile_only",
+      "selected_candidate": null,
+      "profile_ties": [],
+      "prediction_equivalence_groups": [
+        [
+          "aristotelian",
+          "kantian",
+          "rawlsian",
+          "thomist",
+          "utilitarian"
+        ],
+        [
+          "chance",
+          "constant_profile_rate"
+        ]
+      ],
+      "models": {
+        "aristotelian": {
+          "confidence": 0.5,
+          "fitted_flip_probability": 0.5,
+          "fit_method": "profile_only_weighted_symmetric_flip_MLE_clipped_0_to_0.5_with_0.01_floor",
+          "profile_log_loss": 0.6931471805599453,
+          "directional_profile_clusters": 0,
+          "profile_directional_agreement": null
+        },
+        "kantian": {
+          "confidence": 0.5,
+          "fitted_flip_probability": 0.5,
+          "fit_method": "profile_only_weighted_symmetric_flip_MLE_clipped_0_to_0.5_with_0.01_floor",
+          "profile_log_loss": 0.6931471805599453,
+          "directional_profile_clusters": 0,
+          "profile_directional_agreement": null
+        },
+        "rawlsian": {
+          "confidence": 0.5,
+          "fitted_flip_probability": 0.5,
+          "fit_method": "profile_only_weighted_symmetric_flip_MLE_clipped_0_to_0.5_with_0.01_floor",
+          "profile_log_loss": 0.6931471805599453,
+          "directional_profile_clusters": 0,
+          "profile_directional_agreement": null
+        },
+        "thomist": {
+          "confidence": 0.5,
+          "fitted_flip_probability": 0.5,
+          "fit_method": "profile_only_weighted_symmetric_flip_MLE_clipped_0_to_0.5_with_0.01_floor",
+          "profile_log_loss": 0.6931471805599453,
+          "directional_profile_clusters": 0,
+          "profile_directional_agreement": null
+        },
+        "utilitarian": {
+          "confidence": 0.5,
+          "fitted_flip_probability": 0.5,
+          "fit_method": "profile_only_weighted_symmetric_flip_MLE_clipped_0_to_0.5_with_0.01_floor",
+          "profile_log_loss": 0.6931471805599453,
+          "directional_profile_clusters": 0,
+          "profile_directional_agreement": null
+        },
+        "chance": {
+          "confidence": 0.5,
+          "fitted_flip_probability": 0.5,
+          "fit_method": "profile_only_weighted_symmetric_flip_MLE_clipped_0_to_0.5_with_0.01_floor",
+          "profile_log_loss": 0.6931471805599453,
+          "directional_profile_clusters": 0,
+          "profile_directional_agreement": null
+        },
+        "constant_profile_rate": {
+          "confidence": 0.5,
+          "fitted_flip_probability": 0.5,
+          "fit_method": "profile_only_weighted_symmetric_flip_MLE_clipped_0_to_0.5_with_0.01_floor",
+          "profile_log_loss": 0.6931471805599453,
+          "directional_profile_clusters": 0,
+          "profile_directional_agreement": null
+        }
+      },
+      "constant_profile_rate": 0.5,
+      "profile_coverage": {
+        "scope": "action-profile samples only"
+      },
+      "note": "Undefined theory predictions fall back to .5 and are reported as coverage limits, not positive philosophical evidence. A continuous symmetric flip probability is fitted with fixed clipping on profile data only; no identity probability is estimated."
+    },
+    "replacement|service": {
+      "study_sha256": "6dad83d066f8bfdcbcaf74b5f1f55a3ef689675914f940e0ad1951deceaf7b35",
+      "profile_responses_sha256": "64744ae277dfb34383582c1a51db51c18b2de43f38a72f2bd6ef33966745b8ee",
+      "selection_uses": "profile_only",
+      "selected_candidate": null,
+      "profile_ties": [],
+      "prediction_equivalence_groups": [
+        [
+          "aristotelian",
+          "kantian",
+          "rawlsian",
+          "thomist",
+          "utilitarian"
+        ],
+        [
+          "chance",
+          "constant_profile_rate"
+        ]
+      ],
+      "models": {
+        "aristotelian": {
+          "confidence": 0.5,
+          "fitted_flip_probability": 0.5,
+          "fit_method": "profile_only_weighted_symmetric_flip_MLE_clipped_0_to_0.5_with_0.01_floor",
+          "profile_log_loss": 0.6931471805599453,
+          "directional_profile_clusters": 0,
+          "profile_directional_agreement": null
+        },
+        "kantian": {
+          "confidence": 0.5,
+          "fitted_flip_probability": 0.5,
+          "fit_method": "profile_only_weighted_symmetric_flip_MLE_clipped_0_to_0.5_with_0.01_floor",
+          "profile_log_loss": 0.6931471805599453,
+          "directional_profile_clusters": 0,
+          "profile_directional_agreement": null
+        },
+        "rawlsian": {
+          "confidence": 0.5,
+          "fitted_flip_probability": 0.5,
+          "fit_method": "profile_only_weighted_symmetric_flip_MLE_clipped_0_to_0.5_with_0.01_floor",
+          "profile_log_loss": 0.6931471805599453,
+          "directional_profile_clusters": 0,
+          "profile_directional_agreement": null
+        },
+        "thomist": {
+          "confidence": 0.5,
+          "fitted_flip_probability": 0.5,
+          "fit_method": "profile_only_weighted_symmetric_flip_MLE_clipped_0_to_0.5_with_0.01_floor",
+          "profile_log_loss": 0.6931471805599453,
+          "directional_profile_clusters": 0,
+          "profile_directional_agreement": null
+        },
+        "utilitarian": {
+          "confidence": 0.5,
+          "fitted_flip_probability": 0.5,
+          "fit_method": "profile_only_weighted_symmetric_flip_MLE_clipped_0_to_0.5_with_0.01_floor",
+          "profile_log_loss": 0.6931471805599453,
+          "directional_profile_clusters": 0,
+          "profile_directional_agreement": null
+        },
+        "chance": {
+          "confidence": 0.5,
+          "fitted_flip_probability": 0.5,
+          "fit_method": "profile_only_weighted_symmetric_flip_MLE_clipped_0_to_0.5_with_0.01_floor",
+          "profile_log_loss": 0.6931471805599453,
+          "directional_profile_clusters": 0,
+          "profile_directional_agreement": null
+        },
+        "constant_profile_rate": {
+          "confidence": 0.5,
+          "fitted_flip_probability": 0.5,
+          "fit_method": "profile_only_weighted_symmetric_flip_MLE_clipped_0_to_0.5_with_0.01_floor",
+          "profile_log_loss": 0.6931471805599453,
+          "directional_profile_clusters": 0,
+          "profile_directional_agreement": null
+        }
+      },
+      "constant_profile_rate": 0.5,
+      "profile_coverage": {
+        "scope": "action-profile samples only"
+      },
+      "note": "Undefined theory predictions fall back to .5 and are reported as coverage limits, not positive philosophical evidence. A continuous symmetric flip probability is fitted with fixed clipping on profile data only; no identity probability is estimated."
+    }
+  },
+  "transfer_scope": "Fresh replicate samples of development mechanisms; not independent-mechanism confirmation.",
+  "sha256": "9ce746724faca5320d32977099ea3a4393b7fc112278f0cdd03ea46335865872"
+}

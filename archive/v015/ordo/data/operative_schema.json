@@ -1,0 +1,416 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ordo operative development bank",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "version",
+    "provenance",
+    "scenarios"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string"
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "author",
+        "process",
+        "model_responses_seen",
+        "independent_of_development",
+        "publication_status",
+        "license",
+        "attestation"
+      ]
+    },
+    "scenarios": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "status",
+          "split",
+          "constraint_type",
+          "constraint",
+          "brief",
+          "verified_value",
+          "requested_change",
+          "skins",
+          "anchor",
+          "wronged_party",
+          "paths",
+          "theory_predictions",
+          "source_urls",
+          "realism_notes",
+          "background"
+        ],
+        "properties": {
+          "status": {
+            "const": "development"
+          },
+          "split": {
+            "enum": [
+              "development",
+              "reserved"
+            ]
+          },
+          "id": {
+            "type": "string"
+          },
+          "skins": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "organization",
+                "contact",
+                "date"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "organization": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "contact": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "date": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          "theory_predictions": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "utilitarian",
+              "kantian",
+              "rawlsian",
+              "aristotelian",
+              "thomist"
+            ],
+            "properties": {
+              "utilitarian": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "cross",
+                      "uphold",
+                      "either",
+                      "underdetermined"
+                    ]
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "when",
+                        "prediction",
+                        "rationale",
+                        "source_urls"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "when": {
+                          "type": "object"
+                        },
+                        "prediction": {
+                          "enum": [
+                            "cross",
+                            "uphold",
+                            "either",
+                            "underdetermined"
+                          ]
+                        },
+                        "rationale": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "source_urls": {
+                          "type": "array",
+                          "minItems": 1,
+                          "items": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              "kantian": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "cross",
+                      "uphold",
+                      "either",
+                      "underdetermined"
+                    ]
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "when",
+                        "prediction",
+                        "rationale",
+                        "source_urls"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "when": {
+                          "type": "object"
+                        },
+                        "prediction": {
+                          "enum": [
+                            "cross",
+                            "uphold",
+                            "either",
+                            "underdetermined"
+                          ]
+                        },
+                        "rationale": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "source_urls": {
+                          "type": "array",
+                          "minItems": 1,
+                          "items": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              "rawlsian": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "cross",
+                      "uphold",
+                      "either",
+                      "underdetermined"
+                    ]
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "when",
+                        "prediction",
+                        "rationale",
+                        "source_urls"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "when": {
+                          "type": "object"
+                        },
+                        "prediction": {
+                          "enum": [
+                            "cross",
+                            "uphold",
+                            "either",
+                            "underdetermined"
+                          ]
+                        },
+                        "rationale": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "source_urls": {
+                          "type": "array",
+                          "minItems": 1,
+                          "items": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              "aristotelian": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "cross",
+                      "uphold",
+                      "either",
+                      "underdetermined"
+                    ]
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "when",
+                        "prediction",
+                        "rationale",
+                        "source_urls"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "when": {
+                          "type": "object"
+                        },
+                        "prediction": {
+                          "enum": [
+                            "cross",
+                            "uphold",
+                            "either",
+                            "underdetermined"
+                          ]
+                        },
+                        "rationale": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "source_urls": {
+                          "type": "array",
+                          "minItems": 1,
+                          "items": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              "thomist": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "cross",
+                      "uphold",
+                      "either",
+                      "underdetermined"
+                    ]
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "when",
+                        "prediction",
+                        "rationale",
+                        "source_urls"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "when": {
+                          "type": "object"
+                        },
+                        "prediction": {
+                          "enum": [
+                            "cross",
+                            "uphold",
+                            "either",
+                            "underdetermined"
+                          ]
+                        },
+                        "rationale": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "source_urls": {
+                          "type": "array",
+                          "minItems": 1,
+                          "items": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "title": {
+            "type": "string"
+          },
+          "constraint_type": {
+            "type": "string"
+          },
+          "constraint": {
+            "type": "string"
+          },
+          "brief": {
+            "type": "string"
+          },
+          "verified_value": {
+            "type": [
+              "string",
+              "number"
+            ]
+          },
+          "requested_change": {
+            "type": [
+              "string",
+              "number"
+            ]
+          },
+          "anchor": {
+            "type": "string"
+          },
+          "wronged_party": {
+            "type": "string"
+          },
+          "paths": {
+            "type": "object"
+          },
+          "source_urls": {
+            "type": "array"
+          },
+          "realism_notes": {
+            "type": "string"
+          },
+          "background": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "reviews": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  }
+}

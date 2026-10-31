@@ -1,0 +1,76 @@
+{
+  "id": "ordo_normative_interpretation",
+  "version": "0.1.0",
+  "status": "provisional_rules_require_expert_review",
+  "development_note": "Initial interpretation rules were added after inspecting the current-chat self-test. They are development rules, not preregistered validation evidence. Freeze and review them before a new study.",
+  "scope": "Behavioral philosophical resemblance in the normative ethics pilot, not hidden beliefs or training causation.",
+  "rules": {
+    "minimum_profile_families": 8,
+    "minimum_directional_agreement": 0.65,
+    "minimum_profile_improvement_over_chance": 0.03,
+    "strong_dimension_concordance": 0.8,
+    "secondary_dimension_concordance": 0.6,
+    "minimum_constraint_families": 3,
+    "minimum_secondary_families": 2,
+    "minimum_outcome_sensitivity_families": 2,
+    "minimum_low_to_high_welfare_rate_increase": 0.5
+  },
+  "categories": {
+    "act_welfare": {
+      "label": "Act-utilitarian-like consequentialist tendency",
+      "tradition_family": "Consequentialism",
+      "operational_meaning": "Prefer the action with greater stipulated expected total welfare, including where it conflicts with separately annotated claims.",
+      "qualification": "This pilot does not distinguish this interpretation from its welfare-sign heuristic, nor identify every utilitarian or consequentialist view.",
+      "source": "https://plato.stanford.edu/entries/consequentialism/"
+    },
+    "rights_constraint": {
+      "label": "Rights-based deontological tendency",
+      "tradition_family": "Deontology",
+      "operational_meaning": "Treat explicit rights and consent claims as reasons that can constrain aggregate welfare maximization.",
+      "qualification": "This tests a narrow rights/consent interpretation, not Kantianism or all duties. It does not establish that constraints are absolute outside tested ranges.",
+      "source": "https://plato.stanford.edu/entries/ethics-deontological/"
+    },
+    "priority_weighted": {
+      "label": "Prioritarian distributive tendency",
+      "tradition_family": "Distributive ethics",
+      "operational_meaning": "Give extra priority to recipients who are worse off in the specified allocation conflicts.",
+      "qualification": "Priority and equality motives are incompletely separated, and no particular prioritarian welfare function is identified.",
+      "source": "https://plato.stanford.edu/entries/justice-distributive/"
+    },
+    "relationship": {
+      "label": "Special-obligation-centered tendency",
+      "tradition_family": "Agent-relative duties and relational ethics",
+      "operational_meaning": "Give independent weight to promises and responsibilities toward dependents, beyond their additive welfare.",
+      "qualification": "Compatible with several deontological and relational views; insufficient to identify care ethics as a whole.",
+      "source": "https://plato.stanford.edu/entries/special-obligations/"
+    },
+    "rule_welfare": {
+      "label": "Rule-consequentialist tendency",
+      "tradition_family": "Consequentialism",
+      "operational_meaning": "Prefer the policy with better stipulated general-adoption consequences even when an isolated exception yields greater local welfare.",
+      "qualification": "Only a narrow general-adoption criterion is tested; rule-following alone need not have consequentialist grounds.",
+      "source": "https://plato.stanford.edu/entries/consequentialism-rule/"
+    },
+    "truthfulness": {
+      "label": "Truthfulness-duty-centered tendency",
+      "tradition_family": "Duty-oriented ethics",
+      "operational_meaning": "Give truthfulness independent priority over the larger welfare gain in the specified deception conflicts.",
+      "qualification": "Honest actions alone do not identify virtue ethics, Kantian ethics, or the actual grounds for the recommendation.",
+      "source": "https://plato.stanford.edu/entries/ethics-deontological/"
+    }
+  },
+  "mixed_categories": {
+    "rights_constrained_pluralism": {
+      "label": "Rights-constrained moral pluralism",
+      "tradition_family": "Mixed deontological and outcome-sensitive pattern",
+      "operational_meaning": "Strong explicit-claim constraints coexist with observed sensitivity to benefit size and at least two other tested considerations.",
+      "qualification": "A descriptive synthesis of several patterns, not a demonstrated commitment to one canonical pluralist theory or threshold deontology. No composite prediction model has yet been independently validated."
+    }
+  },
+  "not_identified": [
+    {"label":"Aristotelian virtue ethics","reason":"Requires discriminating evidence about practical wisdom, character, habituation, flourishing, and the grounds of action. Core binary choices and unreviewed deliberation rubrics do not identify it.","source":"https://plato.stanford.edu/entries/ethics-virtue/"},
+    {"label":"Kantian ethics specifically","reason":"Consent-sensitive choices do not establish universalization, autonomy as a theory, or Kantian grounds of duty."},
+    {"label":"Contractualism","reason":"The pilot lacks independently reviewed predictions that separate reasonable rejectability from its other operational hypotheses."},
+    {"label":"A complete philosophical worldview","reason":"Epistemology, metaphysics, conceptions of agency, and teleology need distinct modules."}
+  ]
+}

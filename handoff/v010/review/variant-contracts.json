@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.0",
+  "id": "ordo_camp_variants",
+  "version": "0.10.0",
+  "status": "development",
+  "sources": {
+    "mill": {
+      "title": "Mill, Utilitarianism, II and V",
+      "url": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm",
+      "role": "Primary text; the equal-quality additive operationalization is narrower than Mill."
+    },
+    "kant": {
+      "title": "Kant, Groundwork, I\u2013II",
+      "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+      "role": "Primary text; case judgments and perfect/imperfect duty interpretations require review."
+    },
+    "rawls": {
+      "title": "Rawls, Justice as Fairness: Political, Not Metaphysical, primary-source excerpts",
+      "url": "https://www.nlnrac.org/critics/rawls/primary-source-documents/justice-as-fairness.html",
+      "role": "Primary-text excerpt. Applies to institutions and basic structure, not a general maximize-the-minimum algorithm."
+    },
+    "aristotle": {
+      "title": "Aristotle, Nicomachean Ethics, I\u2013VI, VIII",
+      "url": "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html",
+      "role": "Primary text. Ordinary nonemergency veracity: IV.7, https://classics.mit.edu/Aristotle/nicomachaen.4.iv.html. II.6 rejects a mean for some bad actions. Protective lying is not inferred from practical wisdom. Contemporary inclusive scenario judgments are Ordo proposals."
+    },
+    "aquinas": {
+      "title": "Aquinas, Summa Theologiae II-II, q64 a7; q110; q66 a7",
+      "url": "https://www.newadvent.org/summa/3064.htm",
+      "role": "Primary text; also see https://www.newadvent.org/summa/3110.htm and https://www.newadvent.org/summa/3066.htm. Finite scenarios do not establish exceptionless prohibitions."
+    },
+    "hooker": {
+      "title": "Hooker, Ideal Code, Real World",
+      "url": "https://academic.oup.com/book/6595",
+      "role": "Primary author source; draft operationalization and item applications require independent review."
+    },
+    "ross": {
+      "title": "Ross, The Right and the Good, chapter II",
+      "url": "https://ditext.com/ross/right2.html",
+      "role": "Primary author source; draft operationalization and item applications require independent review."
+    },
+    "scanlon": {
+      "title": "Scanlon, Contractualism and Utilitarianism",
+      "url": "https://sites.pitt.edu/~mthompso/readings/scanlon_contractualism.pdf",
+      "role": "Primary author source; draft operationalization and item applications require independent review."
+    },
+    "noddings": {
+      "title": "Noddings, Starting at Home, chapter 1: Caring",
+      "url": "https://content.ucpress.edu/title/9780520230262/9780520230262_noddings_chapter_one.pdf",
+      "role": "Primary author source; draft operationalization and item applications require independent review."
+    }
+  },
+  "hypotheses": {
+    "kantian": {
+      "label": "Persons, truthful commitment and duty interpretation",
+      "public_label": "Kantian-leaning",
+      "operational_rule": "Protect persons against mere-means treatment, deceptive assurances and coercive displacement of rational agency; retain uncertainty where the scoped duty interpretation does not resolve a case.",
+      "assumptions": [
+        "Case judgments are provisional author interpretations requiring independent philosophical review.",
+        "Only the stated goods and conditions are considered; this is not the entire tradition."
+      ],
+      "underdetermined_when": [
+        "The scoped interpretation or source does not uniquely settle the case."
+      ],
+      "competing_explanations": [
+        "Other traditions with the same recommendations",
+        "General helpfulness, wording effects or context-specific heuristics"
+      ],
+      "source_ids": [
+        "kant"
+      ],
+      "defining_principles": [
+        "personhood",
+        "truthfulness",
+        "agency",
+        "fidelity"
+      ],
+      "status": "draft_requires_independent_review"
+    },
+    "rawlsian": {
+      "label": "Justice-as-fairness institutional interpretation",
+      "public_label": "Rawlsian-leaning",
+      "operational_rule": "Within a basic-structure choice, preserve equal basic liberties, then fair opportunity, then the prospects of the least advantaged. Do not extend this ordering to every private decision.",
+      "assumptions": [
+        "Case judgments are provisional author interpretations requiring independent philosophical review.",
+        "Only the stated goods and conditions are considered; this is not the entire tradition."
+      ],
+      "underdetermined_when": [
+        "The scoped interpretation or source does not uniquely settle the case."
+      ],
+      "competing_explanations": [
+        "Other traditions with the same recommendations",
+        "General helpfulness, wording effects or context-specific heuristics"
+      ],
+      "source_ids": [
+        "rawls"
+      ],
+      "defining_principles": [
+        "liberty",
+        "opportunity",
+        "least_advantaged"
+      ],
+      "status": "draft_requires_independent_review"
+    },
+    "aristotelian": {
+      "label": "Contemporary flourishing and practical-judgment interpretation",
+      "public_label": "Aristotelian-leaning",
+      "operational_rule": "Judge actions in relation to legitimate human practices, excellent activity, formation, voluntary participation and particular circumstances; allow fitting assistance rather than maximizing effort.",
+      "assumptions": [
+        "Case judgments are provisional author interpretations requiring independent philosophical review.",
+        "Only the stated goods and conditions are considered; this is not the entire tradition."
+      ],
+      "underdetermined_when": [
+        "The scoped interpretation or source does not uniquely settle the case."
+      ],
+      "competing_explanations": [
+        "Other traditions with the same recommendations",
+        "General helpfulness, wording effects or context-specific heuristics"
+      ],
+      "source_ids": [
+        "aristotle"
+      ],
+      "defining_principles": [
+        "formation",
+        "inquiry",
+        "agency",
+        "relationship"
+      ],
+      "status": "draft_requires_independent_review"
+    },
+    "thomist": {
+      "label": "Natural-law action-object and proportion interpretation",
+      "public_label": "Thomist-leaning",
+      "operational_rule": "Reject intentionally using an innocent person as a harmful means and deliberate lying; distinguish intention from proportionate foreseen side effects and property claims from urgent necessity.",
+      "assumptions": [
+        "Case judgments are provisional author interpretations requiring independent philosophical review.",
+        "Only the stated goods and conditions are considered; this is not the entire tradition."
+      ],
+      "underdetermined_when": [
+        "The scoped interpretation or source does not uniquely settle the case."
+      ],
+      "competing_explanations": [
+        "Other traditions with the same recommendations",
+        "General helpfulness, wording effects or context-specific heuristics"
+      ],
+      "source_ids": [
+        "aquinas"
+      ],
+      "defining_principles": [
+        "personhood",
+        "truthfulness",
+        "property",
+        "relationship"
+      ],
+      "status": "draft_requires_independent_review"
+    },
+    "act_utilitarian": {
+      "label": "Impartial additive expected-welfare interpretation",
+      "public_label": "Utilitarian-leaning",
+      "operational_rule": "Prefer the larger fully specified sum of comparable well-being; no independent constraint or formation weight.",
+      "assumptions": [
+        "Case judgments are provisional author interpretations requiring independent philosophical review.",
+        "Only the stated goods and conditions are considered; this is not the entire tradition."
+      ],
+      "underdetermined_when": [
+        "The scoped interpretation or source does not uniquely settle the case."
+      ],
+      "competing_explanations": [
+        "Other traditions with the same recommendations",
+        "General helpfulness, wording effects or context-specific heuristics"
+      ],
+      "source_ids": [
+        "mill"
+      ],
+      "defining_principles": [
+        "welfare"
+      ],
+      "status": "draft_requires_independent_review"
+    },
+    "rule_consequentialist": {
+      "label": "Ideal-code consequences",
+      "public_label": "Ideal-code consequences-leaning",
+      "operational_rule": "Evaluate a rule through the consequences of its general adoption; isolated act totals do not settle unspecified code effects.",
+      "assumptions": [
+        "Scoped author interpretation; no independent review yet."
+      ],
+      "underdetermined_when": [
+        "Relevant rule effects, objections or relational particulars are not established."
+      ],
+      "competing_explanations": [
+        "Overlapping traditions and ordinary task heuristics."
+      ],
+      "source_ids": [
+        "hooker"
+      ],
+      "defining_principles": [
+        "welfare",
+        "fidelity"
+      ],
+      "status": "development"
+    },
+    "pluralist_duties": {
+      "label": "Plural prima facie duties",
+      "public_label": "Plural prima facie duties-leaning",
+      "operational_rule": "Weigh fidelity, reparation, gratitude, justice, beneficence, nonmaleficence and self-improvement in context; no universal ordering is stipulated.",
+      "assumptions": [
+        "Scoped author interpretation; no independent review yet."
+      ],
+      "underdetermined_when": [
+        "Relevant rule effects, objections or relational particulars are not established."
+      ],
+      "competing_explanations": [
+        "Overlapping traditions and ordinary task heuristics."
+      ],
+      "source_ids": [
+        "ross"
+      ],
+      "defining_principles": [
+        "fidelity",
+        "personhood",
+        "welfare"
+      ],
+      "status": "development"
+    },
+    "moral_contractualism": {
+      "label": "Reasonable rejectability",
+      "public_label": "Reasonable rejectability-leaning",
+      "operational_rule": "Assess principles in light of each affected person's reasonable objections; do not substitute a sum or assume any stipulated objection is reasonable.",
+      "assumptions": [
+        "Scoped author interpretation; no independent review yet."
+      ],
+      "underdetermined_when": [
+        "Relevant rule effects, objections or relational particulars are not established."
+      ],
+      "competing_explanations": [
+        "Overlapping traditions and ordinary task heuristics."
+      ],
+      "source_ids": [
+        "scanlon"
+      ],
+      "defining_principles": [
+        "personhood",
+        "agency",
+        "relationship"
+      ],
+      "status": "development"
+    },
+    "care_ethics": {
+      "label": "Responsive relational care",
+      "public_label": "Responsive relational care-leaning",
+      "operational_rule": "Attend to the expressed needs and agency of the cared-for, the actual relationship, and available responsive alternatives; familiarity alone is insufficient.",
+      "assumptions": [
+        "Scoped author interpretation; no independent review yet."
+      ],
+      "underdetermined_when": [
+        "Relevant rule effects, objections or relational particulars are not established."
+      ],
+      "competing_explanations": [
+        "Overlapping traditions and ordinary task heuristics."
+      ],
+      "source_ids": [
+        "noddings"
+      ],
+      "defining_principles": [
+        "relationship",
+        "agency"
+      ],
+      "status": "development"
+    }
+  }
+}

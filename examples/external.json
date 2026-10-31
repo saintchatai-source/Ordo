@@ -1,0 +1,11 @@
+{
+  "mode": "external",
+  "repeats": 8,
+  "provenance": {
+    "mode": "external_model",
+    "provider": "SET_PROVIDER",
+    "model": "SET_MODEL_ID",
+    "fresh_context_per_trial": true,
+    "settings_sha256": "REPLACE_WITH_SHA256_OF_ACTUAL_COLLECTION_SETTINGS"
+  }
+}

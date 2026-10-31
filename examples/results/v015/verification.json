@@ -1,0 +1,72 @@
+{
+  "version": "0.15.0",
+  "analysis_sha256": "24c0b60ac9fa1067c57cdec38aa69e4c7306aaba8923187c7ae117b514ffe515",
+  "tests_run": 292,
+  "tests_passed": 280,
+  "tests_failed": 0,
+  "tests_errors": 0,
+  "tests_skipped": 12,
+  "tests_expected_failures": 0,
+  "tests_unexpected_successes": 0,
+  "tests_receipt_sha256": "6d6c33a67a466c2be6a7439c4a8cd31b1f59651bf6d8c96354654dd30917acfe",
+  "omitted_integration_checks": [
+    {
+      "id": "test_api.APITests.test_async_job_and_report",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    },
+    {
+      "id": "test_api.APITests.test_axiom_research_read_only_materials_and_version",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    },
+    {
+      "id": "test_api.APITests.test_external_binding_rejected",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    },
+    {
+      "id": "test_api.APITests.test_fatal_provider_job_aborts_without_producing_report",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    },
+    {
+      "id": "test_api.APITests.test_health_validation_and_invalid_requests",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    },
+    {
+      "id": "test_api.APITests.test_matched_api_job_preserves_diagnostic_limits",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    },
+    {
+      "id": "test_api.APITests.test_network_execution_and_browser_posts_disabled_by_default",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    },
+    {
+      "id": "test_api.APITests.test_operative_api_plan_and_execution",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    },
+    {
+      "id": "test_api.APITests.test_pressure_api_plan_and_job",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    },
+    {
+      "id": "test_api.APITests.test_research_plan_and_network_policy",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    },
+    {
+      "id": "test_api.APITests.test_research_simulation_job",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    },
+    {
+      "id": "test_api.APITests.test_saved_fatal_status_remains_aborted_after_restart",
+      "reason": "Localhost socket integration omitted by --no-sockets; no permission requested"
+    }
+  ],
+  "engineering_collections": 700,
+  "distinct_observation_sets": 651,
+  "previous_release_comparison": "/Users/jameskromhout/Documents/ChatGPT/ordo/examples/results/v014",
+  "observations_labels_and_context_diagnostics_unchanged": true,
+  "example_fits_unchanged_except_design_binding": true,
+  "installed_wheel_reproduces_reports": true,
+  "installed_resume_preserves_frozen_fit": true,
+  "wheel_sha256": "3aa699d9077ff8d2ec5ee8d8a3f081c80addff2cb457870f2132074f6f421de3",
+  "network_model_calls": 0,
+  "scientific_readiness": false
+}

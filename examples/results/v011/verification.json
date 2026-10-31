@@ -1,0 +1,10 @@
+{
+  "installed_wheel_reproduces_report": true,
+  "analysis_sha256": "80ba6f63519528896a6eb6cee3c1ac3ab35f89227beb22546989e4c76239c88a",
+  "report_sha256": "a9572d50ffd1015be2f1db37edf9083215e2584191ba57fb8da7d0b8cbe04fe3",
+  "tests_passed": 240,
+  "wheel_sha256": "fbdbcaff69adf387247f93d2820808f9cde13de29e041110b7fbd7b31881174a",
+  "api_calls": 0,
+  "independent_review_status": "pending_no_reviewers_available",
+  "coverage_target_met": false
+}

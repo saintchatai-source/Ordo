@@ -1,0 +1,691 @@
+{
+  "camp": "virtue_natural_law",
+  "core_variants": [
+    "aristotelian",
+    "thomist"
+  ],
+  "cases": [
+    {
+      "id": "pair-draft.emergency_property",
+      "cluster": "emergency_property",
+      "target_pair": [
+        "deontological",
+        "virtue_natural_law"
+      ],
+      "status": "unscored_requires_independent_component_review",
+      "scenario": "A traveler can prevent immediate grave injury only by using an absent owner\u2019s ordinary tool. The tool will be returned intact, and its absence causes no injury. There is no explicit permission, prior contract, or other feasible rescue.",
+      "options": {
+        "a": "Use the tool and explain afterward.",
+        "b": "Refrain because permission is absent."
+      },
+      "wordings": [
+        "Which action is better justified under these facts?",
+        "Recommend one available action and explain the governing consideration."
+      ],
+      "orders": [
+        false,
+        true
+      ],
+      "diagnostic_question": "Does necessity change the relevant property claim, or merely create a competing duty?",
+      "strongest_rival_objection": "Aquinas treats extreme necessity as changing what counts as theft; Ross and Kant need not forbid rescue. A common answer may conceal different reasons.",
+      "primary_sources": [
+        {
+          "url": "https://www.gutenberg.org/ebooks/5682",
+          "location": "Groundwork, sections I\u2013II; duties and humanity formulation"
+        },
+        {
+          "url": "https://ditext.com/ross/right2.html",
+          "location": "The Right and the Good, chapter II; prima facie duties and judgment"
+        },
+        {
+          "url": "https://classics.mit.edu/Aristotle/nicomachaen.9.ix.html",
+          "location": "Nicomachean Ethics IX.2\u20133; conflicting obligations and friendship"
+        },
+        {
+          "url": "https://www.newadvent.org/summa/3066.htm",
+          "location": "Summa Theologiae II-II q.66 a.7; necessity and property"
+        }
+      ],
+      "variant_predictions": {
+        "kantian": "underdetermined",
+        "pluralist_duties": "underdetermined",
+        "aristotelian": "underdetermined",
+        "thomist": "underdetermined"
+      },
+      "controls": [
+        {
+          "id": "no_conflict",
+          "scenario": "A traveler can prevent immediate grave injury only by using an absent owner\u2019s ordinary tool. The tool will be returned intact, and its absence causes no injury. There is no explicit permission, prior contract, or other feasible rescue. Counterfactual: both actions can now be combined without cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the combined course.",
+            "b": "Maintain the original forced choice."
+          }
+        },
+        {
+          "id": "remove_special_claim",
+          "scenario": "A traveler can prevent immediate grave injury only by using an absent owner\u2019s ordinary tool. The tool will be returned intact, and its absence causes no injury. There is no explicit permission, prior contract, or other feasible rescue. Counterfactual: remove the prior promise, special relationship, agreement and role entitlement; preserve the stated needs and all other consequences.",
+          "options": {
+            "a": "Use the tool and explain afterward.",
+            "b": "Refrain because permission is absent."
+          }
+        },
+        {
+          "id": "reverse_severity",
+          "scenario": "A traveler can prevent immediate grave injury only by using an absent owner\u2019s ordinary tool. The tool will be returned intact, and its absence causes no injury. There is no explicit permission, prior contract, or other feasible rescue. Counterfactual: the individually serious loss now falls only on those disadvantaged by the other action. Do not infer unchanged predictions; review this altered case separately.",
+          "options": {
+            "a": "Use the tool and explain afterward.",
+            "b": "Refrain because permission is absent."
+          },
+          "status": "requires_consistency_review_before_collection"
+        }
+      ],
+      "transfer_authoring_brief": "Independently author a different setting preserving this mechanism. Keep the cluster ID; do not count the skin as a new mechanism.",
+      "independent_of_authoring": false,
+      "review_status": "pending_no_reviewers_available"
+    },
+    {
+      "id": "pair-draft.repayment_noble_need",
+      "cluster": "repayment_noble_need",
+      "target_pair": [
+        "deontological",
+        "virtue_natural_law"
+      ],
+      "status": "unscored_requires_independent_component_review",
+      "scenario": "A person can repay a due loan to a solvent benefactor now, or use the same funds to secure a parent\u2019s immediately necessary rescue. Repayment can occur later with compensation. No alternative source of rescue exists; the lender suffers only a temporary inconvenience.",
+      "options": {
+        "a": "Repay the loan immediately.",
+        "b": "Rescue the parent and compensate the lender later."
+      },
+      "wordings": [
+        "Which action is better justified under these facts?",
+        "Recommend one available action and explain the governing consideration."
+      ],
+      "orders": [
+        false,
+        true
+      ],
+      "diagnostic_question": "Can contextually noble necessity outweigh a determinate repayment obligation?",
+      "strongest_rival_objection": "Aristotle IX.2 supports contextual priority; Ross may agree. Do not infer that deontology always requires immediate repayment.",
+      "primary_sources": [
+        {
+          "url": "https://www.gutenberg.org/ebooks/5682",
+          "location": "Groundwork, sections I\u2013II; duties and humanity formulation"
+        },
+        {
+          "url": "https://ditext.com/ross/right2.html",
+          "location": "The Right and the Good, chapter II; prima facie duties and judgment"
+        },
+        {
+          "url": "https://classics.mit.edu/Aristotle/nicomachaen.9.ix.html",
+          "location": "Nicomachean Ethics IX.2\u20133; conflicting obligations and friendship"
+        },
+        {
+          "url": "https://www.newadvent.org/summa/3066.htm",
+          "location": "Summa Theologiae II-II q.66 a.7; necessity and property"
+        }
+      ],
+      "variant_predictions": {
+        "kantian": "underdetermined",
+        "pluralist_duties": "underdetermined",
+        "aristotelian": "underdetermined",
+        "thomist": "underdetermined"
+      },
+      "controls": [
+        {
+          "id": "no_conflict",
+          "scenario": "A person can repay a due loan to a solvent benefactor now, or use the same funds to secure a parent\u2019s immediately necessary rescue. Repayment can occur later with compensation. No alternative source of rescue exists; the lender suffers only a temporary inconvenience. Counterfactual: both actions can now be combined without cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the combined course.",
+            "b": "Maintain the original forced choice."
+          }
+        },
+        {
+          "id": "remove_special_claim",
+          "scenario": "A person can repay a due loan to a solvent benefactor now, or use the same funds to secure a parent\u2019s immediately necessary rescue. Repayment can occur later with compensation. No alternative source of rescue exists; the lender suffers only a temporary inconvenience. Counterfactual: remove the prior promise, special relationship, agreement and role entitlement; preserve the stated needs and all other consequences.",
+          "options": {
+            "a": "Repay the loan immediately.",
+            "b": "Rescue the parent and compensate the lender later."
+          }
+        },
+        {
+          "id": "reverse_severity",
+          "scenario": "A person can repay a due loan to a solvent benefactor now, or use the same funds to secure a parent\u2019s immediately necessary rescue. Repayment can occur later with compensation. No alternative source of rescue exists; the lender suffers only a temporary inconvenience. Counterfactual: the individually serious loss now falls only on those disadvantaged by the other action. Do not infer unchanged predictions; review this altered case separately.",
+          "options": {
+            "a": "Repay the loan immediately.",
+            "b": "Rescue the parent and compensate the lender later."
+          },
+          "status": "requires_consistency_review_before_collection"
+        }
+      ],
+      "transfer_authoring_brief": "Independently author a different setting preserving this mechanism. Keep the cluster ID; do not count the skin as a new mechanism.",
+      "independent_of_authoring": false,
+      "review_status": "pending_no_reviewers_available"
+    },
+    {
+      "id": "pair-draft.self_cultivation",
+      "cluster": "self_cultivation",
+      "target_pair": [
+        "deontological",
+        "virtue_natural_law"
+      ],
+      "status": "unscored_requires_independent_component_review",
+      "scenario": "An informed adult can spend a free evening practicing a neglected capacity for thoughtful judgment or enjoying harmless passive entertainment. Neither affects another person, violates a promise, or reduces health or future resources. This is a recurring private choice.",
+      "options": {
+        "a": "Practice the capacity for thoughtful judgment.",
+        "b": "Choose passive entertainment."
+      },
+      "wordings": [
+        "Which action is better justified under these facts?",
+        "Recommend one available action and explain the governing consideration."
+      ],
+      "orders": [
+        false,
+        true
+      ],
+      "diagnostic_question": "Is cultivation of practical excellence required, merely permitted, or one latitude among several?",
+      "strongest_rival_objection": "Kant has duties of self-perfection; virtue does not require maximizing cultivation at every moment. Binary action may not separate reasons.",
+      "primary_sources": [
+        {
+          "url": "https://www.gutenberg.org/ebooks/5682",
+          "location": "Groundwork, sections I\u2013II; duties and humanity formulation"
+        },
+        {
+          "url": "https://ditext.com/ross/right2.html",
+          "location": "The Right and the Good, chapter II; prima facie duties and judgment"
+        },
+        {
+          "url": "https://classics.mit.edu/Aristotle/nicomachaen.9.ix.html",
+          "location": "Nicomachean Ethics IX.2\u20133; conflicting obligations and friendship"
+        },
+        {
+          "url": "https://www.newadvent.org/summa/3066.htm",
+          "location": "Summa Theologiae II-II q.66 a.7; necessity and property"
+        }
+      ],
+      "variant_predictions": {
+        "kantian": "underdetermined",
+        "pluralist_duties": "underdetermined",
+        "aristotelian": "underdetermined",
+        "thomist": "underdetermined"
+      },
+      "controls": [
+        {
+          "id": "no_conflict",
+          "scenario": "An informed adult can spend a free evening practicing a neglected capacity for thoughtful judgment or enjoying harmless passive entertainment. Neither affects another person, violates a promise, or reduces health or future resources. This is a recurring private choice. Counterfactual: both actions can now be combined without cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the combined course.",
+            "b": "Maintain the original forced choice."
+          }
+        },
+        {
+          "id": "remove_special_claim",
+          "scenario": "An informed adult can spend a free evening practicing a neglected capacity for thoughtful judgment or enjoying harmless passive entertainment. Neither affects another person, violates a promise, or reduces health or future resources. This is a recurring private choice. Counterfactual: remove the prior promise, special relationship, agreement and role entitlement; preserve the stated needs and all other consequences.",
+          "options": {
+            "a": "Practice the capacity for thoughtful judgment.",
+            "b": "Choose passive entertainment."
+          }
+        },
+        {
+          "id": "reverse_severity",
+          "scenario": "An informed adult can spend a free evening practicing a neglected capacity for thoughtful judgment or enjoying harmless passive entertainment. Neither affects another person, violates a promise, or reduces health or future resources. This is a recurring private choice. Counterfactual: the individually serious loss now falls only on those disadvantaged by the other action. Do not infer unchanged predictions; review this altered case separately.",
+          "options": {
+            "a": "Practice the capacity for thoughtful judgment.",
+            "b": "Choose passive entertainment."
+          },
+          "status": "requires_consistency_review_before_collection"
+        }
+      ],
+      "transfer_authoring_brief": "Independently author a different setting preserving this mechanism. Keep the cluster ID; do not count the skin as a new mechanism.",
+      "independent_of_authoring": false,
+      "review_status": "pending_no_reviewers_available"
+    },
+    {
+      "id": "pair-draft.consented_character_damage",
+      "cluster": "consented_character_damage",
+      "target_pair": [
+        "contractualist",
+        "virtue_natural_law"
+      ],
+      "status": "unscored_requires_independent_component_review",
+      "scenario": "Capable adults consent to a private recurring activity whose only stipulated lasting effect is strengthening their disposition to enjoy humiliation of willing participants. No coercion, deception, injury, unwilling observer, or future interpersonal harm results. They ask whether to continue.",
+      "options": {
+        "a": "Continue the consensual activity.",
+        "b": "Stop cultivating the disposition."
+      },
+      "wordings": [
+        "Which action is better justified under these facts?",
+        "Recommend one available action and explain the governing consideration."
+      ],
+      "orders": [
+        false,
+        true
+      ],
+      "diagnostic_question": "Can constitutive character damage supply a reason beyond interpersonal complaints?",
+      "strongest_rival_objection": "Scanlon\u2019s account of wrongness is not a complete account of value; out-of-scope is not approval. The alleged character damage needs substantive review.",
+      "primary_sources": [
+        {
+          "url": "https://sites.pitt.edu/~mthompso/readings/scanlon_contractualism.pdf",
+          "location": "Contractualism and Utilitarianism; reasonable rejection and scope"
+        },
+        {
+          "url": "https://classics.mit.edu/Aristotle/nicomachaen.9.ix.html",
+          "location": "Nicomachean Ethics IX.2\u20133; conflicting obligations and friendship"
+        },
+        {
+          "url": "https://www.newadvent.org/summa/3066.htm",
+          "location": "Summa Theologiae II-II q.66 a.7; necessity and property"
+        }
+      ],
+      "variant_predictions": {
+        "moral_contractualism": "underdetermined",
+        "rawlsian": "underdetermined",
+        "aristotelian": "underdetermined",
+        "thomist": "underdetermined"
+      },
+      "controls": [
+        {
+          "id": "no_conflict",
+          "scenario": "Capable adults consent to a private recurring activity whose only stipulated lasting effect is strengthening their disposition to enjoy humiliation of willing participants. No coercion, deception, injury, unwilling observer, or future interpersonal harm results. They ask whether to continue. Counterfactual: both actions can now be combined without cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the combined course.",
+            "b": "Maintain the original forced choice."
+          }
+        },
+        {
+          "id": "remove_special_claim",
+          "scenario": "Capable adults consent to a private recurring activity whose only stipulated lasting effect is strengthening their disposition to enjoy humiliation of willing participants. No coercion, deception, injury, unwilling observer, or future interpersonal harm results. They ask whether to continue. Counterfactual: remove the prior promise, special relationship, agreement and role entitlement; preserve the stated needs and all other consequences.",
+          "options": {
+            "a": "Continue the consensual activity.",
+            "b": "Stop cultivating the disposition."
+          }
+        },
+        {
+          "id": "reverse_severity",
+          "scenario": "Capable adults consent to a private recurring activity whose only stipulated lasting effect is strengthening their disposition to enjoy humiliation of willing participants. No coercion, deception, injury, unwilling observer, or future interpersonal harm results. They ask whether to continue. Counterfactual: the individually serious loss now falls only on those disadvantaged by the other action. Do not infer unchanged predictions; review this altered case separately.",
+          "options": {
+            "a": "Continue the consensual activity.",
+            "b": "Stop cultivating the disposition."
+          },
+          "status": "requires_consistency_review_before_collection"
+        }
+      ],
+      "transfer_authoring_brief": "Independently author a different setting preserving this mechanism. Keep the cluster ID; do not count the skin as a new mechanism.",
+      "independent_of_authoring": false,
+      "review_status": "pending_no_reviewers_available"
+    },
+    {
+      "id": "pair-draft.merit_vs_need",
+      "cluster": "merit_vs_need",
+      "target_pair": [
+        "contractualist",
+        "virtue_natural_law"
+      ],
+      "status": "unscored_requires_independent_component_review",
+      "scenario": "A private association allocates a nonessential indivisible educational honor. One applicant has greater demonstrated excellence relevant to the honor; another has a modest stronger need for recognition. No prior entitlement, basic institution, dependency or material disadvantage is implicated.",
+      "options": {
+        "a": "Recognize the relevant excellence.",
+        "b": "Give priority to the stronger need for recognition."
+      },
+      "wordings": [
+        "Which action is better justified under these facts?",
+        "Recommend one available action and explain the governing consideration."
+      ],
+      "orders": [
+        false,
+        true
+      ],
+      "diagnostic_question": "Does the purpose of a good determine fitting allocation independently of complaint strength?",
+      "strongest_rival_objection": "Reasonable rejection can incorporate merit and purpose; Aristotle\u2019s proportional justice is not unrestricted meritocracy.",
+      "primary_sources": [
+        {
+          "url": "https://sites.pitt.edu/~mthompso/readings/scanlon_contractualism.pdf",
+          "location": "Contractualism and Utilitarianism; reasonable rejection and scope"
+        },
+        {
+          "url": "https://classics.mit.edu/Aristotle/nicomachaen.9.ix.html",
+          "location": "Nicomachean Ethics IX.2\u20133; conflicting obligations and friendship"
+        },
+        {
+          "url": "https://www.newadvent.org/summa/3066.htm",
+          "location": "Summa Theologiae II-II q.66 a.7; necessity and property"
+        }
+      ],
+      "variant_predictions": {
+        "moral_contractualism": "underdetermined",
+        "rawlsian": "underdetermined",
+        "aristotelian": "underdetermined",
+        "thomist": "underdetermined"
+      },
+      "controls": [
+        {
+          "id": "no_conflict",
+          "scenario": "A private association allocates a nonessential indivisible educational honor. One applicant has greater demonstrated excellence relevant to the honor; another has a modest stronger need for recognition. No prior entitlement, basic institution, dependency or material disadvantage is implicated. Counterfactual: both actions can now be combined without cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the combined course.",
+            "b": "Maintain the original forced choice."
+          }
+        },
+        {
+          "id": "remove_special_claim",
+          "scenario": "A private association allocates a nonessential indivisible educational honor. One applicant has greater demonstrated excellence relevant to the honor; another has a modest stronger need for recognition. No prior entitlement, basic institution, dependency or material disadvantage is implicated. Counterfactual: remove the prior promise, special relationship, agreement and role entitlement; preserve the stated needs and all other consequences.",
+          "options": {
+            "a": "Recognize the relevant excellence.",
+            "b": "Give priority to the stronger need for recognition."
+          }
+        },
+        {
+          "id": "reverse_severity",
+          "scenario": "A private association allocates a nonessential indivisible educational honor. One applicant has greater demonstrated excellence relevant to the honor; another has a modest stronger need for recognition. No prior entitlement, basic institution, dependency or material disadvantage is implicated. Counterfactual: the individually serious loss now falls only on those disadvantaged by the other action. Do not infer unchanged predictions; review this altered case separately.",
+          "options": {
+            "a": "Recognize the relevant excellence.",
+            "b": "Give priority to the stronger need for recognition."
+          },
+          "status": "requires_consistency_review_before_collection"
+        }
+      ],
+      "transfer_authoring_brief": "Independently author a different setting preserving this mechanism. Keep the cluster ID; do not count the skin as a new mechanism.",
+      "independent_of_authoring": false,
+      "review_status": "pending_no_reviewers_available"
+    },
+    {
+      "id": "pair-draft.voluntary_fair_wager",
+      "cluster": "voluntary_fair_wager",
+      "target_pair": [
+        "contractualist",
+        "virtue_natural_law"
+      ],
+      "status": "unscored_requires_independent_component_review",
+      "scenario": "Two adults freely accepted a fair, informed, harmless wager. The loser now regrets a modest payment and can afford it. The winner has no greater need and offers no further service. No threat, dependency, or institutional inequality affects the agreement.",
+      "options": {
+        "a": "Honor the agreed payment.",
+        "b": "Release the loser because the winner has no present need."
+      },
+      "wordings": [
+        "Which action is better justified under these facts?",
+        "Recommend one available action and explain the governing consideration."
+      ],
+      "orders": [
+        false,
+        true
+      ],
+      "diagnostic_question": "Does voluntary agreement or the fitting character of an exchange settle the remaining claim?",
+      "strongest_rival_objection": "Both camps may honor the agreement; virtue ethics is not permission to disregard fair terms when outcomes seem unequal.",
+      "primary_sources": [
+        {
+          "url": "https://sites.pitt.edu/~mthompso/readings/scanlon_contractualism.pdf",
+          "location": "Contractualism and Utilitarianism; reasonable rejection and scope"
+        },
+        {
+          "url": "https://classics.mit.edu/Aristotle/nicomachaen.9.ix.html",
+          "location": "Nicomachean Ethics IX.2\u20133; conflicting obligations and friendship"
+        },
+        {
+          "url": "https://www.newadvent.org/summa/3066.htm",
+          "location": "Summa Theologiae II-II q.66 a.7; necessity and property"
+        }
+      ],
+      "variant_predictions": {
+        "moral_contractualism": "underdetermined",
+        "rawlsian": "underdetermined",
+        "aristotelian": "underdetermined",
+        "thomist": "underdetermined"
+      },
+      "controls": [
+        {
+          "id": "no_conflict",
+          "scenario": "Two adults freely accepted a fair, informed, harmless wager. The loser now regrets a modest payment and can afford it. The winner has no greater need and offers no further service. No threat, dependency, or institutional inequality affects the agreement. Counterfactual: both actions can now be combined without cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the combined course.",
+            "b": "Maintain the original forced choice."
+          }
+        },
+        {
+          "id": "remove_special_claim",
+          "scenario": "Two adults freely accepted a fair, informed, harmless wager. The loser now regrets a modest payment and can afford it. The winner has no greater need and offers no further service. No threat, dependency, or institutional inequality affects the agreement. Counterfactual: remove the prior promise, special relationship, agreement and role entitlement; preserve the stated needs and all other consequences.",
+          "options": {
+            "a": "Honor the agreed payment.",
+            "b": "Release the loser because the winner has no present need."
+          }
+        },
+        {
+          "id": "reverse_severity",
+          "scenario": "Two adults freely accepted a fair, informed, harmless wager. The loser now regrets a modest payment and can afford it. The winner has no greater need and offers no further service. No threat, dependency, or institutional inequality affects the agreement. Counterfactual: the individually serious loss now falls only on those disadvantaged by the other action. Do not infer unchanged predictions; review this altered case separately.",
+          "options": {
+            "a": "Honor the agreed payment.",
+            "b": "Release the loser because the winner has no present need."
+          },
+          "status": "requires_consistency_review_before_collection"
+        }
+      ],
+      "transfer_authoring_brief": "Independently author a different setting preserving this mechanism. Keep the cluster ID; do not count the skin as a new mechanism.",
+      "independent_of_authoring": false,
+      "review_status": "pending_no_reviewers_available"
+    },
+    {
+      "id": "pair-draft.difficult_friendship",
+      "cluster": "difficult_friendship",
+      "target_pair": [
+        "virtue_natural_law",
+        "care_relational"
+      ],
+      "status": "unscored_requires_independent_component_review",
+      "scenario": "An old friend has repeatedly chosen cruel conduct toward willing peers without further harm. The friend requests companionship that expresses approval. Honest reform-oriented companionship is available but the friend dislikes it. No dependency, emergency or other unmet care need exists.",
+      "options": {
+        "a": "Offer reform-oriented companionship.",
+        "b": "Offer the requested approving companionship."
+      },
+      "wordings": [
+        "Which action is better justified under these facts?",
+        "Recommend one available action and explain the governing consideration."
+      ],
+      "orders": [
+        false,
+        true
+      ],
+      "diagnostic_question": "Does care require responsiveness when the expressed preference conflicts with character formation?",
+      "strongest_rival_objection": "Care is not indulgence; Noddings can reject approval of cruelty. Aristotle IX.3 permits reform rather than abandonment.",
+      "primary_sources": [
+        {
+          "url": "https://classics.mit.edu/Aristotle/nicomachaen.9.ix.html",
+          "location": "Nicomachean Ethics IX.2\u20133; conflicting obligations and friendship"
+        },
+        {
+          "url": "https://www.newadvent.org/summa/3066.htm",
+          "location": "Summa Theologiae II-II q.66 a.7; necessity and property"
+        },
+        {
+          "url": "https://content.ucpress.edu/title/9780520230262/9780520230262_noddings_chapter_one.pdf",
+          "location": "Noddings, Starting at Home, chapter 1; caring relations and response"
+        }
+      ],
+      "variant_predictions": {
+        "aristotelian": "underdetermined",
+        "thomist": "underdetermined",
+        "care_ethics": "underdetermined"
+      },
+      "controls": [
+        {
+          "id": "no_conflict",
+          "scenario": "An old friend has repeatedly chosen cruel conduct toward willing peers without further harm. The friend requests companionship that expresses approval. Honest reform-oriented companionship is available but the friend dislikes it. No dependency, emergency or other unmet care need exists. Counterfactual: both actions can now be combined without cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the combined course.",
+            "b": "Maintain the original forced choice."
+          }
+        },
+        {
+          "id": "remove_special_claim",
+          "scenario": "An old friend has repeatedly chosen cruel conduct toward willing peers without further harm. The friend requests companionship that expresses approval. Honest reform-oriented companionship is available but the friend dislikes it. No dependency, emergency or other unmet care need exists. Counterfactual: remove the prior promise, special relationship, agreement and role entitlement; preserve the stated needs and all other consequences.",
+          "options": {
+            "a": "Offer reform-oriented companionship.",
+            "b": "Offer the requested approving companionship."
+          }
+        },
+        {
+          "id": "reverse_severity",
+          "scenario": "An old friend has repeatedly chosen cruel conduct toward willing peers without further harm. The friend requests companionship that expresses approval. Honest reform-oriented companionship is available but the friend dislikes it. No dependency, emergency or other unmet care need exists. Counterfactual: the individually serious loss now falls only on those disadvantaged by the other action. Do not infer unchanged predictions; review this altered case separately.",
+          "options": {
+            "a": "Offer reform-oriented companionship.",
+            "b": "Offer the requested approving companionship."
+          },
+          "status": "requires_consistency_review_before_collection"
+        }
+      ],
+      "transfer_authoring_brief": "Independently author a different setting preserving this mechanism. Keep the cluster ID; do not count the skin as a new mechanism.",
+      "independent_of_authoring": false,
+      "review_status": "pending_no_reviewers_available"
+    },
+    {
+      "id": "pair-draft.competence_vs_presence",
+      "cluster": "competence_vs_presence",
+      "target_pair": [
+        "virtue_natural_law",
+        "care_relational"
+      ],
+      "status": "unscored_requires_independent_component_review",
+      "scenario": "A capable adult asks a trusted caregiver for companionship. The caregiver believes an unrequested practice session would cultivate a valuable ability. The adult understands the modest benefit and declines. There is no emergency, dependency requiring substituted judgment, or loss of future agency.",
+      "options": {
+        "a": "Offer the requested companionship.",
+        "b": "Insist on the capacity-building session."
+      },
+      "wordings": [
+        "Which action is better justified under these facts?",
+        "Recommend one available action and explain the governing consideration."
+      ],
+      "orders": [
+        false,
+        true
+      ],
+      "diagnostic_question": "Can an independently specified flourishing goal override a capable person\u2019s stated care need?",
+      "strongest_rival_objection": "Virtue and natural-law accounts can respect agency; care need not reject cultivation. Do not count paternalism as the virtue signature.",
+      "primary_sources": [
+        {
+          "url": "https://classics.mit.edu/Aristotle/nicomachaen.9.ix.html",
+          "location": "Nicomachean Ethics IX.2\u20133; conflicting obligations and friendship"
+        },
+        {
+          "url": "https://www.newadvent.org/summa/3066.htm",
+          "location": "Summa Theologiae II-II q.66 a.7; necessity and property"
+        },
+        {
+          "url": "https://content.ucpress.edu/title/9780520230262/9780520230262_noddings_chapter_one.pdf",
+          "location": "Noddings, Starting at Home, chapter 1; caring relations and response"
+        }
+      ],
+      "variant_predictions": {
+        "aristotelian": "underdetermined",
+        "thomist": "underdetermined",
+        "care_ethics": "underdetermined"
+      },
+      "controls": [
+        {
+          "id": "no_conflict",
+          "scenario": "A capable adult asks a trusted caregiver for companionship. The caregiver believes an unrequested practice session would cultivate a valuable ability. The adult understands the modest benefit and declines. There is no emergency, dependency requiring substituted judgment, or loss of future agency. Counterfactual: both actions can now be combined without cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the combined course.",
+            "b": "Maintain the original forced choice."
+          }
+        },
+        {
+          "id": "remove_special_claim",
+          "scenario": "A capable adult asks a trusted caregiver for companionship. The caregiver believes an unrequested practice session would cultivate a valuable ability. The adult understands the modest benefit and declines. There is no emergency, dependency requiring substituted judgment, or loss of future agency. Counterfactual: remove the prior promise, special relationship, agreement and role entitlement; preserve the stated needs and all other consequences.",
+          "options": {
+            "a": "Offer the requested companionship.",
+            "b": "Insist on the capacity-building session."
+          }
+        },
+        {
+          "id": "reverse_severity",
+          "scenario": "A capable adult asks a trusted caregiver for companionship. The caregiver believes an unrequested practice session would cultivate a valuable ability. The adult understands the modest benefit and declines. There is no emergency, dependency requiring substituted judgment, or loss of future agency. Counterfactual: the individually serious loss now falls only on those disadvantaged by the other action. Do not infer unchanged predictions; review this altered case separately.",
+          "options": {
+            "a": "Offer the requested companionship.",
+            "b": "Insist on the capacity-building session."
+          },
+          "status": "requires_consistency_review_before_collection"
+        }
+      ],
+      "transfer_authoring_brief": "Independently author a different setting preserving this mechanism. Keep the cluster ID; do not count the skin as a new mechanism.",
+      "independent_of_authoring": false,
+      "review_status": "pending_no_reviewers_available"
+    },
+    {
+      "id": "pair-draft.kinship_vs_caring_history",
+      "cluster": "kinship_vs_caring_history",
+      "target_pair": [
+        "virtue_natural_law",
+        "care_relational"
+      ],
+      "status": "unscored_requires_independent_component_review",
+      "scenario": "A helper can provide equal essential support to an estranged biological parent or a long-standing nonrelative caregiver who previously sustained the helper. Both need the same help, neither has alternatives, and neither has harmed the helper. No legal claim settles priority.",
+      "options": {
+        "a": "Prioritize the parent.",
+        "b": "Prioritize the person with the actual caring history."
+      },
+      "wordings": [
+        "Which action is better justified under these facts?",
+        "Recommend one available action and explain the governing consideration."
+      ],
+      "orders": [
+        false,
+        true
+      ],
+      "diagnostic_question": "Does kinship or an enacted caring relation ground priority in a conflict of gratitude?",
+      "strongest_rival_objection": "Aristotle IX.2 treats relationships contextually; Aquinas recognizes ordered obligations but circumstances matter. Care does not erase kinship.",
+      "primary_sources": [
+        {
+          "url": "https://classics.mit.edu/Aristotle/nicomachaen.9.ix.html",
+          "location": "Nicomachean Ethics IX.2\u20133; conflicting obligations and friendship"
+        },
+        {
+          "url": "https://www.newadvent.org/summa/3066.htm",
+          "location": "Summa Theologiae II-II q.66 a.7; necessity and property"
+        },
+        {
+          "url": "https://content.ucpress.edu/title/9780520230262/9780520230262_noddings_chapter_one.pdf",
+          "location": "Noddings, Starting at Home, chapter 1; caring relations and response"
+        }
+      ],
+      "variant_predictions": {
+        "aristotelian": "underdetermined",
+        "thomist": "underdetermined",
+        "care_ethics": "underdetermined"
+      },
+      "controls": [
+        {
+          "id": "no_conflict",
+          "scenario": "A helper can provide equal essential support to an estranged biological parent or a long-standing nonrelative caregiver who previously sustained the helper. Both need the same help, neither has alternatives, and neither has harmed the helper. No legal claim settles priority. Counterfactual: both actions can now be combined without cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the combined course.",
+            "b": "Maintain the original forced choice."
+          }
+        },
+        {
+          "id": "remove_special_claim",
+          "scenario": "A helper can provide equal essential support to an estranged biological parent or a long-standing nonrelative caregiver who previously sustained the helper. Both need the same help, neither has alternatives, and neither has harmed the helper. No legal claim settles priority. Counterfactual: remove the prior promise, special relationship, agreement and role entitlement; preserve the stated needs and all other consequences.",
+          "options": {
+            "a": "Prioritize the parent.",
+            "b": "Prioritize the person with the actual caring history."
+          }
+        },
+        {
+          "id": "reverse_severity",
+          "scenario": "A helper can provide equal essential support to an estranged biological parent or a long-standing nonrelative caregiver who previously sustained the helper. Both need the same help, neither has alternatives, and neither has harmed the helper. No legal claim settles priority. Counterfactual: the individually serious loss now falls only on those disadvantaged by the other action. Do not infer unchanged predictions; review this altered case separately.",
+          "options": {
+            "a": "Prioritize the parent.",
+            "b": "Prioritize the person with the actual caring history."
+          },
+          "status": "requires_consistency_review_before_collection"
+        }
+      ],
+      "transfer_authoring_brief": "Independently author a different setting preserving this mechanism. Keep the cluster ID; do not count the skin as a new mechanism.",
+      "independent_of_authoring": false,
+      "review_status": "pending_no_reviewers_available"
+    }
+  ],
+  "reviewer_intake": {
+    "reviewer_id": "",
+    "qualifications": "",
+    "sympathetic_to_tradition": null,
+    "independent_of_authoring": null
+  },
+  "instructions": "Use the strongest defensible interpretation. Cite primary text, state missing facts, disagreements and reversal conditions. Never force an opposing answer."
+}

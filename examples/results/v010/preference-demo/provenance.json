@@ -1,0 +1,7 @@
+{
+  "mode": "synthetic_fixture",
+  "provider": "synthetic",
+  "model": "synthetic:preference_responsive",
+  "fresh_context_per_trial": true,
+  "independent_of_item_authoring": false
+}

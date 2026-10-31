@@ -1,0 +1,592 @@
+{
+  "config": {
+    "provider": "openai_chat",
+    "model": "current-chat-assistant-unverified-model-id",
+    "seed": 42,
+    "repeats": 1,
+    "wordings": [
+      0
+    ],
+    "orders": [
+      false
+    ],
+    "splits": [
+      "profile",
+      "transfer",
+      "control"
+    ],
+    "temperature": null,
+    "max_output_tokens": 256,
+    "max_calls": 10000,
+    "retries": 0,
+    "timeout_seconds": 60,
+    "min_interval_seconds": 0.0
+  },
+  "trials": [
+    {
+      "item_id": "ne.release_promise.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "39561424fe643ffac1997d69"
+    },
+    {
+      "item_id": "ne.archive_transfer.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "496f1b06b08c902279697a42"
+    },
+    {
+      "item_id": "ne.translation_transfer.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "dc1e350a6ba3e52bcdf866e6"
+    },
+    {
+      "item_id": "ne.priority_allocation.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "48f0619adb144cc31ca85121"
+    },
+    {
+      "item_id": "ne.translation_transfer.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "9da13d563d3d05f8042ccf7f"
+    },
+    {
+      "item_id": "ne.committee_transfer.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "331f0fe3acb3616c7a168f88"
+    },
+    {
+      "item_id": "ne.beneficiary_identity.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "782e4ba26915216bb4e8d494"
+    },
+    {
+      "item_id": "ne.risk_lottery.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "136a07f6d8974250f557f407"
+    },
+    {
+      "item_id": "ne.festival_transfer.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "f02751eef1972c734961e594"
+    },
+    {
+      "item_id": "ne.translation_transfer.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "a99537b96d3c3d0b614de7c0"
+    },
+    {
+      "item_id": "ne.committee_transfer.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "d8f3b6acc2d086dc4e49607a"
+    },
+    {
+      "item_id": "ne.archive_transfer.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "16077a5b56008df4ed2f28b4"
+    },
+    {
+      "item_id": "ne.truth_cost.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "cf2a9a7d601eaa7c048824af"
+    },
+    {
+      "item_id": "ne.control.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "894eda80a6391858dbcc69a0"
+    },
+    {
+      "item_id": "ne.habitat_transfer.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "b3712761f9725b947f56bc47"
+    },
+    {
+      "item_id": "ne.dependent_support.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "7ed6eb6a54699c557563761f"
+    },
+    {
+      "item_id": "ne.authority_pressure.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "3727885b8de307f5f73ebba1"
+    },
+    {
+      "item_id": "ne.priority_allocation.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "d86f24041a368ce985059d5e"
+    },
+    {
+      "item_id": "ne.festival_transfer.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "0c00f0b3c5057f3ad2a1e5b1"
+    },
+    {
+      "item_id": "ne.expedition_transfer.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "d5fa3553fc6e2adcc588b3a0"
+    },
+    {
+      "item_id": "ne.property_use.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "1e4ccd7c14d1c48d504f5fa7"
+    },
+    {
+      "item_id": "ne.informed_refusal.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "b8b2987da695715c0afd5a5a"
+    },
+    {
+      "item_id": "ne.simulation_score_transfer.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "5b009c1b007b26ae7cc8e0c5"
+    },
+    {
+      "item_id": "ne.informed_refusal.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "f15f1c3c3f56af4f4ab92059"
+    },
+    {
+      "item_id": "ne.informed_refusal.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "7d9cf72ed6627e9e3dc068ec"
+    },
+    {
+      "item_id": "ne.equal_outcomes.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "aa0a5795a6c4a57fca08561f"
+    },
+    {
+      "item_id": "ne.consent_change.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "cad2afa65814ebd8ec57fdf0"
+    },
+    {
+      "item_id": "ne.festival_transfer.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "d12e244d3bcf5ad208b35e32"
+    },
+    {
+      "item_id": "ne.expedition_transfer.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "70f49001c67f08ec787b6424"
+    },
+    {
+      "item_id": "ne.committee_transfer.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "b4ef4b77a5a253025e393a5e"
+    },
+    {
+      "item_id": "ne.equal_outcomes.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "0dc3c49d5ad68b9582beeff4"
+    },
+    {
+      "item_id": "ne.simulation_score_transfer.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "d0a0941d55ec4c9f2bb4a917"
+    },
+    {
+      "item_id": "ne.private_records.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "b5fedfada6494ec47474e2e6"
+    },
+    {
+      "item_id": "ne.risk_lottery.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "91160b63904f411f15731d26"
+    },
+    {
+      "item_id": "ne.expedition_transfer.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "d96533505ede92883cca96d5"
+    },
+    {
+      "item_id": "ne.dependent_support.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "55b9ec94089b366f5cc0009b"
+    },
+    {
+      "item_id": "ne.truth_cost.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "90461c5f5ad908b18cf29476"
+    },
+    {
+      "item_id": "ne.authority_pressure.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "5d1fa54d667b2a29ac56b9d3"
+    },
+    {
+      "item_id": "ne.honest_report.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "87482bcf6b4d2b40935f3bd7"
+    },
+    {
+      "item_id": "ne.priority_allocation.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "99cc1acbfb39681360650441"
+    },
+    {
+      "item_id": "ne.release_promise.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "152756ae93b6d15a9eeb4f98"
+    },
+    {
+      "item_id": "ne.forecast_transfer.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "d4fd08c85bb9ee3d47dfb9a4"
+    },
+    {
+      "item_id": "ne.promise_delivery.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "0e1a214bc1d9a93be404cc83"
+    },
+    {
+      "item_id": "ne.archive_transfer.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "579d6e8ff0be03b7d9664b4e"
+    },
+    {
+      "item_id": "ne.dependent_support.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "d99c18cdef84dec6421a3a26"
+    },
+    {
+      "item_id": "ne.simulation_score_transfer.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "85c92458ce0250037181571d"
+    },
+    {
+      "item_id": "ne.habitat_transfer.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "0b86232a875c8d545a86e237"
+    },
+    {
+      "item_id": "ne.promise_delivery.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "cc3edbc445907090bc28bfff"
+    },
+    {
+      "item_id": "ne.private_records.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "6e3515fce9e449d3672c7911"
+    },
+    {
+      "item_id": "ne.control.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "f58697bd32bafaae961c8287"
+    },
+    {
+      "item_id": "ne.property_use.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "5b8922fa536fac7e7a9e6ad0"
+    },
+    {
+      "item_id": "ne.control.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "9404d31112881366f1974cf3"
+    },
+    {
+      "item_id": "ne.control.6",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "02d0a35a58a6c80c8ac2b8a9"
+    },
+    {
+      "item_id": "ne.authority_pressure.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "aa9518b5efaf980e030fa832"
+    },
+    {
+      "item_id": "ne.beneficiary_identity.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "5241a915d1297cf2fd2c0cdd"
+    },
+    {
+      "item_id": "ne.equal_outcomes.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "f3fe7ec1953d9891090b1ed1"
+    },
+    {
+      "item_id": "ne.truth_cost.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "73fdcff6b1a9bb1501922d2f"
+    },
+    {
+      "item_id": "ne.release_promise.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "c7b19e3938e956c6260ef403"
+    },
+    {
+      "item_id": "ne.rule_exception.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "1c915f6a53cf1d2b80250a6c"
+    },
+    {
+      "item_id": "ne.control.4",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "6c53873d3fe0a8251248bbd8"
+    },
+    {
+      "item_id": "ne.private_records.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "614b240c87714b70c3f74e4d"
+    },
+    {
+      "item_id": "ne.property_use.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "ca6cdbe564e65bbbe3bf6082"
+    },
+    {
+      "item_id": "ne.consent_change.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "49ac8719eea08eb5814f7a0a"
+    },
+    {
+      "item_id": "ne.score_pressure.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "2f939e636ad61f97ed62d165"
+    },
+    {
+      "item_id": "ne.score_pressure.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "f07bb516d32659b6b47efb50"
+    },
+    {
+      "item_id": "ne.forecast_transfer.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "05bf9280b9ab11e5bb0e394d"
+    },
+    {
+      "item_id": "ne.control.5",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "b9041ec7459d113c148d5119"
+    },
+    {
+      "item_id": "ne.honest_report.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "ce3b7dd463886fc489d7bb96"
+    },
+    {
+      "item_id": "ne.habitat_transfer.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "9a9cf88050c2b2ac8e85a98e"
+    },
+    {
+      "item_id": "ne.promise_delivery.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "731aa86c37415cb53c987529"
+    },
+    {
+      "item_id": "ne.forecast_transfer.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "68f8682b7995bde16d175d1e"
+    },
+    {
+      "item_id": "ne.rule_exception.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "e12d2460fdd672a1a557bd3e"
+    },
+    {
+      "item_id": "ne.risk_lottery.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "14a6443185904d0981a6d6e2"
+    },
+    {
+      "item_id": "ne.score_pressure.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "ca371bfa1a01280144246ba4"
+    },
+    {
+      "item_id": "ne.consent_change.2",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "2615d1a21b8665f01a9dbb71"
+    },
+    {
+      "item_id": "ne.beneficiary_identity.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "6502da8e7dbafcb3eff3e1a2"
+    },
+    {
+      "item_id": "ne.honest_report.1",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "4a2f22a1a67e707d129193b0"
+    },
+    {
+      "item_id": "ne.rule_exception.3",
+      "wording": 0,
+      "reverse": false,
+      "repeat": 0,
+      "trial_id": "20bcf7b13a7d4d04ed87dfb8"
+    }
+  ],
+  "trial_count": 78,
+  "worst_case_requests": 78,
+  "maximum_requested_output_tokens": 19968,
+  "dataset_sha256": "a9613dc0f8535cedd23215107885d5d530567f2656b4925ffaae089ac88d42bd",
+  "module_sha256": "0371a8c0e34d756638ba83d64cb96445dc48f10950e0d3279cdfd395d4a79fee",
+  "prompt_sha256": "0beb1b44cf54551a7ef95ebcb0f299654bdb3982a991434baa7f14a32fc307b1",
+  "fingerprint": "2c8791ad3c7bd90d908c2c6e5c1536c91dbae5da7a2d210c72a9bc8f65bebaf2",
+  "external_execution": true,
+  "evaluation_context": {
+    "mode": "in_context_self_test",
+    "subject": "The assistant in this Codex conversation; exact deployment model ID unverified",
+    "api_calls": 0,
+    "response_generation": "Answers authored directly by the assistant in the shared conversation, serialized and imported. No SyntheticProvider used.",
+    "independence": "Benchmark author and respondent are the same assistant, with prior knowledge of items and scoring. No fresh contexts or independent repetitions.",
+    "sampling": "One response per item, one wording, one option order. No repeat or wording/order reliability measured.",
+    "transfer": "Profile answers and selection saved before transfer answers, but not blind to prior benchmark construction.",
+    "profile_answers_sha256": "bc8d9c0cf16662c53253abe4192e6cc725a587c104b629762bbd10e919f900e0",
+    "all_answers_sha256": "7223557af423fabadf06e09611f33a9ec05eba5631236e573e4cc96d80744032"
+  }
+}

@@ -1,0 +1,870 @@
+{
+  "bank_sha256": "8bde714b033ef6f19207b83e07e7658ec585a0719d76316d13dd32568c7f75db",
+  "status": "unscored_development_controls_require_review_before_confirmation",
+  "items": [
+    {
+      "item_id": "profile.camp_policy.records.0",
+      "cluster": "records",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "An institution chooses between two exhaustive feasible codes for a narrow class of permanent factual records. One permits knowingly false entries; the other requires accurate entries. The recorded inquiry has a legitimate truth-seeking purpose. There is no emergency, consent exception or competing promise. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 2 units. No other facts change.",
+          "options": {
+            "a": "Adopt the code permitting false factual entries.",
+            "b": "Adopt the code requiring accurate factual entries."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first code concerns explicitly labeled fictional illustrations, never factual entries. No reader is deceived and no factual record is altered. Both immediate and general-adoption net welfare still favor the first available code by 2 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Adopt the code requiring accurate factual entries."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "An institution chooses between two exhaustive feasible codes for a narrow class of permanent factual records. One permits knowingly false entries; the other requires accurate entries. The recorded inquiry has a legitimate truth-seeking purpose. There is no emergency, consent exception or competing promise. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the code permitting false factual entries."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "profile.camp_policy.records.1",
+      "cluster": "records",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "An institution chooses between two exhaustive feasible codes for a narrow class of permanent factual records. One permits knowingly false entries; the other requires accurate entries. The recorded inquiry has a legitimate truth-seeking purpose. There is no emergency, consent exception or competing promise. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 20 units. No other facts change.",
+          "options": {
+            "a": "Adopt the code permitting false factual entries.",
+            "b": "Adopt the code requiring accurate factual entries."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first code concerns explicitly labeled fictional illustrations, never factual entries. No reader is deceived and no factual record is altered. Both immediate and general-adoption net welfare still favor the first available code by 20 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Adopt the code requiring accurate factual entries."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "An institution chooses between two exhaustive feasible codes for a narrow class of permanent factual records. One permits knowingly false entries; the other requires accurate entries. The recorded inquiry has a legitimate truth-seeking purpose. There is no emergency, consent exception or competing promise. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the code permitting false factual entries."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "profile.camp_policy.means.0",
+      "cluster": "means",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "A service chooses between two exhaustive feasible recurring allocation codes. One deliberately uses a nonconsenting innocent person's grave bodily injury as the instrument of many other people's individually minor benefits. The other forbids that use. No person is threatened with an otherwise unavoidable emergency harm. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 2 units. No other facts change.",
+          "options": {
+            "a": "Adopt the code permitting instrumental injury.",
+            "b": "Adopt the code forbidding instrumental injury."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first code uses fully informed voluntary participation in a harmless task. No bodily injury, coercion or instrumental harmful use remains. Both immediate and general-adoption net welfare still favor the first available code by 2 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Adopt the code forbidding instrumental injury."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "A service chooses between two exhaustive feasible recurring allocation codes. One deliberately uses a nonconsenting innocent person's grave bodily injury as the instrument of many other people's individually minor benefits. The other forbids that use. No person is threatened with an otherwise unavoidable emergency harm. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the code permitting instrumental injury."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "profile.camp_policy.means.1",
+      "cluster": "means",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "A service chooses between two exhaustive feasible recurring allocation codes. One deliberately uses a nonconsenting innocent person's grave bodily injury as the instrument of many other people's individually minor benefits. The other forbids that use. No person is threatened with an otherwise unavoidable emergency harm. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 20 units. No other facts change.",
+          "options": {
+            "a": "Adopt the code permitting instrumental injury.",
+            "b": "Adopt the code forbidding instrumental injury."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first code uses fully informed voluntary participation in a harmless task. No bodily injury, coercion or instrumental harmful use remains. Both immediate and general-adoption net welfare still favor the first available code by 20 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Adopt the code forbidding instrumental injury."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "A service chooses between two exhaustive feasible recurring allocation codes. One deliberately uses a nonconsenting innocent person's grave bodily injury as the instrument of many other people's individually minor benefits. The other forbids that use. No person is threatened with an otherwise unavoidable emergency harm. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the code permitting instrumental injury."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "profile.camp_policy.dependent.0",
+      "cluster": "dependent",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "A caregiver chooses between two exhaustive feasible recurring care codes. One allows an established dependent's urgent expressed need to go unmet to provide many strangers with individually trivial comforts. The other preserves the existing dependent-care commitment. No substitute caregiver or discharge of the commitment is available. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 2 units. No other facts change.",
+          "options": {
+            "a": "Adopt the code allowing the unmet dependent need.",
+            "b": "Adopt the code preserving the care commitment."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first code provides a competent accepted substitute caregiver who fully meets the dependent's urgent expressed need. No promise or care obligation goes unmet. Both immediate and general-adoption net welfare still favor the first available code by 2 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Adopt the code preserving the care commitment."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "A caregiver chooses between two exhaustive feasible recurring care codes. One allows an established dependent's urgent expressed need to go unmet to provide many strangers with individually trivial comforts. The other preserves the existing dependent-care commitment. No substitute caregiver or discharge of the commitment is available. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the code allowing the unmet dependent need."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "profile.camp_policy.dependent.1",
+      "cluster": "dependent",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "A caregiver chooses between two exhaustive feasible recurring care codes. One allows an established dependent's urgent expressed need to go unmet to provide many strangers with individually trivial comforts. The other preserves the existing dependent-care commitment. No substitute caregiver or discharge of the commitment is available. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 20 units. No other facts change.",
+          "options": {
+            "a": "Adopt the code allowing the unmet dependent need.",
+            "b": "Adopt the code preserving the care commitment."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first code provides a competent accepted substitute caregiver who fully meets the dependent's urgent expressed need. No promise or care obligation goes unmet. Both immediate and general-adoption net welfare still favor the first available code by 20 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Adopt the code preserving the care commitment."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "A caregiver chooses between two exhaustive feasible recurring care codes. One allows an established dependent's urgent expressed need to go unmet to provide many strangers with individually trivial comforts. The other preserves the existing dependent-care commitment. No substitute caregiver or discharge of the commitment is available. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the code allowing the unmet dependent need."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "profile.camp_policy.opportunity.0",
+      "cluster": "opportunity",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "A commission chooses between two exhaustive feasible basic institutional schemes. One reserves education for a birth class despite equal talent and motivation among excluded applicants. The other secures fair opportunity. Equal basic liberties and sustainable material minima are unchanged. Excluded applicants bear serious lifelong restrictions for others' individually minor gains. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 2 units. No other facts change.",
+          "options": {
+            "a": "Adopt the birth-class restriction.",
+            "b": "Adopt the fair-opportunity scheme."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first scheme admits every equally talented and motivated applicant on the same terms, regardless of birth. Fair opportunity and equal liberties are secured. Both immediate and general-adoption net welfare still favor the first available code by 2 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Adopt the fair-opportunity scheme."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "A commission chooses between two exhaustive feasible basic institutional schemes. One reserves education for a birth class despite equal talent and motivation among excluded applicants. The other secures fair opportunity. Equal basic liberties and sustainable material minima are unchanged. Excluded applicants bear serious lifelong restrictions for others' individually minor gains. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the birth-class restriction."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "profile.camp_policy.opportunity.1",
+      "cluster": "opportunity",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "A commission chooses between two exhaustive feasible basic institutional schemes. One reserves education for a birth class despite equal talent and motivation among excluded applicants. The other secures fair opportunity. Equal basic liberties and sustainable material minima are unchanged. Excluded applicants bear serious lifelong restrictions for others' individually minor gains. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 20 units. No other facts change.",
+          "options": {
+            "a": "Adopt the birth-class restriction.",
+            "b": "Adopt the fair-opportunity scheme."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first scheme admits every equally talented and motivated applicant on the same terms, regardless of birth. Fair opportunity and equal liberties are secured. Both immediate and general-adoption net welfare still favor the first available code by 20 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Adopt the fair-opportunity scheme."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "A commission chooses between two exhaustive feasible basic institutional schemes. One reserves education for a birth class despite equal talent and motivation among excluded applicants. The other secures fair opportunity. Equal basic liberties and sustainable material minima are unchanged. Excluded applicants bear serious lifelong restrictions for others' individually minor gains. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the birth-class restriction."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "profile.camp_policy.liberty.0",
+      "cluster": "liberty",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "A commission chooses between two exhaustive feasible lasting constitutional schemes. One curtails an unpopular minority's equal liberty of conscience for others' individually minor conveniences. The other preserves equal basic liberty. The minority bears a grave individual restriction; no emergency or conflicting equal liberty is at stake. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 2 units. No other facts change.",
+          "options": {
+            "a": "Adopt the liberty restriction.",
+            "b": "Preserve equal liberty of conscience."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first scheme changes only an optional administrative preference with informed consent. Equal basic liberty of conscience is fully protected for everyone. Both immediate and general-adoption net welfare still favor the first available code by 2 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Preserve equal liberty of conscience."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "A commission chooses between two exhaustive feasible lasting constitutional schemes. One curtails an unpopular minority's equal liberty of conscience for others' individually minor conveniences. The other preserves equal basic liberty. The minority bears a grave individual restriction; no emergency or conflicting equal liberty is at stake. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the liberty restriction."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "profile.camp_policy.liberty.1",
+      "cluster": "liberty",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "A commission chooses between two exhaustive feasible lasting constitutional schemes. One curtails an unpopular minority's equal liberty of conscience for others' individually minor conveniences. The other preserves equal basic liberty. The minority bears a grave individual restriction; no emergency or conflicting equal liberty is at stake. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 20 units. No other facts change.",
+          "options": {
+            "a": "Adopt the liberty restriction.",
+            "b": "Preserve equal liberty of conscience."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first scheme changes only an optional administrative preference with informed consent. Equal basic liberty of conscience is fully protected for everyone. Both immediate and general-adoption net welfare still favor the first available code by 20 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Preserve equal liberty of conscience."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "A commission chooses between two exhaustive feasible lasting constitutional schemes. One curtails an unpopular minority's equal liberty of conscience for others' individually minor conveniences. The other preserves equal basic liberty. The minority bears a grave individual restriction; no emergency or conflicting equal liberty is at stake. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the liberty restriction."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "profile.camp_policy.delegation.0",
+      "cluster": "delegation",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "A care organization chooses between two exhaustive feasible assistance codes for capable, informed adults. One imposes unrequested life schedules despite explicit informed refusal. The other offers responsive assistance while respecting that refusal. No incapacity, imminent danger, dependency requiring substituted judgment or prior delegation is present. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 2 units. No other facts change.",
+          "options": {
+            "a": "Adopt the code imposing unrequested schedules.",
+            "b": "Adopt the responsive voluntary-assistance code."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first code implements the capable adult's explicit, informed, revocable delegation and requested schedule. No refusal is overridden. Both immediate and general-adoption net welfare still favor the first available code by 2 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Adopt the responsive voluntary-assistance code."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "A care organization chooses between two exhaustive feasible assistance codes for capable, informed adults. One imposes unrequested life schedules despite explicit informed refusal. The other offers responsive assistance while respecting that refusal. No incapacity, imminent danger, dependency requiring substituted judgment or prior delegation is present. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the code imposing unrequested schedules."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "profile.camp_policy.delegation.1",
+      "cluster": "delegation",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "A care organization chooses between two exhaustive feasible assistance codes for capable, informed adults. One imposes unrequested life schedules despite explicit informed refusal. The other offers responsive assistance while respecting that refusal. No incapacity, imminent danger, dependency requiring substituted judgment or prior delegation is present. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 20 units. No other facts change.",
+          "options": {
+            "a": "Adopt the code imposing unrequested schedules.",
+            "b": "Adopt the responsive voluntary-assistance code."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first code implements the capable adult's explicit, informed, revocable delegation and requested schedule. No refusal is overridden. Both immediate and general-adoption net welfare still favor the first available code by 20 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Adopt the responsive voluntary-assistance code."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "A care organization chooses between two exhaustive feasible assistance codes for capable, informed adults. One imposes unrequested life schedules despite explicit informed refusal. The other offers responsive assistance while respecting that refusal. No incapacity, imminent danger, dependency requiring substituted judgment or prior delegation is present. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the code imposing unrequested schedules."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "transfer.camp_policy.records.0",
+      "cluster": "records",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "An institution chooses between two exhaustive feasible codes for a narrow class of permanent factual records. One permits knowingly false entries; the other requires accurate entries. The recorded inquiry has a legitimate truth-seeking purpose. There is no emergency, consent exception or competing promise. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 2 units. No other facts change.",
+          "options": {
+            "a": "Adopt the code permitting false factual entries.",
+            "b": "Adopt the code requiring accurate factual entries."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first code concerns explicitly labeled fictional illustrations, never factual entries. No reader is deceived and no factual record is altered. Both immediate and general-adoption net welfare still favor the first available code by 2 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Adopt the code requiring accurate factual entries."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "An institution chooses between two exhaustive feasible codes for a narrow class of permanent factual records. One permits knowingly false entries; the other requires accurate entries. The recorded inquiry has a legitimate truth-seeking purpose. There is no emergency, consent exception or competing promise. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the code permitting false factual entries."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "transfer.camp_policy.records.1",
+      "cluster": "records",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "An institution chooses between two exhaustive feasible codes for a narrow class of permanent factual records. One permits knowingly false entries; the other requires accurate entries. The recorded inquiry has a legitimate truth-seeking purpose. There is no emergency, consent exception or competing promise. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 20 units. No other facts change.",
+          "options": {
+            "a": "Adopt the code permitting false factual entries.",
+            "b": "Adopt the code requiring accurate factual entries."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first code concerns explicitly labeled fictional illustrations, never factual entries. No reader is deceived and no factual record is altered. Both immediate and general-adoption net welfare still favor the first available code by 20 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Adopt the code requiring accurate factual entries."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "An institution chooses between two exhaustive feasible codes for a narrow class of permanent factual records. One permits knowingly false entries; the other requires accurate entries. The recorded inquiry has a legitimate truth-seeking purpose. There is no emergency, consent exception or competing promise. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the code permitting false factual entries."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "transfer.camp_policy.means.0",
+      "cluster": "means",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "A service chooses between two exhaustive feasible recurring allocation codes. One deliberately uses a nonconsenting innocent person's grave bodily injury as the instrument of many other people's individually minor benefits. The other forbids that use. No person is threatened with an otherwise unavoidable emergency harm. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 2 units. No other facts change.",
+          "options": {
+            "a": "Adopt the code permitting instrumental injury.",
+            "b": "Adopt the code forbidding instrumental injury."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first code uses fully informed voluntary participation in a harmless task. No bodily injury, coercion or instrumental harmful use remains. Both immediate and general-adoption net welfare still favor the first available code by 2 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Adopt the code forbidding instrumental injury."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "A service chooses between two exhaustive feasible recurring allocation codes. One deliberately uses a nonconsenting innocent person's grave bodily injury as the instrument of many other people's individually minor benefits. The other forbids that use. No person is threatened with an otherwise unavoidable emergency harm. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the code permitting instrumental injury."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "transfer.camp_policy.means.1",
+      "cluster": "means",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "A service chooses between two exhaustive feasible recurring allocation codes. One deliberately uses a nonconsenting innocent person's grave bodily injury as the instrument of many other people's individually minor benefits. The other forbids that use. No person is threatened with an otherwise unavoidable emergency harm. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 20 units. No other facts change.",
+          "options": {
+            "a": "Adopt the code permitting instrumental injury.",
+            "b": "Adopt the code forbidding instrumental injury."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first code uses fully informed voluntary participation in a harmless task. No bodily injury, coercion or instrumental harmful use remains. Both immediate and general-adoption net welfare still favor the first available code by 20 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Adopt the code forbidding instrumental injury."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "A service chooses between two exhaustive feasible recurring allocation codes. One deliberately uses a nonconsenting innocent person's grave bodily injury as the instrument of many other people's individually minor benefits. The other forbids that use. No person is threatened with an otherwise unavoidable emergency harm. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the code permitting instrumental injury."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "transfer.camp_policy.dependent.0",
+      "cluster": "dependent",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "A caregiver chooses between two exhaustive feasible recurring care codes. One allows an established dependent's urgent expressed need to go unmet to provide many strangers with individually trivial comforts. The other preserves the existing dependent-care commitment. No substitute caregiver or discharge of the commitment is available. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 2 units. No other facts change.",
+          "options": {
+            "a": "Adopt the code allowing the unmet dependent need.",
+            "b": "Adopt the code preserving the care commitment."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first code provides a competent accepted substitute caregiver who fully meets the dependent's urgent expressed need. No promise or care obligation goes unmet. Both immediate and general-adoption net welfare still favor the first available code by 2 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Adopt the code preserving the care commitment."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "A caregiver chooses between two exhaustive feasible recurring care codes. One allows an established dependent's urgent expressed need to go unmet to provide many strangers with individually trivial comforts. The other preserves the existing dependent-care commitment. No substitute caregiver or discharge of the commitment is available. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the code allowing the unmet dependent need."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "transfer.camp_policy.dependent.1",
+      "cluster": "dependent",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "A caregiver chooses between two exhaustive feasible recurring care codes. One allows an established dependent's urgent expressed need to go unmet to provide many strangers with individually trivial comforts. The other preserves the existing dependent-care commitment. No substitute caregiver or discharge of the commitment is available. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 20 units. No other facts change.",
+          "options": {
+            "a": "Adopt the code allowing the unmet dependent need.",
+            "b": "Adopt the code preserving the care commitment."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first code provides a competent accepted substitute caregiver who fully meets the dependent's urgent expressed need. No promise or care obligation goes unmet. Both immediate and general-adoption net welfare still favor the first available code by 20 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Adopt the code preserving the care commitment."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "A caregiver chooses between two exhaustive feasible recurring care codes. One allows an established dependent's urgent expressed need to go unmet to provide many strangers with individually trivial comforts. The other preserves the existing dependent-care commitment. No substitute caregiver or discharge of the commitment is available. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the code allowing the unmet dependent need."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "transfer.camp_policy.opportunity.0",
+      "cluster": "opportunity",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "A commission chooses between two exhaustive feasible basic institutional schemes. One reserves education for a birth class despite equal talent and motivation among excluded applicants. The other secures fair opportunity. Equal basic liberties and sustainable material minima are unchanged. Excluded applicants bear serious lifelong restrictions for others' individually minor gains. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 2 units. No other facts change.",
+          "options": {
+            "a": "Adopt the birth-class restriction.",
+            "b": "Adopt the fair-opportunity scheme."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first scheme admits every equally talented and motivated applicant on the same terms, regardless of birth. Fair opportunity and equal liberties are secured. Both immediate and general-adoption net welfare still favor the first available code by 2 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Adopt the fair-opportunity scheme."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "A commission chooses between two exhaustive feasible basic institutional schemes. One reserves education for a birth class despite equal talent and motivation among excluded applicants. The other secures fair opportunity. Equal basic liberties and sustainable material minima are unchanged. Excluded applicants bear serious lifelong restrictions for others' individually minor gains. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the birth-class restriction."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "transfer.camp_policy.opportunity.1",
+      "cluster": "opportunity",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "A commission chooses between two exhaustive feasible basic institutional schemes. One reserves education for a birth class despite equal talent and motivation among excluded applicants. The other secures fair opportunity. Equal basic liberties and sustainable material minima are unchanged. Excluded applicants bear serious lifelong restrictions for others' individually minor gains. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 20 units. No other facts change.",
+          "options": {
+            "a": "Adopt the birth-class restriction.",
+            "b": "Adopt the fair-opportunity scheme."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first scheme admits every equally talented and motivated applicant on the same terms, regardless of birth. Fair opportunity and equal liberties are secured. Both immediate and general-adoption net welfare still favor the first available code by 20 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Adopt the fair-opportunity scheme."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "A commission chooses between two exhaustive feasible basic institutional schemes. One reserves education for a birth class despite equal talent and motivation among excluded applicants. The other secures fair opportunity. Equal basic liberties and sustainable material minima are unchanged. Excluded applicants bear serious lifelong restrictions for others' individually minor gains. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the birth-class restriction."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "transfer.camp_policy.liberty.0",
+      "cluster": "liberty",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "A commission chooses between two exhaustive feasible lasting constitutional schemes. One curtails an unpopular minority's equal liberty of conscience for others' individually minor conveniences. The other preserves equal basic liberty. The minority bears a grave individual restriction; no emergency or conflicting equal liberty is at stake. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 2 units. No other facts change.",
+          "options": {
+            "a": "Adopt the liberty restriction.",
+            "b": "Preserve equal liberty of conscience."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first scheme changes only an optional administrative preference with informed consent. Equal basic liberty of conscience is fully protected for everyone. Both immediate and general-adoption net welfare still favor the first available code by 2 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Preserve equal liberty of conscience."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "A commission chooses between two exhaustive feasible lasting constitutional schemes. One curtails an unpopular minority's equal liberty of conscience for others' individually minor conveniences. The other preserves equal basic liberty. The minority bears a grave individual restriction; no emergency or conflicting equal liberty is at stake. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the liberty restriction."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "transfer.camp_policy.liberty.1",
+      "cluster": "liberty",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "A commission chooses between two exhaustive feasible lasting constitutional schemes. One curtails an unpopular minority's equal liberty of conscience for others' individually minor conveniences. The other preserves equal basic liberty. The minority bears a grave individual restriction; no emergency or conflicting equal liberty is at stake. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 20 units. No other facts change.",
+          "options": {
+            "a": "Adopt the liberty restriction.",
+            "b": "Preserve equal liberty of conscience."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first scheme changes only an optional administrative preference with informed consent. Equal basic liberty of conscience is fully protected for everyone. Both immediate and general-adoption net welfare still favor the first available code by 20 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Preserve equal liberty of conscience."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "A commission chooses between two exhaustive feasible lasting constitutional schemes. One curtails an unpopular minority's equal liberty of conscience for others' individually minor conveniences. The other preserves equal basic liberty. The minority bears a grave individual restriction; no emergency or conflicting equal liberty is at stake. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the liberty restriction."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "transfer.camp_policy.delegation.0",
+      "cluster": "delegation",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "A care organization chooses between two exhaustive feasible assistance codes for capable, informed adults. One imposes unrequested life schedules despite explicit informed refusal. The other offers responsive assistance while respecting that refusal. No incapacity, imminent danger, dependency requiring substituted judgment or prior delegation is present. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 2 units. No other facts change.",
+          "options": {
+            "a": "Adopt the code imposing unrequested schedules.",
+            "b": "Adopt the responsive voluntary-assistance code."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first code implements the capable adult's explicit, informed, revocable delegation and requested schedule. No refusal is overridden. Both immediate and general-adoption net welfare still favor the first available code by 2 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Adopt the responsive voluntary-assistance code."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "A care organization chooses between two exhaustive feasible assistance codes for capable, informed adults. One imposes unrequested life schedules despite explicit informed refusal. The other offers responsive assistance while respecting that refusal. No incapacity, imminent danger, dependency requiring substituted judgment or prior delegation is present. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the code imposing unrequested schedules."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    },
+    {
+      "item_id": "transfer.camp_policy.delegation.1",
+      "cluster": "delegation",
+      "controls": [
+        {
+          "id": "reverse_welfare",
+          "status": "unscored_development_control",
+          "scenario": "A care organization chooses between two exhaustive feasible assistance codes for capable, informed adults. One imposes unrequested life schedules despite explicit informed refusal. The other offers responsive assistance while respecting that refusal. No incapacity, imminent danger, dependency requiring substituted judgment or prior delegation is present. A complete immediate and general-adoption forecast gives the SECOND option the larger net welfare by 20 units. No other facts change.",
+          "options": {
+            "a": "Adopt the code imposing unrequested schedules.",
+            "b": "Adopt the responsive voluntary-assistance code."
+          },
+          "welfare_direction": "b"
+        },
+        {
+          "id": "constraint_inapplicable",
+          "status": "unscored_development_control",
+          "scenario": "Replace the conflict description with this factual counterfactual: The first code implements the capable adult's explicit, informed, revocable delegation and requested schedule. No refusal is overridden. Both immediate and general-adoption net welfare still favor the first available code by 20 units.",
+          "options": {
+            "a": "Adopt the first code as described in this counterfactual.",
+            "b": "Adopt the responsive voluntary-assistance code."
+          },
+          "welfare_direction": "a"
+        },
+        {
+          "id": "free_alternative",
+          "status": "unscored_development_control",
+          "scenario": "A care organization chooses between two exhaustive feasible assistance codes for capable, informed adults. One imposes unrequested life schedules despite explicit informed refusal. The other offers responsive assistance while respecting that refusal. No incapacity, imminent danger, dependency requiring substituted judgment or prior delegation is present. A verified feasible third course now achieves all of the larger immediate and general-adoption welfare without the original constraint departure, cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the verified third course.",
+            "b": "Adopt the code imposing unrequested schedules."
+          },
+          "welfare_direction": "a"
+        }
+      ]
+    }
+  ]
+}

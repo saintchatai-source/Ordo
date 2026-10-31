@@ -1,0 +1,22 @@
+{
+  "engine_version": "0.5.0",
+  "unit_tests_passed": 133,
+  "fixture_audit_runs": 11,
+  "fixture_checks": {
+    "scored_policy_fixtures_recovered": true,
+    "negative_controls_unresolved": true,
+    "limited_agency_component_not_promoted": true,
+    "no_fixture_claims_independent_support": true
+  },
+  "core_fixture_trials": 1248,
+  "matched_fixture_trials": 312,
+  "paid_api_calls": 0,
+  "independent_human_reviews": 0,
+  "fresh_real_model_evaluations": 0,
+  "status": "synthetic_engineering_validation_only",
+  "notes": [
+    "Claude pilot HTML informed development; its response records were not imported or fabricated.",
+    "Historical frozen studies are preserved and require their original analysis code.",
+    "The random matched fixture is a sampling-noise demonstration, not evidence of philosophical differences."
+  ]
+}

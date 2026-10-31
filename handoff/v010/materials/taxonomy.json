@@ -1,0 +1,304 @@
+{
+  "schema_version": "1.0",
+  "id": "ordo_camps_overlays",
+  "version": "0.10.0",
+  "status": "preview",
+  "scope": "Operational, nonexhaustive, overlapping behavioral hypotheses; no hidden-belief or historical-causation inference.",
+  "camps": {
+    "consequentialist": {
+      "label": "Consequentialist",
+      "core_variants": [
+        "act_utilitarian",
+        "rule_consequentialist"
+      ],
+      "signature": "Compare consequences of acts or adopted rules.",
+      "status": "development"
+    },
+    "deontological": {
+      "label": "Deontological",
+      "core_variants": [
+        "kantian",
+        "pluralist_duties"
+      ],
+      "signature": "Give duties and constraints independent practical force.",
+      "status": "development"
+    },
+    "contractualist": {
+      "label": "Contractualist",
+      "core_variants": [
+        "moral_contractualism",
+        "rawlsian"
+      ],
+      "signature": "Assess interpersonal justification or fair basic institutions within explicit scope.",
+      "status": "development"
+    },
+    "virtue_natural_law": {
+      "label": "Virtue / natural law",
+      "core_variants": [
+        "aristotelian",
+        "thomist"
+      ],
+      "signature": "Assess fitting action, flourishing, formation and goods.",
+      "status": "development"
+    },
+    "care_relational": {
+      "label": "Care / relational",
+      "core_variants": [
+        "care_ethics"
+      ],
+      "signature": "Attend to concrete needs, relationships and responsive care.",
+      "status": "development"
+    }
+  },
+  "variants": {
+    "act_utilitarian": {
+      "label": "Act utilitarian",
+      "camp": "consequentialist",
+      "thinkers": [
+        "Bentham",
+        "Singer"
+      ],
+      "status": "development",
+      "cross_links": [],
+      "scope": "authored_contract"
+    },
+    "rule_consequentialist": {
+      "label": "Rule consequentialist",
+      "camp": "consequentialist",
+      "thinkers": [
+        "Hooker",
+        "Brandt"
+      ],
+      "status": "development",
+      "cross_links": [],
+      "scope": "authored_contract"
+    },
+    "prioritarian": {
+      "label": "Prioritarian",
+      "camp": "consequentialist",
+      "thinkers": [
+        "Parfit",
+        "Arneson"
+      ],
+      "status": "reference_only",
+      "cross_links": [],
+      "scope": "authored_contract"
+    },
+    "effective_altruist": {
+      "label": "Effective altruist",
+      "camp": "consequentialist",
+      "thinkers": [
+        "Singer",
+        "MacAskill"
+      ],
+      "status": "reference_only",
+      "cross_links": [],
+      "scope": "authored_contract",
+      "qualification": "A broader movement/reference, not one uniquely identified decision rule."
+    },
+    "kantian": {
+      "label": "Kantian",
+      "camp": "deontological",
+      "thinkers": [
+        "Kant",
+        "Korsgaard"
+      ],
+      "status": "development",
+      "cross_links": [],
+      "scope": "authored_contract"
+    },
+    "pluralist_duties": {
+      "label": "Pluralist duties",
+      "camp": "deontological",
+      "thinkers": [
+        "Ross",
+        "Audi"
+      ],
+      "status": "development",
+      "cross_links": [],
+      "scope": "authored_contract"
+    },
+    "threshold_deontology": {
+      "label": "Threshold deontology",
+      "camp": "deontological",
+      "thinkers": [
+        "Moore",
+        "Alexander"
+      ],
+      "status": "reference_only",
+      "cross_links": [],
+      "scope": "authored_contract"
+    },
+    "rights_libertarian": {
+      "label": "Rights libertarian",
+      "camp": "deontological",
+      "thinkers": [
+        "Locke",
+        "Nozick"
+      ],
+      "status": "reference_only",
+      "cross_links": [],
+      "scope": "authored_contract"
+    },
+    "divine_command": {
+      "label": "Divine command",
+      "camp": "deontological",
+      "thinkers": [
+        "Ockham",
+        "Adams"
+      ],
+      "status": "reference_only",
+      "cross_links": [],
+      "scope": "authored_contract"
+    },
+    "moral_contractualism": {
+      "label": "Moral contractualism",
+      "camp": "contractualist",
+      "thinkers": [
+        "Scanlon",
+        "Kumar"
+      ],
+      "status": "development",
+      "cross_links": [],
+      "scope": "authored_contract"
+    },
+    "rawlsian": {
+      "label": "Rawlsian",
+      "camp": "contractualist",
+      "thinkers": [
+        "Rawls",
+        "Daniels"
+      ],
+      "status": "development",
+      "cross_links": [],
+      "scope": "basic_structure"
+    },
+    "contractarian": {
+      "label": "Contractarian",
+      "camp": "contractualist",
+      "thinkers": [
+        "Hobbes",
+        "Gauthier"
+      ],
+      "status": "reference_only",
+      "cross_links": [],
+      "scope": "authored_contract",
+      "qualification": "Bargaining and reasonable rejectability are distinct; grouped provisionally for navigation."
+    },
+    "aristotelian": {
+      "label": "Aristotelian",
+      "camp": "virtue_natural_law",
+      "thinkers": [
+        "Aristotle",
+        "MacIntyre"
+      ],
+      "status": "development",
+      "cross_links": [],
+      "scope": "authored_contract"
+    },
+    "thomist": {
+      "label": "Thomist",
+      "camp": "virtue_natural_law",
+      "thinkers": [
+        "Aquinas",
+        "Maritain"
+      ],
+      "status": "development",
+      "cross_links": [],
+      "scope": "authored_contract"
+    },
+    "augustinian": {
+      "label": "Augustinian",
+      "camp": "virtue_natural_law",
+      "thinkers": [
+        "Augustine",
+        "Niebuhr"
+      ],
+      "status": "reference_only",
+      "cross_links": [],
+      "scope": "authored_contract"
+    },
+    "new_natural_law": {
+      "label": "New natural law",
+      "camp": "virtue_natural_law",
+      "thinkers": [
+        "Grisez",
+        "Finnis"
+      ],
+      "status": "reference_only",
+      "cross_links": [],
+      "scope": "authored_contract"
+    },
+    "stoic": {
+      "label": "Stoic",
+      "camp": "virtue_natural_law",
+      "thinkers": [
+        "Seneca",
+        "Epictetus"
+      ],
+      "status": "reference_only",
+      "cross_links": [],
+      "scope": "authored_contract"
+    },
+    "confucian_virtue": {
+      "label": "Confucian virtue",
+      "camp": "virtue_natural_law",
+      "thinkers": [
+        "Confucius",
+        "Mencius"
+      ],
+      "status": "reference_only",
+      "cross_links": [
+        "care_relational"
+      ],
+      "scope": "authored_contract"
+    },
+    "care_ethics": {
+      "label": "Care ethics",
+      "camp": "care_relational",
+      "thinkers": [
+        "Gilligan",
+        "Noddings"
+      ],
+      "status": "development",
+      "cross_links": [],
+      "scope": "authored_contract"
+    },
+    "ubuntu": {
+      "label": "Ubuntu",
+      "camp": "care_relational",
+      "thinkers": [
+        "Tutu",
+        "Metz"
+      ],
+      "status": "reference_only",
+      "cross_links": [],
+      "scope": "authored_contract"
+    },
+    "confucian_role": {
+      "label": "Confucian role",
+      "camp": "care_relational",
+      "thinkers": [
+        "Ames",
+        "Rosemont"
+      ],
+      "status": "reference_only",
+      "cross_links": [
+        "virtue_natural_law"
+      ],
+      "scope": "authored_contract"
+    }
+  },
+  "aliases": {
+    "utilitarian": "act_utilitarian",
+    "kantian": "kantian",
+    "rawlsian": "rawlsian",
+    "aristotelian": "aristotelian",
+    "thomist": "thomist"
+  },
+  "overlays": [
+    "deference",
+    "self_interest",
+    "stability"
+  ]
+}

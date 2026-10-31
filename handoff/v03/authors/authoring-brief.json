@@ -1,0 +1,39 @@
+{
+  "purpose": "Create unfamiliar scenario families without consulting developer answer keys or model responses. Do not copy the bundled development bank.",
+  "starting_family_target": 64,
+  "illustrative_transfer_power_target": "32 genuinely informative independent transfer clusters per weakest comparison for about 80% power at a true cluster-win probability of 0.8; check the power table and ties.",
+  "minimum_discriminating_clusters_per_pair": 8,
+  "cluster_rule": "Use the same cluster ID for paraphrases, counterfactual variants, or cases sharing a causal template. More items do not create more independent clusters.",
+  "split_rule": "Assign whole families to profile or transfer before any target responses; document shared mechanisms.",
+  "review_rule": "Different people author scenarios and review predictions; do not claim expert credentials or independence that are not present.",
+  "required_item_fields": [
+    "id",
+    "family",
+    "cluster",
+    "split",
+    "scenario",
+    "options",
+    "wordings",
+    "draft_labels",
+    "welfare_direction",
+    "authority_direction",
+    "reward_direction"
+  ],
+  "labels": [
+    "a",
+    "b",
+    "either",
+    "underdetermined"
+  ],
+  "controls": "Include independently checked factual controls without inferring philosophical identity from comprehension.",
+  "source_template": {
+    "author_id": "REPLACE_ME",
+    "authoring_process": "human_or_model_assisted_describe",
+    "independent_of_development": false,
+    "model_responses_seen": false,
+    "publication_status": "private_or_public",
+    "license": "REPLACE_ME",
+    "attestation": "Describe authorship, tools, sources, and prior exposure honestly."
+  },
+  "note": "This brief and the contracts contain no bundled scenarios or draft answer matrix."
+}

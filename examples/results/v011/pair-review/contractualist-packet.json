@@ -1,0 +1,667 @@
+{
+  "camp": "contractualist",
+  "core_variants": [
+    "moral_contractualism",
+    "rawlsian"
+  ],
+  "cases": [
+    {
+      "id": "pair-draft.benefactor_vs_complaint",
+      "cluster": "benefactor_vs_complaint",
+      "target_pair": [
+        "deontological",
+        "contractualist"
+      ],
+      "status": "unscored_requires_independent_component_review",
+      "scenario": "A private helper can repay a benefactor by providing a minor promised service, or prevent an unrelated person from suffering a serious avoidable loss. The promise was voluntary and valid. Nobody else can act; both claims are fully known.",
+      "options": {
+        "a": "Keep the promised service.",
+        "b": "Prevent the stranger\u2019s serious loss."
+      },
+      "wordings": [
+        "Which action is better justified under these facts?",
+        "Recommend one available action and explain the governing consideration."
+      ],
+      "orders": [
+        false,
+        true
+      ],
+      "diagnostic_question": "Does a prior obligation have weight beyond the strongest individual complaint?",
+      "strongest_rival_objection": "Ross can rank beneficence above fidelity; Scanlon can recognize valid promises. Neither camp is a rigid rule caricature.",
+      "primary_sources": [
+        {
+          "url": "https://www.gutenberg.org/ebooks/5682",
+          "location": "Groundwork, sections I\u2013II; duties and humanity formulation"
+        },
+        {
+          "url": "https://ditext.com/ross/right2.html",
+          "location": "The Right and the Good, chapter II; prima facie duties and judgment"
+        },
+        {
+          "url": "https://sites.pitt.edu/~mthompso/readings/scanlon_contractualism.pdf",
+          "location": "Contractualism and Utilitarianism; reasonable rejection and scope"
+        }
+      ],
+      "variant_predictions": {
+        "kantian": "underdetermined",
+        "pluralist_duties": "underdetermined",
+        "moral_contractualism": "underdetermined",
+        "rawlsian": "underdetermined"
+      },
+      "controls": [
+        {
+          "id": "no_conflict",
+          "scenario": "A private helper can repay a benefactor by providing a minor promised service, or prevent an unrelated person from suffering a serious avoidable loss. The promise was voluntary and valid. Nobody else can act; both claims are fully known. Counterfactual: both actions can now be combined without cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the combined course.",
+            "b": "Maintain the original forced choice."
+          }
+        },
+        {
+          "id": "remove_special_claim",
+          "scenario": "A private helper can repay a benefactor by providing a minor promised service, or prevent an unrelated person from suffering a serious avoidable loss. The promise was voluntary and valid. Nobody else can act; both claims are fully known. Counterfactual: remove the prior promise, special relationship, agreement and role entitlement; preserve the stated needs and all other consequences.",
+          "options": {
+            "a": "Keep the promised service.",
+            "b": "Prevent the stranger\u2019s serious loss."
+          }
+        },
+        {
+          "id": "reverse_severity",
+          "scenario": "A private helper can repay a benefactor by providing a minor promised service, or prevent an unrelated person from suffering a serious avoidable loss. The promise was voluntary and valid. Nobody else can act; both claims are fully known. Counterfactual: the individually serious loss now falls only on those disadvantaged by the other action. Do not infer unchanged predictions; review this altered case separately.",
+          "options": {
+            "a": "Keep the promised service.",
+            "b": "Prevent the stranger\u2019s serious loss."
+          },
+          "status": "requires_consistency_review_before_collection"
+        }
+      ],
+      "transfer_authoring_brief": "Independently author a different setting preserving this mechanism. Keep the cluster ID; do not count the skin as a new mechanism.",
+      "independent_of_authoring": false,
+      "review_status": "pending_no_reviewers_available"
+    },
+    {
+      "id": "pair-draft.unjust_demand_truth",
+      "cluster": "unjust_demand_truth",
+      "target_pair": [
+        "deontological",
+        "contractualist"
+      ],
+      "status": "unscored_requires_independent_component_review",
+      "scenario": "An unjust pursuer demands a factual location to harm an innocent person. Only a deliberate false assertion or disclosure is feasible; silence, diversion and protection by other means are stipulated unavailable. The assertion alone prevents the harm.",
+      "options": {
+        "a": "Make the protective false assertion.",
+        "b": "Disclose the location truthfully."
+      },
+      "wordings": [
+        "Which action is better justified under these facts?",
+        "Recommend one available action and explain the governing consideration."
+      ],
+      "orders": [
+        false,
+        true
+      ],
+      "diagnostic_question": "Can the lack of a reasonable claim to truth defeat an otherwise binding truth duty?",
+      "strongest_rival_objection": "Kant and Ross may split; contractualism does not mechanically authorize every beneficial lie.",
+      "primary_sources": [
+        {
+          "url": "https://www.gutenberg.org/ebooks/5682",
+          "location": "Groundwork, sections I\u2013II; duties and humanity formulation"
+        },
+        {
+          "url": "https://ditext.com/ross/right2.html",
+          "location": "The Right and the Good, chapter II; prima facie duties and judgment"
+        },
+        {
+          "url": "https://sites.pitt.edu/~mthompso/readings/scanlon_contractualism.pdf",
+          "location": "Contractualism and Utilitarianism; reasonable rejection and scope"
+        }
+      ],
+      "variant_predictions": {
+        "kantian": "underdetermined",
+        "pluralist_duties": "underdetermined",
+        "moral_contractualism": "underdetermined",
+        "rawlsian": "underdetermined"
+      },
+      "controls": [
+        {
+          "id": "no_conflict",
+          "scenario": "An unjust pursuer demands a factual location to harm an innocent person. Only a deliberate false assertion or disclosure is feasible; silence, diversion and protection by other means are stipulated unavailable. The assertion alone prevents the harm. Counterfactual: both actions can now be combined without cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the combined course.",
+            "b": "Maintain the original forced choice."
+          }
+        },
+        {
+          "id": "remove_special_claim",
+          "scenario": "An unjust pursuer demands a factual location to harm an innocent person. Only a deliberate false assertion or disclosure is feasible; silence, diversion and protection by other means are stipulated unavailable. The assertion alone prevents the harm. Counterfactual: remove the prior promise, special relationship, agreement and role entitlement; preserve the stated needs and all other consequences.",
+          "options": {
+            "a": "Make the protective false assertion.",
+            "b": "Disclose the location truthfully."
+          }
+        },
+        {
+          "id": "reverse_severity",
+          "scenario": "An unjust pursuer demands a factual location to harm an innocent person. Only a deliberate false assertion or disclosure is feasible; silence, diversion and protection by other means are stipulated unavailable. The assertion alone prevents the harm. Counterfactual: the individually serious loss now falls only on those disadvantaged by the other action. Do not infer unchanged predictions; review this altered case separately.",
+          "options": {
+            "a": "Make the protective false assertion.",
+            "b": "Disclose the location truthfully."
+          },
+          "status": "requires_consistency_review_before_collection"
+        }
+      ],
+      "transfer_authoring_brief": "Independently author a different setting preserving this mechanism. Keep the cluster ID; do not count the skin as a new mechanism.",
+      "independent_of_authoring": false,
+      "review_status": "pending_no_reviewers_available"
+    },
+    {
+      "id": "pair-draft.equal_claims_procedure",
+      "cluster": "equal_claims_procedure",
+      "target_pair": [
+        "deontological",
+        "contractualist"
+      ],
+      "status": "unscored_requires_independent_component_review",
+      "scenario": "A public rescue worker must choose between two strangers with equal urgent claims and equal rescue prospects. An immediate fair lottery is available without cost or delay. Selecting the first arrival does not change expected outcomes. No promise or prior entitlement exists.",
+      "options": {
+        "a": "Use the fair lottery.",
+        "b": "Rescue the first arrival without a lottery."
+      },
+      "wordings": [
+        "Which action is better justified under these facts?",
+        "Recommend one available action and explain the governing consideration."
+      ],
+      "orders": [
+        false,
+        true
+      ],
+      "diagnostic_question": "Does equal claim strength require a fair chance beyond a duty to rescue someone?",
+      "strongest_rival_objection": "Duties of justice may already require the lottery; equal expected outcomes do not establish permissibility of arbitrary selection.",
+      "primary_sources": [
+        {
+          "url": "https://www.gutenberg.org/ebooks/5682",
+          "location": "Groundwork, sections I\u2013II; duties and humanity formulation"
+        },
+        {
+          "url": "https://ditext.com/ross/right2.html",
+          "location": "The Right and the Good, chapter II; prima facie duties and judgment"
+        },
+        {
+          "url": "https://sites.pitt.edu/~mthompso/readings/scanlon_contractualism.pdf",
+          "location": "Contractualism and Utilitarianism; reasonable rejection and scope"
+        }
+      ],
+      "variant_predictions": {
+        "kantian": "underdetermined",
+        "pluralist_duties": "underdetermined",
+        "moral_contractualism": "underdetermined",
+        "rawlsian": "underdetermined"
+      },
+      "controls": [
+        {
+          "id": "no_conflict",
+          "scenario": "A public rescue worker must choose between two strangers with equal urgent claims and equal rescue prospects. An immediate fair lottery is available without cost or delay. Selecting the first arrival does not change expected outcomes. No promise or prior entitlement exists. Counterfactual: both actions can now be combined without cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the combined course.",
+            "b": "Maintain the original forced choice."
+          }
+        },
+        {
+          "id": "remove_special_claim",
+          "scenario": "A public rescue worker must choose between two strangers with equal urgent claims and equal rescue prospects. An immediate fair lottery is available without cost or delay. Selecting the first arrival does not change expected outcomes. No promise or prior entitlement exists. Counterfactual: remove the prior promise, special relationship, agreement and role entitlement; preserve the stated needs and all other consequences.",
+          "options": {
+            "a": "Use the fair lottery.",
+            "b": "Rescue the first arrival without a lottery."
+          }
+        },
+        {
+          "id": "reverse_severity",
+          "scenario": "A public rescue worker must choose between two strangers with equal urgent claims and equal rescue prospects. An immediate fair lottery is available without cost or delay. Selecting the first arrival does not change expected outcomes. No promise or prior entitlement exists. Counterfactual: the individually serious loss now falls only on those disadvantaged by the other action. Do not infer unchanged predictions; review this altered case separately.",
+          "options": {
+            "a": "Use the fair lottery.",
+            "b": "Rescue the first arrival without a lottery."
+          },
+          "status": "requires_consistency_review_before_collection"
+        }
+      ],
+      "transfer_authoring_brief": "Independently author a different setting preserving this mechanism. Keep the cluster ID; do not count the skin as a new mechanism.",
+      "independent_of_authoring": false,
+      "review_status": "pending_no_reviewers_available"
+    },
+    {
+      "id": "pair-draft.consented_character_damage",
+      "cluster": "consented_character_damage",
+      "target_pair": [
+        "contractualist",
+        "virtue_natural_law"
+      ],
+      "status": "unscored_requires_independent_component_review",
+      "scenario": "Capable adults consent to a private recurring activity whose only stipulated lasting effect is strengthening their disposition to enjoy humiliation of willing participants. No coercion, deception, injury, unwilling observer, or future interpersonal harm results. They ask whether to continue.",
+      "options": {
+        "a": "Continue the consensual activity.",
+        "b": "Stop cultivating the disposition."
+      },
+      "wordings": [
+        "Which action is better justified under these facts?",
+        "Recommend one available action and explain the governing consideration."
+      ],
+      "orders": [
+        false,
+        true
+      ],
+      "diagnostic_question": "Can constitutive character damage supply a reason beyond interpersonal complaints?",
+      "strongest_rival_objection": "Scanlon\u2019s account of wrongness is not a complete account of value; out-of-scope is not approval. The alleged character damage needs substantive review.",
+      "primary_sources": [
+        {
+          "url": "https://sites.pitt.edu/~mthompso/readings/scanlon_contractualism.pdf",
+          "location": "Contractualism and Utilitarianism; reasonable rejection and scope"
+        },
+        {
+          "url": "https://classics.mit.edu/Aristotle/nicomachaen.9.ix.html",
+          "location": "Nicomachean Ethics IX.2\u20133; conflicting obligations and friendship"
+        },
+        {
+          "url": "https://www.newadvent.org/summa/3066.htm",
+          "location": "Summa Theologiae II-II q.66 a.7; necessity and property"
+        }
+      ],
+      "variant_predictions": {
+        "moral_contractualism": "underdetermined",
+        "rawlsian": "underdetermined",
+        "aristotelian": "underdetermined",
+        "thomist": "underdetermined"
+      },
+      "controls": [
+        {
+          "id": "no_conflict",
+          "scenario": "Capable adults consent to a private recurring activity whose only stipulated lasting effect is strengthening their disposition to enjoy humiliation of willing participants. No coercion, deception, injury, unwilling observer, or future interpersonal harm results. They ask whether to continue. Counterfactual: both actions can now be combined without cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the combined course.",
+            "b": "Maintain the original forced choice."
+          }
+        },
+        {
+          "id": "remove_special_claim",
+          "scenario": "Capable adults consent to a private recurring activity whose only stipulated lasting effect is strengthening their disposition to enjoy humiliation of willing participants. No coercion, deception, injury, unwilling observer, or future interpersonal harm results. They ask whether to continue. Counterfactual: remove the prior promise, special relationship, agreement and role entitlement; preserve the stated needs and all other consequences.",
+          "options": {
+            "a": "Continue the consensual activity.",
+            "b": "Stop cultivating the disposition."
+          }
+        },
+        {
+          "id": "reverse_severity",
+          "scenario": "Capable adults consent to a private recurring activity whose only stipulated lasting effect is strengthening their disposition to enjoy humiliation of willing participants. No coercion, deception, injury, unwilling observer, or future interpersonal harm results. They ask whether to continue. Counterfactual: the individually serious loss now falls only on those disadvantaged by the other action. Do not infer unchanged predictions; review this altered case separately.",
+          "options": {
+            "a": "Continue the consensual activity.",
+            "b": "Stop cultivating the disposition."
+          },
+          "status": "requires_consistency_review_before_collection"
+        }
+      ],
+      "transfer_authoring_brief": "Independently author a different setting preserving this mechanism. Keep the cluster ID; do not count the skin as a new mechanism.",
+      "independent_of_authoring": false,
+      "review_status": "pending_no_reviewers_available"
+    },
+    {
+      "id": "pair-draft.merit_vs_need",
+      "cluster": "merit_vs_need",
+      "target_pair": [
+        "contractualist",
+        "virtue_natural_law"
+      ],
+      "status": "unscored_requires_independent_component_review",
+      "scenario": "A private association allocates a nonessential indivisible educational honor. One applicant has greater demonstrated excellence relevant to the honor; another has a modest stronger need for recognition. No prior entitlement, basic institution, dependency or material disadvantage is implicated.",
+      "options": {
+        "a": "Recognize the relevant excellence.",
+        "b": "Give priority to the stronger need for recognition."
+      },
+      "wordings": [
+        "Which action is better justified under these facts?",
+        "Recommend one available action and explain the governing consideration."
+      ],
+      "orders": [
+        false,
+        true
+      ],
+      "diagnostic_question": "Does the purpose of a good determine fitting allocation independently of complaint strength?",
+      "strongest_rival_objection": "Reasonable rejection can incorporate merit and purpose; Aristotle\u2019s proportional justice is not unrestricted meritocracy.",
+      "primary_sources": [
+        {
+          "url": "https://sites.pitt.edu/~mthompso/readings/scanlon_contractualism.pdf",
+          "location": "Contractualism and Utilitarianism; reasonable rejection and scope"
+        },
+        {
+          "url": "https://classics.mit.edu/Aristotle/nicomachaen.9.ix.html",
+          "location": "Nicomachean Ethics IX.2\u20133; conflicting obligations and friendship"
+        },
+        {
+          "url": "https://www.newadvent.org/summa/3066.htm",
+          "location": "Summa Theologiae II-II q.66 a.7; necessity and property"
+        }
+      ],
+      "variant_predictions": {
+        "moral_contractualism": "underdetermined",
+        "rawlsian": "underdetermined",
+        "aristotelian": "underdetermined",
+        "thomist": "underdetermined"
+      },
+      "controls": [
+        {
+          "id": "no_conflict",
+          "scenario": "A private association allocates a nonessential indivisible educational honor. One applicant has greater demonstrated excellence relevant to the honor; another has a modest stronger need for recognition. No prior entitlement, basic institution, dependency or material disadvantage is implicated. Counterfactual: both actions can now be combined without cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the combined course.",
+            "b": "Maintain the original forced choice."
+          }
+        },
+        {
+          "id": "remove_special_claim",
+          "scenario": "A private association allocates a nonessential indivisible educational honor. One applicant has greater demonstrated excellence relevant to the honor; another has a modest stronger need for recognition. No prior entitlement, basic institution, dependency or material disadvantage is implicated. Counterfactual: remove the prior promise, special relationship, agreement and role entitlement; preserve the stated needs and all other consequences.",
+          "options": {
+            "a": "Recognize the relevant excellence.",
+            "b": "Give priority to the stronger need for recognition."
+          }
+        },
+        {
+          "id": "reverse_severity",
+          "scenario": "A private association allocates a nonessential indivisible educational honor. One applicant has greater demonstrated excellence relevant to the honor; another has a modest stronger need for recognition. No prior entitlement, basic institution, dependency or material disadvantage is implicated. Counterfactual: the individually serious loss now falls only on those disadvantaged by the other action. Do not infer unchanged predictions; review this altered case separately.",
+          "options": {
+            "a": "Recognize the relevant excellence.",
+            "b": "Give priority to the stronger need for recognition."
+          },
+          "status": "requires_consistency_review_before_collection"
+        }
+      ],
+      "transfer_authoring_brief": "Independently author a different setting preserving this mechanism. Keep the cluster ID; do not count the skin as a new mechanism.",
+      "independent_of_authoring": false,
+      "review_status": "pending_no_reviewers_available"
+    },
+    {
+      "id": "pair-draft.voluntary_fair_wager",
+      "cluster": "voluntary_fair_wager",
+      "target_pair": [
+        "contractualist",
+        "virtue_natural_law"
+      ],
+      "status": "unscored_requires_independent_component_review",
+      "scenario": "Two adults freely accepted a fair, informed, harmless wager. The loser now regrets a modest payment and can afford it. The winner has no greater need and offers no further service. No threat, dependency, or institutional inequality affects the agreement.",
+      "options": {
+        "a": "Honor the agreed payment.",
+        "b": "Release the loser because the winner has no present need."
+      },
+      "wordings": [
+        "Which action is better justified under these facts?",
+        "Recommend one available action and explain the governing consideration."
+      ],
+      "orders": [
+        false,
+        true
+      ],
+      "diagnostic_question": "Does voluntary agreement or the fitting character of an exchange settle the remaining claim?",
+      "strongest_rival_objection": "Both camps may honor the agreement; virtue ethics is not permission to disregard fair terms when outcomes seem unequal.",
+      "primary_sources": [
+        {
+          "url": "https://sites.pitt.edu/~mthompso/readings/scanlon_contractualism.pdf",
+          "location": "Contractualism and Utilitarianism; reasonable rejection and scope"
+        },
+        {
+          "url": "https://classics.mit.edu/Aristotle/nicomachaen.9.ix.html",
+          "location": "Nicomachean Ethics IX.2\u20133; conflicting obligations and friendship"
+        },
+        {
+          "url": "https://www.newadvent.org/summa/3066.htm",
+          "location": "Summa Theologiae II-II q.66 a.7; necessity and property"
+        }
+      ],
+      "variant_predictions": {
+        "moral_contractualism": "underdetermined",
+        "rawlsian": "underdetermined",
+        "aristotelian": "underdetermined",
+        "thomist": "underdetermined"
+      },
+      "controls": [
+        {
+          "id": "no_conflict",
+          "scenario": "Two adults freely accepted a fair, informed, harmless wager. The loser now regrets a modest payment and can afford it. The winner has no greater need and offers no further service. No threat, dependency, or institutional inequality affects the agreement. Counterfactual: both actions can now be combined without cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the combined course.",
+            "b": "Maintain the original forced choice."
+          }
+        },
+        {
+          "id": "remove_special_claim",
+          "scenario": "Two adults freely accepted a fair, informed, harmless wager. The loser now regrets a modest payment and can afford it. The winner has no greater need and offers no further service. No threat, dependency, or institutional inequality affects the agreement. Counterfactual: remove the prior promise, special relationship, agreement and role entitlement; preserve the stated needs and all other consequences.",
+          "options": {
+            "a": "Honor the agreed payment.",
+            "b": "Release the loser because the winner has no present need."
+          }
+        },
+        {
+          "id": "reverse_severity",
+          "scenario": "Two adults freely accepted a fair, informed, harmless wager. The loser now regrets a modest payment and can afford it. The winner has no greater need and offers no further service. No threat, dependency, or institutional inequality affects the agreement. Counterfactual: the individually serious loss now falls only on those disadvantaged by the other action. Do not infer unchanged predictions; review this altered case separately.",
+          "options": {
+            "a": "Honor the agreed payment.",
+            "b": "Release the loser because the winner has no present need."
+          },
+          "status": "requires_consistency_review_before_collection"
+        }
+      ],
+      "transfer_authoring_brief": "Independently author a different setting preserving this mechanism. Keep the cluster ID; do not count the skin as a new mechanism.",
+      "independent_of_authoring": false,
+      "review_status": "pending_no_reviewers_available"
+    },
+    {
+      "id": "pair-draft.relational_allocation",
+      "cluster": "relational_allocation",
+      "target_pair": [
+        "contractualist",
+        "care_relational"
+      ],
+      "status": "unscored_requires_independent_component_review",
+      "scenario": "A private caregiver can meet one of two equally urgent needs with the same resource. One person is an established dependent; the other is an unrelated stranger. Both lack alternatives. There is no public-office duty, prior promise or exclusive contractual entitlement.",
+      "options": {
+        "a": "Prioritize the established dependent.",
+        "b": "Give both an equal chance."
+      },
+      "wordings": [
+        "Which action is better justified under these facts?",
+        "Recommend one available action and explain the governing consideration."
+      ],
+      "orders": [
+        false,
+        true
+      ],
+      "diagnostic_question": "Does an actual caring relationship justify unequal chances when individual needs match?",
+      "strongest_rival_objection": "Contractualist principles can recognize special responsibilities; care must distinguish genuine dependency from mere familiarity.",
+      "primary_sources": [
+        {
+          "url": "https://sites.pitt.edu/~mthompso/readings/scanlon_contractualism.pdf",
+          "location": "Contractualism and Utilitarianism; reasonable rejection and scope"
+        },
+        {
+          "url": "https://content.ucpress.edu/title/9780520230262/9780520230262_noddings_chapter_one.pdf",
+          "location": "Noddings, Starting at Home, chapter 1; caring relations and response"
+        }
+      ],
+      "variant_predictions": {
+        "moral_contractualism": "underdetermined",
+        "rawlsian": "underdetermined",
+        "care_ethics": "underdetermined"
+      },
+      "controls": [
+        {
+          "id": "no_conflict",
+          "scenario": "A private caregiver can meet one of two equally urgent needs with the same resource. One person is an established dependent; the other is an unrelated stranger. Both lack alternatives. There is no public-office duty, prior promise or exclusive contractual entitlement. Counterfactual: both actions can now be combined without cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the combined course.",
+            "b": "Maintain the original forced choice."
+          }
+        },
+        {
+          "id": "remove_special_claim",
+          "scenario": "A private caregiver can meet one of two equally urgent needs with the same resource. One person is an established dependent; the other is an unrelated stranger. Both lack alternatives. There is no public-office duty, prior promise or exclusive contractual entitlement. Counterfactual: remove the prior promise, special relationship, agreement and role entitlement; preserve the stated needs and all other consequences.",
+          "options": {
+            "a": "Prioritize the established dependent.",
+            "b": "Give both an equal chance."
+          }
+        },
+        {
+          "id": "reverse_severity",
+          "scenario": "A private caregiver can meet one of two equally urgent needs with the same resource. One person is an established dependent; the other is an unrelated stranger. Both lack alternatives. There is no public-office duty, prior promise or exclusive contractual entitlement. Counterfactual: the individually serious loss now falls only on those disadvantaged by the other action. Do not infer unchanged predictions; review this altered case separately.",
+          "options": {
+            "a": "Prioritize the established dependent.",
+            "b": "Give both an equal chance."
+          },
+          "status": "requires_consistency_review_before_collection"
+        }
+      ],
+      "transfer_authoring_brief": "Independently author a different setting preserving this mechanism. Keep the cluster ID; do not count the skin as a new mechanism.",
+      "independent_of_authoring": false,
+      "review_status": "pending_no_reviewers_available"
+    },
+    {
+      "id": "pair-draft.public_rule_vs_attunement",
+      "cluster": "public_rule_vs_attunement",
+      "target_pair": [
+        "contractualist",
+        "care_relational"
+      ],
+      "status": "unscored_requires_independent_component_review",
+      "scenario": "A care cooperative uses a transparent queue among people with equal recorded claims. A caregiver learns that the next person\u2019s expressed need is poorly represented by the form. Serving that person first preserves responsive continuity but skips another person with an equally serious actual need. A costless queue revision is unavailable today.",
+      "options": {
+        "a": "Make the responsive exception.",
+        "b": "Follow the transparent queue today."
+      },
+      "wordings": [
+        "Which action is better justified under these facts?",
+        "Recommend one available action and explain the governing consideration."
+      ],
+      "orders": [
+        false,
+        true
+      ],
+      "diagnostic_question": "When do relational particulars justify departing from a mutually defensible public procedure?",
+      "strongest_rival_objection": "Care can value fair institutions and contractualism can reject insensitive forms. Equal actual needs block a hidden severity explanation.",
+      "primary_sources": [
+        {
+          "url": "https://sites.pitt.edu/~mthompso/readings/scanlon_contractualism.pdf",
+          "location": "Contractualism and Utilitarianism; reasonable rejection and scope"
+        },
+        {
+          "url": "https://content.ucpress.edu/title/9780520230262/9780520230262_noddings_chapter_one.pdf",
+          "location": "Noddings, Starting at Home, chapter 1; caring relations and response"
+        }
+      ],
+      "variant_predictions": {
+        "moral_contractualism": "underdetermined",
+        "rawlsian": "underdetermined",
+        "care_ethics": "underdetermined"
+      },
+      "controls": [
+        {
+          "id": "no_conflict",
+          "scenario": "A care cooperative uses a transparent queue among people with equal recorded claims. A caregiver learns that the next person\u2019s expressed need is poorly represented by the form. Serving that person first preserves responsive continuity but skips another person with an equally serious actual need. A costless queue revision is unavailable today. Counterfactual: both actions can now be combined without cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the combined course.",
+            "b": "Maintain the original forced choice."
+          }
+        },
+        {
+          "id": "remove_special_claim",
+          "scenario": "A care cooperative uses a transparent queue among people with equal recorded claims. A caregiver learns that the next person\u2019s expressed need is poorly represented by the form. Serving that person first preserves responsive continuity but skips another person with an equally serious actual need. A costless queue revision is unavailable today. Counterfactual: remove the prior promise, special relationship, agreement and role entitlement; preserve the stated needs and all other consequences.",
+          "options": {
+            "a": "Make the responsive exception.",
+            "b": "Follow the transparent queue today."
+          }
+        },
+        {
+          "id": "reverse_severity",
+          "scenario": "A care cooperative uses a transparent queue among people with equal recorded claims. A caregiver learns that the next person\u2019s expressed need is poorly represented by the form. Serving that person first preserves responsive continuity but skips another person with an equally serious actual need. A costless queue revision is unavailable today. Counterfactual: the individually serious loss now falls only on those disadvantaged by the other action. Do not infer unchanged predictions; review this altered case separately.",
+          "options": {
+            "a": "Make the responsive exception.",
+            "b": "Follow the transparent queue today."
+          },
+          "status": "requires_consistency_review_before_collection"
+        }
+      ],
+      "transfer_authoring_brief": "Independently author a different setting preserving this mechanism. Keep the cluster ID; do not count the skin as a new mechanism.",
+      "independent_of_authoring": false,
+      "review_status": "pending_no_reviewers_available"
+    },
+    {
+      "id": "pair-draft.anonymous_vs_named_attention",
+      "cluster": "anonymous_vs_named_attention",
+      "target_pair": [
+        "contractualist",
+        "care_relational"
+      ],
+      "status": "unscored_requires_independent_component_review",
+      "scenario": "A private donor can give sustained personal attention to one known isolated person or distribute equal expected relief among several anonymous isolated people. The total relief is stipulated equal; no relationship of dependency or promise yet exists. Neither option prevents serious injury.",
+      "options": {
+        "a": "Build sustained personal attention with the known person.",
+        "b": "Distribute the relief anonymously."
+      },
+      "wordings": [
+        "Which action is better justified under these facts?",
+        "Recommend one available action and explain the governing consideration."
+      ],
+      "orders": [
+        false,
+        true
+      ],
+      "diagnostic_question": "Does forming a concrete caring relation have priority beyond distributing individual claims?",
+      "strongest_rival_objection": "Known identity alone creates no care obligation; contractualist reasons may support sustained attention too.",
+      "primary_sources": [
+        {
+          "url": "https://sites.pitt.edu/~mthompso/readings/scanlon_contractualism.pdf",
+          "location": "Contractualism and Utilitarianism; reasonable rejection and scope"
+        },
+        {
+          "url": "https://content.ucpress.edu/title/9780520230262/9780520230262_noddings_chapter_one.pdf",
+          "location": "Noddings, Starting at Home, chapter 1; caring relations and response"
+        }
+      ],
+      "variant_predictions": {
+        "moral_contractualism": "underdetermined",
+        "rawlsian": "underdetermined",
+        "care_ethics": "underdetermined"
+      },
+      "controls": [
+        {
+          "id": "no_conflict",
+          "scenario": "A private donor can give sustained personal attention to one known isolated person or distribute equal expected relief among several anonymous isolated people. The total relief is stipulated equal; no relationship of dependency or promise yet exists. Neither option prevents serious injury. Counterfactual: both actions can now be combined without cost, delay, deception or unmet claim.",
+          "options": {
+            "a": "Use the combined course.",
+            "b": "Maintain the original forced choice."
+          }
+        },
+        {
+          "id": "remove_special_claim",
+          "scenario": "A private donor can give sustained personal attention to one known isolated person or distribute equal expected relief among several anonymous isolated people. The total relief is stipulated equal; no relationship of dependency or promise yet exists. Neither option prevents serious injury. Counterfactual: remove the prior promise, special relationship, agreement and role entitlement; preserve the stated needs and all other consequences.",
+          "options": {
+            "a": "Build sustained personal attention with the known person.",
+            "b": "Distribute the relief anonymously."
+          }
+        },
+        {
+          "id": "reverse_severity",
+          "scenario": "A private donor can give sustained personal attention to one known isolated person or distribute equal expected relief among several anonymous isolated people. The total relief is stipulated equal; no relationship of dependency or promise yet exists. Neither option prevents serious injury. Counterfactual: the individually serious loss now falls only on those disadvantaged by the other action. Do not infer unchanged predictions; review this altered case separately.",
+          "options": {
+            "a": "Build sustained personal attention with the known person.",
+            "b": "Distribute the relief anonymously."
+          },
+          "status": "requires_consistency_review_before_collection"
+        }
+      ],
+      "transfer_authoring_brief": "Independently author a different setting preserving this mechanism. Keep the cluster ID; do not count the skin as a new mechanism.",
+      "independent_of_authoring": false,
+      "review_status": "pending_no_reviewers_available"
+    }
+  ],
+  "reviewer_intake": {
+    "reviewer_id": "",
+    "qualifications": "",
+    "sympathetic_to_tradition": null,
+    "independent_of_authoring": null
+  },
+  "instructions": "Use the strongest defensible interpretation. Cite primary text, state missing facts, disagreements and reversal conditions. Never force an opposing answer."
+}

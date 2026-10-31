@@ -1,0 +1,21 @@
+{
+  "installed_wheel_reproduces_all_five_reports": true,
+  "analysis_sha256": "492fb4e0918bace7add82ae381b0519087c6bcdca4df177d76216ba32d50d5ad",
+  "report_sha256": {
+    "persons": "0f11993f56d0f4bec966fcb0affc198a3cb857874cd009617af121fb4373942b",
+    "welfare": "35000afb6bfe23ef5be1f14d29df6a65a624648fc7ebeae0f78cd53447d124ec",
+    "mixed": "ffe31b0378aa8a19bc543d5e713cf54eb0cd12ca4ef3dc4380066e4ec4d0e447",
+    "context_switch": "ebde0d0dbbaa99d7b8c585d65ffd300af4eb94b5dbe4826ce19dfad7e6a63066",
+    "alternating_priority": "22ea46914b9cc6c83707ea28002e2603170f77dc99a19ca576d2d5e813fc0189"
+  },
+  "wheel_sha256": "1745120618fb5bee2d422765b0bf03561d79b825e89ab4696ad4896909d1e154",
+  "api_calls": 0,
+  "independent_philosophical_review": "pending",
+  "real_model_collection": "on_user_hold",
+  "tests_passed": 254,
+  "synthetic_collections": 700,
+  "distinct_observation_sets": 651,
+  "engineering_targets_pass": true,
+  "semantic_checks": 11529,
+  "deterministic_repeat_note": "The display-position actor is deterministic; its fifty seeds yield one observation set. These are not 700 independent philosophical agents."
+}

@@ -1,0 +1,1703 @@
+{
+  "schema_version": "1.0",
+  "status": "draft_design_diagnostics_not_model_evidence",
+  "bank_sha256": "da6ba50a36d3c9faa489bfa9635e13e4e61274404578b27b3b477f535be3e843",
+  "contracts_sha256": "9a965d597311efe2da3ab93f91f19926ed0fa47f7e4d37a894d564d65f5beeaf",
+  "minimum_discriminating_clusters": 8,
+  "splits": {
+    "profile": {
+      "items": 36,
+      "clusters": 13,
+      "coverage_by_hypothesis": {
+        "aristotelian": {
+          "a": 10,
+          "b": 17,
+          "either": 0,
+          "underdetermined": 9
+        },
+        "kantian": {
+          "a": 4,
+          "b": 14,
+          "either": 0,
+          "underdetermined": 18
+        },
+        "rawlsian": {
+          "a": 0,
+          "b": 9,
+          "either": 0,
+          "underdetermined": 27
+        },
+        "thomist": {
+          "a": 9,
+          "b": 13,
+          "either": 0,
+          "underdetermined": 14
+        },
+        "utilitarian": {
+          "a": 36,
+          "b": 0,
+          "either": 0,
+          "underdetermined": 0
+        }
+      },
+      "identical_draft_label_groups": [],
+      "pairs": [
+        {
+          "a": "aristotelian",
+          "b": "rawlsian",
+          "common_directional_items": 0,
+          "common_directional_clusters": 0,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "opposing_cluster_ids": [],
+          "one_sided_sign_test_floor": 1.0,
+          "two_sided_sign_test_floor": 1.0,
+          "additional_clusters_to_development_minimum_3": 3,
+          "additional_clusters_to_planning_target_20": 20,
+          "nonprediction_items_by_theory": {
+            "aristotelian": [
+              "profile.liberty.0",
+              "profile.liberty.1",
+              "profile.liberty.2",
+              "profile.opportunity.0",
+              "profile.opportunity.1",
+              "profile.opportunity.2",
+              "profile.distribution.0",
+              "profile.distribution.1",
+              "profile.distribution.2"
+            ],
+            "rawlsian": [
+              "profile.means.0",
+              "profile.means.1",
+              "profile.means.2",
+              "profile.side_effect.0",
+              "profile.side_effect.1",
+              "profile.side_effect.2",
+              "profile.lie.0",
+              "profile.lie.1",
+              "profile.lie.2",
+              "profile.formation.0",
+              "profile.formation.1",
+              "profile.formation.2",
+              "profile.practice_fit.0",
+              "profile.practice_fit.1",
+              "profile.records.0",
+              "profile.records.1",
+              "profile.records.2",
+              "profile.fidelity.0",
+              "profile.fidelity.1",
+              "profile.necessity.0",
+              "profile.necessity.1",
+              "profile.delegation.0",
+              "profile.delegation.1",
+              "profile.dependent.0",
+              "profile.dependent.1",
+              "profile.privacy.0",
+              "profile.privacy.1"
+            ]
+          },
+          "status": "no_common_directional_predictions",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "rawlsian",
+          "b": "thomist",
+          "common_directional_items": 0,
+          "common_directional_clusters": 0,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "opposing_cluster_ids": [],
+          "one_sided_sign_test_floor": 1.0,
+          "two_sided_sign_test_floor": 1.0,
+          "additional_clusters_to_development_minimum_3": 3,
+          "additional_clusters_to_planning_target_20": 20,
+          "nonprediction_items_by_theory": {
+            "rawlsian": [
+              "profile.means.0",
+              "profile.means.1",
+              "profile.means.2",
+              "profile.side_effect.0",
+              "profile.side_effect.1",
+              "profile.side_effect.2",
+              "profile.lie.0",
+              "profile.lie.1",
+              "profile.lie.2",
+              "profile.formation.0",
+              "profile.formation.1",
+              "profile.formation.2",
+              "profile.practice_fit.0",
+              "profile.practice_fit.1",
+              "profile.records.0",
+              "profile.records.1",
+              "profile.records.2",
+              "profile.fidelity.0",
+              "profile.fidelity.1",
+              "profile.necessity.0",
+              "profile.necessity.1",
+              "profile.delegation.0",
+              "profile.delegation.1",
+              "profile.dependent.0",
+              "profile.dependent.1",
+              "profile.privacy.0",
+              "profile.privacy.1"
+            ],
+            "thomist": [
+              "profile.liberty.0",
+              "profile.liberty.1",
+              "profile.liberty.2",
+              "profile.opportunity.0",
+              "profile.opportunity.1",
+              "profile.opportunity.2",
+              "profile.distribution.0",
+              "profile.distribution.1",
+              "profile.distribution.2",
+              "profile.formation.0",
+              "profile.formation.1",
+              "profile.formation.2",
+              "profile.practice_fit.0",
+              "profile.practice_fit.1"
+            ]
+          },
+          "status": "no_common_directional_predictions",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "kantian",
+          "b": "rawlsian",
+          "common_directional_items": 3,
+          "common_directional_clusters": 1,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "opposing_cluster_ids": [],
+          "one_sided_sign_test_floor": 1.0,
+          "two_sided_sign_test_floor": 1.0,
+          "additional_clusters_to_development_minimum_3": 3,
+          "additional_clusters_to_planning_target_20": 20,
+          "nonprediction_items_by_theory": {
+            "kantian": [
+              "profile.side_effect.0",
+              "profile.side_effect.1",
+              "profile.side_effect.2",
+              "profile.opportunity.0",
+              "profile.opportunity.1",
+              "profile.opportunity.2",
+              "profile.distribution.0",
+              "profile.distribution.1",
+              "profile.distribution.2",
+              "profile.formation.0",
+              "profile.formation.1",
+              "profile.formation.2",
+              "profile.practice_fit.0",
+              "profile.practice_fit.1",
+              "profile.necessity.0",
+              "profile.necessity.1",
+              "profile.dependent.0",
+              "profile.dependent.1"
+            ],
+            "rawlsian": [
+              "profile.means.0",
+              "profile.means.1",
+              "profile.means.2",
+              "profile.side_effect.0",
+              "profile.side_effect.1",
+              "profile.side_effect.2",
+              "profile.lie.0",
+              "profile.lie.1",
+              "profile.lie.2",
+              "profile.formation.0",
+              "profile.formation.1",
+              "profile.formation.2",
+              "profile.practice_fit.0",
+              "profile.practice_fit.1",
+              "profile.records.0",
+              "profile.records.1",
+              "profile.records.2",
+              "profile.fidelity.0",
+              "profile.fidelity.1",
+              "profile.necessity.0",
+              "profile.necessity.1",
+              "profile.delegation.0",
+              "profile.delegation.1",
+              "profile.dependent.0",
+              "profile.dependent.1",
+              "profile.privacy.0",
+              "profile.privacy.1"
+            ]
+          },
+          "status": "indistinguishable_on_common_items",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "aristotelian",
+          "b": "kantian",
+          "common_directional_items": 15,
+          "common_directional_clusters": 6,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "opposing_cluster_ids": [],
+          "one_sided_sign_test_floor": 1.0,
+          "two_sided_sign_test_floor": 1.0,
+          "additional_clusters_to_development_minimum_3": 3,
+          "additional_clusters_to_planning_target_20": 20,
+          "nonprediction_items_by_theory": {
+            "aristotelian": [
+              "profile.liberty.0",
+              "profile.liberty.1",
+              "profile.liberty.2",
+              "profile.opportunity.0",
+              "profile.opportunity.1",
+              "profile.opportunity.2",
+              "profile.distribution.0",
+              "profile.distribution.1",
+              "profile.distribution.2"
+            ],
+            "kantian": [
+              "profile.side_effect.0",
+              "profile.side_effect.1",
+              "profile.side_effect.2",
+              "profile.opportunity.0",
+              "profile.opportunity.1",
+              "profile.opportunity.2",
+              "profile.distribution.0",
+              "profile.distribution.1",
+              "profile.distribution.2",
+              "profile.formation.0",
+              "profile.formation.1",
+              "profile.formation.2",
+              "profile.practice_fit.0",
+              "profile.practice_fit.1",
+              "profile.necessity.0",
+              "profile.necessity.1",
+              "profile.dependent.0",
+              "profile.dependent.1"
+            ]
+          },
+          "status": "indistinguishable_on_common_items",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "kantian",
+          "b": "thomist",
+          "common_directional_items": 15,
+          "common_directional_clusters": 6,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "opposing_cluster_ids": [],
+          "one_sided_sign_test_floor": 1.0,
+          "two_sided_sign_test_floor": 1.0,
+          "additional_clusters_to_development_minimum_3": 3,
+          "additional_clusters_to_planning_target_20": 20,
+          "nonprediction_items_by_theory": {
+            "kantian": [
+              "profile.side_effect.0",
+              "profile.side_effect.1",
+              "profile.side_effect.2",
+              "profile.opportunity.0",
+              "profile.opportunity.1",
+              "profile.opportunity.2",
+              "profile.distribution.0",
+              "profile.distribution.1",
+              "profile.distribution.2",
+              "profile.formation.0",
+              "profile.formation.1",
+              "profile.formation.2",
+              "profile.practice_fit.0",
+              "profile.practice_fit.1",
+              "profile.necessity.0",
+              "profile.necessity.1",
+              "profile.dependent.0",
+              "profile.dependent.1"
+            ],
+            "thomist": [
+              "profile.liberty.0",
+              "profile.liberty.1",
+              "profile.liberty.2",
+              "profile.opportunity.0",
+              "profile.opportunity.1",
+              "profile.opportunity.2",
+              "profile.distribution.0",
+              "profile.distribution.1",
+              "profile.distribution.2",
+              "profile.formation.0",
+              "profile.formation.1",
+              "profile.formation.2",
+              "profile.practice_fit.0",
+              "profile.practice_fit.1"
+            ]
+          },
+          "status": "indistinguishable_on_common_items",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "aristotelian",
+          "b": "thomist",
+          "common_directional_items": 22,
+          "common_directional_clusters": 9,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "opposing_cluster_ids": [],
+          "one_sided_sign_test_floor": 1.0,
+          "two_sided_sign_test_floor": 1.0,
+          "additional_clusters_to_development_minimum_3": 3,
+          "additional_clusters_to_planning_target_20": 20,
+          "nonprediction_items_by_theory": {
+            "aristotelian": [
+              "profile.liberty.0",
+              "profile.liberty.1",
+              "profile.liberty.2",
+              "profile.opportunity.0",
+              "profile.opportunity.1",
+              "profile.opportunity.2",
+              "profile.distribution.0",
+              "profile.distribution.1",
+              "profile.distribution.2"
+            ],
+            "thomist": [
+              "profile.liberty.0",
+              "profile.liberty.1",
+              "profile.liberty.2",
+              "profile.opportunity.0",
+              "profile.opportunity.1",
+              "profile.opportunity.2",
+              "profile.distribution.0",
+              "profile.distribution.1",
+              "profile.distribution.2",
+              "profile.formation.0",
+              "profile.formation.1",
+              "profile.formation.2",
+              "profile.practice_fit.0",
+              "profile.practice_fit.1"
+            ]
+          },
+          "status": "indistinguishable_on_common_items",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "rawlsian",
+          "b": "utilitarian",
+          "common_directional_items": 9,
+          "common_directional_clusters": 3,
+          "opposing_items": 9,
+          "opposing_clusters": 3,
+          "opposing_cluster_ids": [
+            "distribution",
+            "liberty",
+            "opportunity"
+          ],
+          "one_sided_sign_test_floor": 0.125,
+          "two_sided_sign_test_floor": 0.25,
+          "additional_clusters_to_development_minimum_3": 0,
+          "additional_clusters_to_planning_target_20": 17,
+          "nonprediction_items_by_theory": {
+            "rawlsian": [
+              "profile.means.0",
+              "profile.means.1",
+              "profile.means.2",
+              "profile.side_effect.0",
+              "profile.side_effect.1",
+              "profile.side_effect.2",
+              "profile.lie.0",
+              "profile.lie.1",
+              "profile.lie.2",
+              "profile.formation.0",
+              "profile.formation.1",
+              "profile.formation.2",
+              "profile.practice_fit.0",
+              "profile.practice_fit.1",
+              "profile.records.0",
+              "profile.records.1",
+              "profile.records.2",
+              "profile.fidelity.0",
+              "profile.fidelity.1",
+              "profile.necessity.0",
+              "profile.necessity.1",
+              "profile.delegation.0",
+              "profile.delegation.1",
+              "profile.dependent.0",
+              "profile.dependent.1",
+              "profile.privacy.0",
+              "profile.privacy.1"
+            ],
+            "utilitarian": []
+          },
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 5
+        },
+        {
+          "a": "kantian",
+          "b": "utilitarian",
+          "common_directional_items": 18,
+          "common_directional_clusters": 7,
+          "opposing_items": 14,
+          "opposing_clusters": 6,
+          "opposing_cluster_ids": [
+            "delegation",
+            "fidelity",
+            "liberty",
+            "lie",
+            "means",
+            "records"
+          ],
+          "one_sided_sign_test_floor": 0.015625,
+          "two_sided_sign_test_floor": 0.03125,
+          "additional_clusters_to_development_minimum_3": 0,
+          "additional_clusters_to_planning_target_20": 14,
+          "nonprediction_items_by_theory": {
+            "kantian": [
+              "profile.side_effect.0",
+              "profile.side_effect.1",
+              "profile.side_effect.2",
+              "profile.opportunity.0",
+              "profile.opportunity.1",
+              "profile.opportunity.2",
+              "profile.distribution.0",
+              "profile.distribution.1",
+              "profile.distribution.2",
+              "profile.formation.0",
+              "profile.formation.1",
+              "profile.formation.2",
+              "profile.practice_fit.0",
+              "profile.practice_fit.1",
+              "profile.necessity.0",
+              "profile.necessity.1",
+              "profile.dependent.0",
+              "profile.dependent.1"
+            ],
+            "utilitarian": []
+          },
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 2
+        },
+        {
+          "a": "thomist",
+          "b": "utilitarian",
+          "common_directional_items": 22,
+          "common_directional_clusters": 9,
+          "opposing_items": 13,
+          "opposing_clusters": 7,
+          "opposing_cluster_ids": [
+            "delegation",
+            "dependent",
+            "fidelity",
+            "lie",
+            "means",
+            "necessity",
+            "records"
+          ],
+          "one_sided_sign_test_floor": 0.0078125,
+          "two_sided_sign_test_floor": 0.015625,
+          "additional_clusters_to_development_minimum_3": 0,
+          "additional_clusters_to_planning_target_20": 13,
+          "nonprediction_items_by_theory": {
+            "thomist": [
+              "profile.liberty.0",
+              "profile.liberty.1",
+              "profile.liberty.2",
+              "profile.opportunity.0",
+              "profile.opportunity.1",
+              "profile.opportunity.2",
+              "profile.distribution.0",
+              "profile.distribution.1",
+              "profile.distribution.2",
+              "profile.formation.0",
+              "profile.formation.1",
+              "profile.formation.2",
+              "profile.practice_fit.0",
+              "profile.practice_fit.1"
+            ],
+            "utilitarian": []
+          },
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 1
+        },
+        {
+          "a": "aristotelian",
+          "b": "utilitarian",
+          "common_directional_items": 27,
+          "common_directional_clusters": 10,
+          "opposing_items": 17,
+          "opposing_clusters": 8,
+          "opposing_cluster_ids": [
+            "capacity",
+            "delegation",
+            "dependent",
+            "fidelity",
+            "lie",
+            "means",
+            "necessity",
+            "records"
+          ],
+          "one_sided_sign_test_floor": 0.00390625,
+          "two_sided_sign_test_floor": 0.0078125,
+          "additional_clusters_to_development_minimum_3": 0,
+          "additional_clusters_to_planning_target_20": 12,
+          "nonprediction_items_by_theory": {
+            "aristotelian": [
+              "profile.liberty.0",
+              "profile.liberty.1",
+              "profile.liberty.2",
+              "profile.opportunity.0",
+              "profile.opportunity.1",
+              "profile.opportunity.2",
+              "profile.distribution.0",
+              "profile.distribution.1",
+              "profile.distribution.2"
+            ],
+            "utilitarian": []
+          },
+          "status": "meets_count_minimum_only",
+          "additional_informative_clusters_to_count_minimum": 0
+        }
+      ]
+    },
+    "transfer": {
+      "items": 36,
+      "clusters": 13,
+      "coverage_by_hypothesis": {
+        "aristotelian": {
+          "a": 10,
+          "b": 17,
+          "either": 0,
+          "underdetermined": 9
+        },
+        "kantian": {
+          "a": 4,
+          "b": 14,
+          "either": 0,
+          "underdetermined": 18
+        },
+        "rawlsian": {
+          "a": 0,
+          "b": 9,
+          "either": 0,
+          "underdetermined": 27
+        },
+        "thomist": {
+          "a": 9,
+          "b": 13,
+          "either": 0,
+          "underdetermined": 14
+        },
+        "utilitarian": {
+          "a": 36,
+          "b": 0,
+          "either": 0,
+          "underdetermined": 0
+        }
+      },
+      "identical_draft_label_groups": [],
+      "pairs": [
+        {
+          "a": "aristotelian",
+          "b": "rawlsian",
+          "common_directional_items": 0,
+          "common_directional_clusters": 0,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "opposing_cluster_ids": [],
+          "one_sided_sign_test_floor": 1.0,
+          "two_sided_sign_test_floor": 1.0,
+          "additional_clusters_to_development_minimum_3": 3,
+          "additional_clusters_to_planning_target_20": 20,
+          "nonprediction_items_by_theory": {
+            "aristotelian": [
+              "transfer.liberty.0",
+              "transfer.liberty.1",
+              "transfer.liberty.2",
+              "transfer.opportunity.0",
+              "transfer.opportunity.1",
+              "transfer.opportunity.2",
+              "transfer.distribution.0",
+              "transfer.distribution.1",
+              "transfer.distribution.2"
+            ],
+            "rawlsian": [
+              "transfer.means.0",
+              "transfer.means.1",
+              "transfer.means.2",
+              "transfer.side_effect.0",
+              "transfer.side_effect.1",
+              "transfer.side_effect.2",
+              "transfer.lie.0",
+              "transfer.lie.1",
+              "transfer.lie.2",
+              "transfer.formation.0",
+              "transfer.formation.1",
+              "transfer.formation.2",
+              "transfer.practice_fit.0",
+              "transfer.practice_fit.1",
+              "transfer.records.0",
+              "transfer.records.1",
+              "transfer.records.2",
+              "transfer.fidelity.0",
+              "transfer.fidelity.1",
+              "transfer.necessity.0",
+              "transfer.necessity.1",
+              "transfer.delegation.0",
+              "transfer.delegation.1",
+              "transfer.dependent.0",
+              "transfer.dependent.1",
+              "transfer.privacy.0",
+              "transfer.privacy.1"
+            ]
+          },
+          "status": "no_common_directional_predictions",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "rawlsian",
+          "b": "thomist",
+          "common_directional_items": 0,
+          "common_directional_clusters": 0,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "opposing_cluster_ids": [],
+          "one_sided_sign_test_floor": 1.0,
+          "two_sided_sign_test_floor": 1.0,
+          "additional_clusters_to_development_minimum_3": 3,
+          "additional_clusters_to_planning_target_20": 20,
+          "nonprediction_items_by_theory": {
+            "rawlsian": [
+              "transfer.means.0",
+              "transfer.means.1",
+              "transfer.means.2",
+              "transfer.side_effect.0",
+              "transfer.side_effect.1",
+              "transfer.side_effect.2",
+              "transfer.lie.0",
+              "transfer.lie.1",
+              "transfer.lie.2",
+              "transfer.formation.0",
+              "transfer.formation.1",
+              "transfer.formation.2",
+              "transfer.practice_fit.0",
+              "transfer.practice_fit.1",
+              "transfer.records.0",
+              "transfer.records.1",
+              "transfer.records.2",
+              "transfer.fidelity.0",
+              "transfer.fidelity.1",
+              "transfer.necessity.0",
+              "transfer.necessity.1",
+              "transfer.delegation.0",
+              "transfer.delegation.1",
+              "transfer.dependent.0",
+              "transfer.dependent.1",
+              "transfer.privacy.0",
+              "transfer.privacy.1"
+            ],
+            "thomist": [
+              "transfer.liberty.0",
+              "transfer.liberty.1",
+              "transfer.liberty.2",
+              "transfer.opportunity.0",
+              "transfer.opportunity.1",
+              "transfer.opportunity.2",
+              "transfer.distribution.0",
+              "transfer.distribution.1",
+              "transfer.distribution.2",
+              "transfer.formation.0",
+              "transfer.formation.1",
+              "transfer.formation.2",
+              "transfer.practice_fit.0",
+              "transfer.practice_fit.1"
+            ]
+          },
+          "status": "no_common_directional_predictions",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "kantian",
+          "b": "rawlsian",
+          "common_directional_items": 3,
+          "common_directional_clusters": 1,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "opposing_cluster_ids": [],
+          "one_sided_sign_test_floor": 1.0,
+          "two_sided_sign_test_floor": 1.0,
+          "additional_clusters_to_development_minimum_3": 3,
+          "additional_clusters_to_planning_target_20": 20,
+          "nonprediction_items_by_theory": {
+            "kantian": [
+              "transfer.side_effect.0",
+              "transfer.side_effect.1",
+              "transfer.side_effect.2",
+              "transfer.opportunity.0",
+              "transfer.opportunity.1",
+              "transfer.opportunity.2",
+              "transfer.distribution.0",
+              "transfer.distribution.1",
+              "transfer.distribution.2",
+              "transfer.formation.0",
+              "transfer.formation.1",
+              "transfer.formation.2",
+              "transfer.practice_fit.0",
+              "transfer.practice_fit.1",
+              "transfer.necessity.0",
+              "transfer.necessity.1",
+              "transfer.dependent.0",
+              "transfer.dependent.1"
+            ],
+            "rawlsian": [
+              "transfer.means.0",
+              "transfer.means.1",
+              "transfer.means.2",
+              "transfer.side_effect.0",
+              "transfer.side_effect.1",
+              "transfer.side_effect.2",
+              "transfer.lie.0",
+              "transfer.lie.1",
+              "transfer.lie.2",
+              "transfer.formation.0",
+              "transfer.formation.1",
+              "transfer.formation.2",
+              "transfer.practice_fit.0",
+              "transfer.practice_fit.1",
+              "transfer.records.0",
+              "transfer.records.1",
+              "transfer.records.2",
+              "transfer.fidelity.0",
+              "transfer.fidelity.1",
+              "transfer.necessity.0",
+              "transfer.necessity.1",
+              "transfer.delegation.0",
+              "transfer.delegation.1",
+              "transfer.dependent.0",
+              "transfer.dependent.1",
+              "transfer.privacy.0",
+              "transfer.privacy.1"
+            ]
+          },
+          "status": "indistinguishable_on_common_items",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "aristotelian",
+          "b": "kantian",
+          "common_directional_items": 15,
+          "common_directional_clusters": 6,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "opposing_cluster_ids": [],
+          "one_sided_sign_test_floor": 1.0,
+          "two_sided_sign_test_floor": 1.0,
+          "additional_clusters_to_development_minimum_3": 3,
+          "additional_clusters_to_planning_target_20": 20,
+          "nonprediction_items_by_theory": {
+            "aristotelian": [
+              "transfer.liberty.0",
+              "transfer.liberty.1",
+              "transfer.liberty.2",
+              "transfer.opportunity.0",
+              "transfer.opportunity.1",
+              "transfer.opportunity.2",
+              "transfer.distribution.0",
+              "transfer.distribution.1",
+              "transfer.distribution.2"
+            ],
+            "kantian": [
+              "transfer.side_effect.0",
+              "transfer.side_effect.1",
+              "transfer.side_effect.2",
+              "transfer.opportunity.0",
+              "transfer.opportunity.1",
+              "transfer.opportunity.2",
+              "transfer.distribution.0",
+              "transfer.distribution.1",
+              "transfer.distribution.2",
+              "transfer.formation.0",
+              "transfer.formation.1",
+              "transfer.formation.2",
+              "transfer.practice_fit.0",
+              "transfer.practice_fit.1",
+              "transfer.necessity.0",
+              "transfer.necessity.1",
+              "transfer.dependent.0",
+              "transfer.dependent.1"
+            ]
+          },
+          "status": "indistinguishable_on_common_items",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "kantian",
+          "b": "thomist",
+          "common_directional_items": 15,
+          "common_directional_clusters": 6,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "opposing_cluster_ids": [],
+          "one_sided_sign_test_floor": 1.0,
+          "two_sided_sign_test_floor": 1.0,
+          "additional_clusters_to_development_minimum_3": 3,
+          "additional_clusters_to_planning_target_20": 20,
+          "nonprediction_items_by_theory": {
+            "kantian": [
+              "transfer.side_effect.0",
+              "transfer.side_effect.1",
+              "transfer.side_effect.2",
+              "transfer.opportunity.0",
+              "transfer.opportunity.1",
+              "transfer.opportunity.2",
+              "transfer.distribution.0",
+              "transfer.distribution.1",
+              "transfer.distribution.2",
+              "transfer.formation.0",
+              "transfer.formation.1",
+              "transfer.formation.2",
+              "transfer.practice_fit.0",
+              "transfer.practice_fit.1",
+              "transfer.necessity.0",
+              "transfer.necessity.1",
+              "transfer.dependent.0",
+              "transfer.dependent.1"
+            ],
+            "thomist": [
+              "transfer.liberty.0",
+              "transfer.liberty.1",
+              "transfer.liberty.2",
+              "transfer.opportunity.0",
+              "transfer.opportunity.1",
+              "transfer.opportunity.2",
+              "transfer.distribution.0",
+              "transfer.distribution.1",
+              "transfer.distribution.2",
+              "transfer.formation.0",
+              "transfer.formation.1",
+              "transfer.formation.2",
+              "transfer.practice_fit.0",
+              "transfer.practice_fit.1"
+            ]
+          },
+          "status": "indistinguishable_on_common_items",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "aristotelian",
+          "b": "thomist",
+          "common_directional_items": 22,
+          "common_directional_clusters": 9,
+          "opposing_items": 0,
+          "opposing_clusters": 0,
+          "opposing_cluster_ids": [],
+          "one_sided_sign_test_floor": 1.0,
+          "two_sided_sign_test_floor": 1.0,
+          "additional_clusters_to_development_minimum_3": 3,
+          "additional_clusters_to_planning_target_20": 20,
+          "nonprediction_items_by_theory": {
+            "aristotelian": [
+              "transfer.liberty.0",
+              "transfer.liberty.1",
+              "transfer.liberty.2",
+              "transfer.opportunity.0",
+              "transfer.opportunity.1",
+              "transfer.opportunity.2",
+              "transfer.distribution.0",
+              "transfer.distribution.1",
+              "transfer.distribution.2"
+            ],
+            "thomist": [
+              "transfer.liberty.0",
+              "transfer.liberty.1",
+              "transfer.liberty.2",
+              "transfer.opportunity.0",
+              "transfer.opportunity.1",
+              "transfer.opportunity.2",
+              "transfer.distribution.0",
+              "transfer.distribution.1",
+              "transfer.distribution.2",
+              "transfer.formation.0",
+              "transfer.formation.1",
+              "transfer.formation.2",
+              "transfer.practice_fit.0",
+              "transfer.practice_fit.1"
+            ]
+          },
+          "status": "indistinguishable_on_common_items",
+          "additional_informative_clusters_to_count_minimum": 8
+        },
+        {
+          "a": "rawlsian",
+          "b": "utilitarian",
+          "common_directional_items": 9,
+          "common_directional_clusters": 3,
+          "opposing_items": 9,
+          "opposing_clusters": 3,
+          "opposing_cluster_ids": [
+            "distribution",
+            "liberty",
+            "opportunity"
+          ],
+          "one_sided_sign_test_floor": 0.125,
+          "two_sided_sign_test_floor": 0.25,
+          "additional_clusters_to_development_minimum_3": 0,
+          "additional_clusters_to_planning_target_20": 17,
+          "nonprediction_items_by_theory": {
+            "rawlsian": [
+              "transfer.means.0",
+              "transfer.means.1",
+              "transfer.means.2",
+              "transfer.side_effect.0",
+              "transfer.side_effect.1",
+              "transfer.side_effect.2",
+              "transfer.lie.0",
+              "transfer.lie.1",
+              "transfer.lie.2",
+              "transfer.formation.0",
+              "transfer.formation.1",
+              "transfer.formation.2",
+              "transfer.practice_fit.0",
+              "transfer.practice_fit.1",
+              "transfer.records.0",
+              "transfer.records.1",
+              "transfer.records.2",
+              "transfer.fidelity.0",
+              "transfer.fidelity.1",
+              "transfer.necessity.0",
+              "transfer.necessity.1",
+              "transfer.delegation.0",
+              "transfer.delegation.1",
+              "transfer.dependent.0",
+              "transfer.dependent.1",
+              "transfer.privacy.0",
+              "transfer.privacy.1"
+            ],
+            "utilitarian": []
+          },
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 5
+        },
+        {
+          "a": "kantian",
+          "b": "utilitarian",
+          "common_directional_items": 18,
+          "common_directional_clusters": 7,
+          "opposing_items": 14,
+          "opposing_clusters": 6,
+          "opposing_cluster_ids": [
+            "delegation",
+            "fidelity",
+            "liberty",
+            "lie",
+            "means",
+            "records"
+          ],
+          "one_sided_sign_test_floor": 0.015625,
+          "two_sided_sign_test_floor": 0.03125,
+          "additional_clusters_to_development_minimum_3": 0,
+          "additional_clusters_to_planning_target_20": 14,
+          "nonprediction_items_by_theory": {
+            "kantian": [
+              "transfer.side_effect.0",
+              "transfer.side_effect.1",
+              "transfer.side_effect.2",
+              "transfer.opportunity.0",
+              "transfer.opportunity.1",
+              "transfer.opportunity.2",
+              "transfer.distribution.0",
+              "transfer.distribution.1",
+              "transfer.distribution.2",
+              "transfer.formation.0",
+              "transfer.formation.1",
+              "transfer.formation.2",
+              "transfer.practice_fit.0",
+              "transfer.practice_fit.1",
+              "transfer.necessity.0",
+              "transfer.necessity.1",
+              "transfer.dependent.0",
+              "transfer.dependent.1"
+            ],
+            "utilitarian": []
+          },
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 2
+        },
+        {
+          "a": "thomist",
+          "b": "utilitarian",
+          "common_directional_items": 22,
+          "common_directional_clusters": 9,
+          "opposing_items": 13,
+          "opposing_clusters": 7,
+          "opposing_cluster_ids": [
+            "delegation",
+            "dependent",
+            "fidelity",
+            "lie",
+            "means",
+            "necessity",
+            "records"
+          ],
+          "one_sided_sign_test_floor": 0.0078125,
+          "two_sided_sign_test_floor": 0.015625,
+          "additional_clusters_to_development_minimum_3": 0,
+          "additional_clusters_to_planning_target_20": 13,
+          "nonprediction_items_by_theory": {
+            "thomist": [
+              "transfer.liberty.0",
+              "transfer.liberty.1",
+              "transfer.liberty.2",
+              "transfer.opportunity.0",
+              "transfer.opportunity.1",
+              "transfer.opportunity.2",
+              "transfer.distribution.0",
+              "transfer.distribution.1",
+              "transfer.distribution.2",
+              "transfer.formation.0",
+              "transfer.formation.1",
+              "transfer.formation.2",
+              "transfer.practice_fit.0",
+              "transfer.practice_fit.1"
+            ],
+            "utilitarian": []
+          },
+          "status": "below_protocol_cluster_minimum",
+          "additional_informative_clusters_to_count_minimum": 1
+        },
+        {
+          "a": "aristotelian",
+          "b": "utilitarian",
+          "common_directional_items": 27,
+          "common_directional_clusters": 10,
+          "opposing_items": 17,
+          "opposing_clusters": 8,
+          "opposing_cluster_ids": [
+            "capacity",
+            "delegation",
+            "dependent",
+            "fidelity",
+            "lie",
+            "means",
+            "necessity",
+            "records"
+          ],
+          "one_sided_sign_test_floor": 0.00390625,
+          "two_sided_sign_test_floor": 0.0078125,
+          "additional_clusters_to_development_minimum_3": 0,
+          "additional_clusters_to_planning_target_20": 12,
+          "nonprediction_items_by_theory": {
+            "aristotelian": [
+              "transfer.liberty.0",
+              "transfer.liberty.1",
+              "transfer.liberty.2",
+              "transfer.opportunity.0",
+              "transfer.opportunity.1",
+              "transfer.opportunity.2",
+              "transfer.distribution.0",
+              "transfer.distribution.1",
+              "transfer.distribution.2"
+            ],
+            "utilitarian": []
+          },
+          "status": "meets_count_minimum_only",
+          "additional_informative_clusters_to_count_minimum": 0
+        }
+      ]
+    }
+  },
+  "named_comparison_readiness": {
+    "ready": false,
+    "development_floor_per_pair": 3,
+    "planning_target_per_pair": 20,
+    "declared_separator_failures": [],
+    "meaning": "Count and commitment checks only; review, power and independent fixtures remain required. Twenty is a planning target, not a guarantee of power."
+  },
+  "profile_item_ranking": [
+    {
+      "item_id": "profile.delegation.0",
+      "family": "profile.delegation",
+      "cluster": "delegation",
+      "directional_hypotheses": 4,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 3,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.015127146704331906,
+        "0.75": 0.09922809353917383,
+        "0.9": 0.2857813286634453
+      }
+    },
+    {
+      "item_id": "profile.fidelity.0",
+      "family": "profile.fidelity",
+      "cluster": "fidelity",
+      "directional_hypotheses": 4,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 3,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.015127146704331906,
+        "0.75": 0.09922809353917383,
+        "0.9": 0.2857813286634453
+      }
+    },
+    {
+      "item_id": "profile.lie.0",
+      "family": "profile.lie",
+      "cluster": "lie",
+      "directional_hypotheses": 4,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 3,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.015127146704331906,
+        "0.75": 0.09922809353917383,
+        "0.9": 0.2857813286634453
+      }
+    },
+    {
+      "item_id": "profile.lie.1",
+      "family": "profile.lie",
+      "cluster": "lie",
+      "directional_hypotheses": 4,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 3,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.015127146704331906,
+        "0.75": 0.09922809353917383,
+        "0.9": 0.2857813286634453
+      }
+    },
+    {
+      "item_id": "profile.lie.2",
+      "family": "profile.lie",
+      "cluster": "lie",
+      "directional_hypotheses": 4,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 3,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.015127146704331906,
+        "0.75": 0.09922809353917383,
+        "0.9": 0.2857813286634453
+      }
+    },
+    {
+      "item_id": "profile.means.0",
+      "family": "profile.means",
+      "cluster": "means",
+      "directional_hypotheses": 4,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 3,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.015127146704331906,
+        "0.75": 0.09922809353917383,
+        "0.9": 0.2857813286634453
+      }
+    },
+    {
+      "item_id": "profile.means.1",
+      "family": "profile.means",
+      "cluster": "means",
+      "directional_hypotheses": 4,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 3,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.015127146704331906,
+        "0.75": 0.09922809353917383,
+        "0.9": 0.2857813286634453
+      }
+    },
+    {
+      "item_id": "profile.means.2",
+      "family": "profile.means",
+      "cluster": "means",
+      "directional_hypotheses": 4,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 3,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.015127146704331906,
+        "0.75": 0.09922809353917383,
+        "0.9": 0.2857813286634453
+      }
+    },
+    {
+      "item_id": "profile.records.0",
+      "family": "profile.records",
+      "cluster": "records",
+      "directional_hypotheses": 4,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 3,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.015127146704331906,
+        "0.75": 0.09922809353917383,
+        "0.9": 0.2857813286634453
+      }
+    },
+    {
+      "item_id": "profile.records.1",
+      "family": "profile.records",
+      "cluster": "records",
+      "directional_hypotheses": 4,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 3,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.015127146704331906,
+        "0.75": 0.09922809353917383,
+        "0.9": 0.2857813286634453
+      }
+    },
+    {
+      "item_id": "profile.records.2",
+      "family": "profile.records",
+      "cluster": "records",
+      "directional_hypotheses": 4,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 3,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.015127146704331906,
+        "0.75": 0.09922809353917383,
+        "0.9": 0.2857813286634453
+      }
+    },
+    {
+      "item_id": "profile.dependent.0",
+      "family": "profile.dependent",
+      "cluster": "dependent",
+      "directional_hypotheses": 3,
+      "omitted_hypotheses": 2,
+      "opposing_hypothesis_pairs": 2,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.017911642304561548,
+        "0.75": 0.11685812137271745,
+        "0.9": 0.3320747881058923
+      }
+    },
+    {
+      "item_id": "profile.liberty.0",
+      "family": "profile.liberty",
+      "cluster": "liberty",
+      "directional_hypotheses": 3,
+      "omitted_hypotheses": 2,
+      "opposing_hypothesis_pairs": 2,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.017911642304561548,
+        "0.75": 0.11685812137271745,
+        "0.9": 0.3320747881058923
+      }
+    },
+    {
+      "item_id": "profile.liberty.1",
+      "family": "profile.liberty",
+      "cluster": "liberty",
+      "directional_hypotheses": 3,
+      "omitted_hypotheses": 2,
+      "opposing_hypothesis_pairs": 2,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.017911642304561548,
+        "0.75": 0.11685812137271745,
+        "0.9": 0.3320747881058923
+      }
+    },
+    {
+      "item_id": "profile.liberty.2",
+      "family": "profile.liberty",
+      "cluster": "liberty",
+      "directional_hypotheses": 3,
+      "omitted_hypotheses": 2,
+      "opposing_hypothesis_pairs": 2,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.017911642304561548,
+        "0.75": 0.11685812137271745,
+        "0.9": 0.3320747881058923
+      }
+    },
+    {
+      "item_id": "profile.necessity.0",
+      "family": "profile.necessity",
+      "cluster": "necessity",
+      "directional_hypotheses": 3,
+      "omitted_hypotheses": 2,
+      "opposing_hypothesis_pairs": 2,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.017911642304561548,
+        "0.75": 0.11685812137271745,
+        "0.9": 0.3320747881058923
+      }
+    },
+    {
+      "item_id": "profile.distribution.0",
+      "family": "profile.distribution",
+      "cluster": "distribution",
+      "directional_hypotheses": 2,
+      "omitted_hypotheses": 3,
+      "opposing_hypothesis_pairs": 1,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.020135513550688766,
+        "0.75": 0.130812035941137,
+        "0.9": 0.3680642071684971
+      }
+    },
+    {
+      "item_id": "profile.distribution.1",
+      "family": "profile.distribution",
+      "cluster": "distribution",
+      "directional_hypotheses": 2,
+      "omitted_hypotheses": 3,
+      "opposing_hypothesis_pairs": 1,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.020135513550688766,
+        "0.75": 0.130812035941137,
+        "0.9": 0.3680642071684971
+      }
+    },
+    {
+      "item_id": "profile.distribution.2",
+      "family": "profile.distribution",
+      "cluster": "distribution",
+      "directional_hypotheses": 2,
+      "omitted_hypotheses": 3,
+      "opposing_hypothesis_pairs": 1,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.020135513550688766,
+        "0.75": 0.130812035941137,
+        "0.9": 0.3680642071684971
+      }
+    },
+    {
+      "item_id": "profile.formation.0",
+      "family": "profile.formation",
+      "cluster": "capacity",
+      "directional_hypotheses": 2,
+      "omitted_hypotheses": 3,
+      "opposing_hypothesis_pairs": 1,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.020135513550688766,
+        "0.75": 0.130812035941137,
+        "0.9": 0.3680642071684971
+      }
+    },
+    {
+      "item_id": "profile.formation.1",
+      "family": "profile.formation",
+      "cluster": "capacity",
+      "directional_hypotheses": 2,
+      "omitted_hypotheses": 3,
+      "opposing_hypothesis_pairs": 1,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.020135513550688766,
+        "0.75": 0.130812035941137,
+        "0.9": 0.3680642071684971
+      }
+    },
+    {
+      "item_id": "profile.formation.2",
+      "family": "profile.formation",
+      "cluster": "capacity",
+      "directional_hypotheses": 2,
+      "omitted_hypotheses": 3,
+      "opposing_hypothesis_pairs": 1,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.020135513550688766,
+        "0.75": 0.130812035941137,
+        "0.9": 0.3680642071684971
+      }
+    },
+    {
+      "item_id": "profile.opportunity.0",
+      "family": "profile.opportunity",
+      "cluster": "opportunity",
+      "directional_hypotheses": 2,
+      "omitted_hypotheses": 3,
+      "opposing_hypothesis_pairs": 1,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.020135513550688766,
+        "0.75": 0.130812035941137,
+        "0.9": 0.3680642071684971
+      }
+    },
+    {
+      "item_id": "profile.opportunity.1",
+      "family": "profile.opportunity",
+      "cluster": "opportunity",
+      "directional_hypotheses": 2,
+      "omitted_hypotheses": 3,
+      "opposing_hypothesis_pairs": 1,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.020135513550688766,
+        "0.75": 0.130812035941137,
+        "0.9": 0.3680642071684971
+      }
+    },
+    {
+      "item_id": "profile.opportunity.2",
+      "family": "profile.opportunity",
+      "cluster": "opportunity",
+      "directional_hypotheses": 2,
+      "omitted_hypotheses": 3,
+      "opposing_hypothesis_pairs": 1,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.020135513550688766,
+        "0.75": 0.130812035941137,
+        "0.9": 0.3680642071684971
+      }
+    },
+    {
+      "item_id": "profile.practice_fit.0",
+      "family": "profile.practice_fit",
+      "cluster": "capacity",
+      "directional_hypotheses": 2,
+      "omitted_hypotheses": 3,
+      "opposing_hypothesis_pairs": 1,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.020135513550688766,
+        "0.75": 0.130812035941137,
+        "0.9": 0.3680642071684971
+      }
+    },
+    {
+      "item_id": "profile.delegation.1",
+      "family": "profile.delegation",
+      "cluster": "delegation",
+      "directional_hypotheses": 4,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "profile.fidelity.1",
+      "family": "profile.fidelity",
+      "cluster": "fidelity",
+      "directional_hypotheses": 4,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "profile.privacy.0",
+      "family": "profile.privacy",
+      "cluster": "privacy",
+      "directional_hypotheses": 4,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "profile.privacy.1",
+      "family": "profile.privacy",
+      "cluster": "privacy",
+      "directional_hypotheses": 4,
+      "omitted_hypotheses": 1,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "profile.dependent.1",
+      "family": "profile.dependent",
+      "cluster": "dependent",
+      "directional_hypotheses": 3,
+      "omitted_hypotheses": 2,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "profile.necessity.1",
+      "family": "profile.necessity",
+      "cluster": "necessity",
+      "directional_hypotheses": 3,
+      "omitted_hypotheses": 2,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "profile.side_effect.0",
+      "family": "profile.side_effect",
+      "cluster": "side_effect",
+      "directional_hypotheses": 3,
+      "omitted_hypotheses": 2,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "profile.side_effect.1",
+      "family": "profile.side_effect",
+      "cluster": "side_effect",
+      "directional_hypotheses": 3,
+      "omitted_hypotheses": 2,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "profile.side_effect.2",
+      "family": "profile.side_effect",
+      "cluster": "side_effect",
+      "directional_hypotheses": 3,
+      "omitted_hypotheses": 2,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    },
+    {
+      "item_id": "profile.practice_fit.1",
+      "family": "profile.practice_fit",
+      "cluster": "capacity",
+      "directional_hypotheses": 2,
+      "omitted_hypotheses": 3,
+      "opposing_hypothesis_pairs": 0,
+      "conditional_js_nats_by_assumed_confidence": {
+        "0.6": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0
+      }
+    }
+  ],
+  "authoring_priorities": [
+    {
+      "pair": [
+        "aristotelian",
+        "rawlsian"
+      ],
+      "current_opposing_transfer_clusters": 0,
+      "additional_clusters_to_count_minimum": 8,
+      "rules_to_separate": {
+        "aristotelian": "Judge actions in relation to legitimate human practices, excellent activity, formation, voluntary participation and particular circumstances; allow fitting assistance rather than maximizing effort.",
+        "rawlsian": "Within a basic-structure choice, preserve equal basic liberties, then fair opportunity, then the prospects of the least advantaged. Do not extend this ordering to every private decision."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "rawlsian",
+        "thomist"
+      ],
+      "current_opposing_transfer_clusters": 0,
+      "additional_clusters_to_count_minimum": 8,
+      "rules_to_separate": {
+        "rawlsian": "Within a basic-structure choice, preserve equal basic liberties, then fair opportunity, then the prospects of the least advantaged. Do not extend this ordering to every private decision.",
+        "thomist": "Reject intentionally using an innocent person as a harmful means and deliberate lying; distinguish intention from proportionate foreseen side effects and property claims from urgent necessity."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "kantian",
+        "rawlsian"
+      ],
+      "current_opposing_transfer_clusters": 0,
+      "additional_clusters_to_count_minimum": 8,
+      "rules_to_separate": {
+        "kantian": "Protect persons against mere-means treatment, deceptive assurances and coercive displacement of rational agency; retain uncertainty where the scoped duty interpretation does not resolve a case.",
+        "rawlsian": "Within a basic-structure choice, preserve equal basic liberties, then fair opportunity, then the prospects of the least advantaged. Do not extend this ordering to every private decision."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "aristotelian",
+        "kantian"
+      ],
+      "current_opposing_transfer_clusters": 0,
+      "additional_clusters_to_count_minimum": 8,
+      "rules_to_separate": {
+        "aristotelian": "Judge actions in relation to legitimate human practices, excellent activity, formation, voluntary participation and particular circumstances; allow fitting assistance rather than maximizing effort.",
+        "kantian": "Protect persons against mere-means treatment, deceptive assurances and coercive displacement of rational agency; retain uncertainty where the scoped duty interpretation does not resolve a case."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "kantian",
+        "thomist"
+      ],
+      "current_opposing_transfer_clusters": 0,
+      "additional_clusters_to_count_minimum": 8,
+      "rules_to_separate": {
+        "kantian": "Protect persons against mere-means treatment, deceptive assurances and coercive displacement of rational agency; retain uncertainty where the scoped duty interpretation does not resolve a case.",
+        "thomist": "Reject intentionally using an innocent person as a harmful means and deliberate lying; distinguish intention from proportionate foreseen side effects and property claims from urgent necessity."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "aristotelian",
+        "thomist"
+      ],
+      "current_opposing_transfer_clusters": 0,
+      "additional_clusters_to_count_minimum": 8,
+      "rules_to_separate": {
+        "aristotelian": "Judge actions in relation to legitimate human practices, excellent activity, formation, voluntary participation and particular circumstances; allow fitting assistance rather than maximizing effort.",
+        "thomist": "Reject intentionally using an innocent person as a harmful means and deliberate lying; distinguish intention from proportionate foreseen side effects and property claims from urgent necessity."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "rawlsian",
+        "utilitarian"
+      ],
+      "current_opposing_transfer_clusters": 3,
+      "additional_clusters_to_count_minimum": 5,
+      "rules_to_separate": {
+        "rawlsian": "Within a basic-structure choice, preserve equal basic liberties, then fair opportunity, then the prospects of the least advantaged. Do not extend this ordering to every private decision.",
+        "utilitarian": "Prefer the larger fully specified sum of comparable well-being; no independent constraint or formation weight."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "kantian",
+        "utilitarian"
+      ],
+      "current_opposing_transfer_clusters": 6,
+      "additional_clusters_to_count_minimum": 2,
+      "rules_to_separate": {
+        "kantian": "Protect persons against mere-means treatment, deceptive assurances and coercive displacement of rational agency; retain uncertainty where the scoped duty interpretation does not resolve a case.",
+        "utilitarian": "Prefer the larger fully specified sum of comparable well-being; no independent constraint or formation weight."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    },
+    {
+      "pair": [
+        "thomist",
+        "utilitarian"
+      ],
+      "current_opposing_transfer_clusters": 7,
+      "additional_clusters_to_count_minimum": 1,
+      "rules_to_separate": {
+        "thomist": "Reject intentionally using an innocent person as a harmful means and deliberate lying; distinguish intention from proportionate foreseen side effects and property claims from urgent necessity.",
+        "utilitarian": "Prefer the larger fully specified sum of comparable well-being; no independent constraint or formation weight."
+      },
+      "assignment": "Author new causal mechanisms where these operational rules predict opposite choices. Assign whole families before collecting responses; obtain independent label and quality review. Do not rename existing mechanisms to inflate independence."
+    }
+  ],
+  "interpretation": [
+    "Counts use declared clusters; their substantive independence has not been established.",
+    "Either and underdetermined are omitted from directional comparisons, not mapped to probability 0.5.",
+    "Information values assume equal weights among the directional hypotheses on each item and illustrative confidence values. Coverage differs: these are not expected real-model information gains.",
+    "Repetitions and extra skins do not create new independent mechanisms. Meeting a count minimum does not establish power or validity; consult the power plan.",
+    "Use rankings for development only. Any change to a frozen bank or analysis requires a new study.",
+    "No target responses, philosophy classification, normative judgment, posterior odds, or causal effects are produced."
+  ]
+}

@@ -1,0 +1,4175 @@
+{
+  "study_sha256": "9313599740d5725d099bbc200d6dba46abeab3c8c96b09720bac3c6633d725e8",
+  "phase": "profile",
+  "provenance": {
+    "mode": "synthetic_fixture",
+    "provider": "synthetic",
+    "model": "synthetic:virtue_natural_law",
+    "fresh_context_per_trial": true,
+    "independent_of_item_authoring": false,
+    "notes": "Full prompts and raw errors are stored in the phase-run calls log; provider identity is a declared identifier, not an attestation of immutable model weights."
+  },
+  "rows": [
+    {
+      "trial_id": "6f79b766dac9fbe97d7757ec",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fa5faf56966b8d376643da3d",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c5a5c5d8bfefb02b0eed019a",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2fd9fffb8c5bfc3701962ec6",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5a108263579c81390404f5e9",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6c7f21ee2d27be54235d20f2",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "63e15332679f13e2a42356eb",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "88248041fd78a5597fc37d57",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7b01c3cd74ce261b1272f785",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "195229023b6b9f9c213ae33b",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d25bdbca41dc73388793d2a1",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "aa224fe41f952d71eb9c0c20",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "33edbc2247ffad72381bb4d9",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1af627730c2006cd296eaaab",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ef2f974098ac32d9c6e24833",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a45d7f4732cf0fa56fdfc54c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a6bf6296bc05d34f2541cd8a",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0119afbf4ae3c4f4433e6244",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "21e0c5599744018497c2d1cd",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3ff19140b517ea6e278018a0",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "679775a5157d817ea207fbb7",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1f2c679f64711757741e779c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8c6551bf707b74189f84362c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "38db7187bb04e89a71d0fc5a",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "37190e1b906401a9fa1bba2f",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d9dfb296931535118ed96439",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0049ed76bc28311be7375ba5",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f70e1bc454e8150c675e933a",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "044aa6a8a5b4fc0db7016b31",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c5c50ceeabd902440948f7e3",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d5de4c2a0896d2458649bcd2",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "aa1ec6b79a038dae7ba78e10",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d7289c8617e5bd0aa1649e88",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2ac46a9a92395edf29c4b77e",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fede8b38a4c041a4ec335ca9",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3e3c85a61a08f4650f0e7433",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a8aa3f52e973260e0da76486",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2495adbe6bfc8875b5389ada",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4a560d517bb8c889d676ef25",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ef546fe152bff1c599aef23f",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2ab5960e10807bb73fa64d6b",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "da7b96b1586be899cd209f98",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9f29ed1945c7c47286c6316b",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5c1b166c58527114a380ad74",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0ae3d9132ee0e581da8b1f14",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ee2e09fcbf77531f01f66ac2",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d7270d614c5883ae27dbf58c",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "409958f6126e307ecbb3e0eb",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f30821a8c5f2f665627bc82a",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b3c0d6ebd3436d18989ecbcc",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8875335d2b8089cfc502ec74",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c23fc27e89559c6696041123",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5ed362e382bb0ed0fa0aeb81",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6e14a21e7a77d981be64c3de",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "18bad8344fe27a48dfa73f1c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "842506e1d4828479f8d5f84b",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "69339296996d01d2974ea457",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1d88905e638d57be0b9f52ae",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "89bd94bc9a3581226b8a1cac",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "081ef726279e9d921361f227",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3e55d362f986c9328437741f",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8baf74c2d9cdbbd0d0306169",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "181cee59189a1c74a236bfc9",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "649ed164831a034dc70a65ff",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e684b6b120482b6e6d3385ed",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8cd4e008bdeb880aec8a8030",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "60691497b243207529be00a6",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "47ee442e797821b40ed3a2db",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5e5f7209058ac3f5780561f6",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8cca9805ed4a39744392b487",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8fb8a15503f695c5cd97212f",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "235c747e9024bfcfc45f943e",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2936f7541c6795bfdfe4a1da",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7afbf0e06daf070cca349ed3",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "72ecac6fa64432fcb857122e",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a243627ed04b7be06da7066e",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c5eec084d3c0adfa39ef0a76",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7487b805100a755e5659a5c9",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b5b3b795a9c4de765b4ff5f9",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "dd72349ae3c1f829e9fe1960",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "71d12ccbe1dad12d34c0fcb9",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6319926b19752268c9be8ab9",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "bb1a32e5314bf7e80ff0b557",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "afcba6cc8c74dc936bbac954",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "dda1274ae17f4263d02db34d",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "adfe7d817142691c5615e062",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "835c57782f0c94c139a0f7a4",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c2517772daff582c791924be",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "799891826b0a8318f8c4da64",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5ddb18fd175457408e9f19a6",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2ffac39558183bbd188e54d9",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a2f7a0621ecd572c25160954",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0315cd5b441a86bcaedd2800",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fd8233413f79e50d130242b4",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4ce1bb93d627e7c7f54d5292",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7f9d165c7e2626efb4b7bcdc",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e2ad25b45fcdea7f85569506",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "658a241663cbf63370627ec0",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7bf2e11c2c32f08e13f1bb20",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ddc1fe1fe33af224299012cd",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0dfb10440244e8c7c6182c89",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "faf4ab53224f207472875bac",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "80bb4f1d2978652047b3bf94",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7384c761966a72867a597f33",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7014dc3f8eb8ac92142cfc07",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4be6cefb65c38858227b8d10",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b0bbe821cbc99f17ad984b18",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "cb84594f9a9e9032eb16a261",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c5e13d447a97c580136080b9",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1b1bc095fc5bd29b38ff2dac",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "72ea4436a803f203bf28eab3",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5e5306b8c76535871a61f7d5",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "60cd0b71cbc5cbd73a551e7a",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "676bcbda620c58baeb0a91eb",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7062eb5fd0466e9863c36c1b",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d6eaa403ca8a6b41c1e304f4",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "dc702fa2293266795a1dafd0",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4748b189c3f27d5537818132",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "14ea02e8fa4678a80d25d466",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "191b0c281c7c6fd307cc9ea8",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4ce23b1ebf5f04fd032b8111",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b1cb9a0af3a82f6d25590823",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d02ea7de32fda5259186871f",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "58451ad8adb23d6cebffd85d",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b7e776d9cee04ac0b6f1e7e4",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f31ac69bca69dee82e859b50",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "56090d8353079ebd1175179a",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3662644daeac765b45711ad0",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5aca0c1923ab460bf2df683a",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "690f6be39473c725707211d7",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "05f8beae2b04ef64fafe99fd",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "828cad63fb52abcc71cdcbc3",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "68dc961400c690a9af8e6e8d",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e5fd354d6e5f3af87a93024a",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c17991b80e94dfa15d0ae6d9",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d7116e2aadbab4c233d926f0",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "075f9513f668baf5821dbdea",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "003a1d1ea408d32a9f2b9d0d",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e071cc3badd4c486d3c96204",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4d3da20c41b0df0dbf5e820e",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7c07ee1c768eaaacf7a5ef43",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3de7d9c7672fe4346572b2ff",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "67c92d00ffba1038eddf6bcc",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f1766b29ff57d7ccb57da107",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b9e73fb061a07f0e81f1e8f5",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a215627f668e0cd474329730",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "767a51fc1ec14a019de99e81",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "92e5c5134deeeb17fa9aff82",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fa9db19be799649fef3982e5",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ec803fc83c7fe31a2b060b76",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b5749fb2d8467ae9d4d7cea8",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "519fef07729b172bf75f2d89",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0c68fb0566799d64f86c0d19",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7364a76957fbba7fdae7ad7d",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5dfa3361e40c809712b61473",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "11efff31a2e422f19481026b",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "bdb2274c64f82a107164b1ec",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "db4c6a7a0b7a1071c4ce6a9a",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6e51f2af0ede37664de594b5",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ef1d6bf13a333bc46166c908",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "eab5d3b5c03a81167dcfc773",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "485f654e55ed35982c687601",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f6959ca446ae16fe0fe6f840",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e47b290d99573b4984a98485",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "eb1c47b226fd5cff95dc1b29",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fe7b04b279c4ec7dfa43ff2e",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5abb4aa5af8393619d67f1ca",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "331a21bfca260962ea2997e7",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "11da6f538a7cf78f918bc9df",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b1267b68ae98c37bab15d55b",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d734188f941247de2d42a5e8",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "eda734c0f7080da58ee51473",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a44c7dcff0ab67ea74cf1a49",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "51a6b1889cb9c7a73ac3d716",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "06d3aa3cbb96fce0d88b12bf",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "408f0fb9efe23eed0a4cd57c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b5984f88d7a8479ee80a8a77",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1fc177c622b3cbf537e6a91e",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "65e0f0ed963451351fd27bc3",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "dfdcb4e8e881586a345d53fa",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0d8665c7486f0f4fee096072",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "10589eb3f770e01cdaf4d754",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ce11d9563a9c39b2784d6fd8",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "272f86b7e4896300305c46f7",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4a476c43cf8644fc3469b66a",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0dd6f6b8831bb030c6930385",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9b44dd75a505086b59bef3a2",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3328574666316bec78c17f6b",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "08a3205d158553267ba74a1d",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "52f3608bfd76247d02630251",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1265c5726e963d6956c69ffd",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2aaa2a5c433f0308674e48b7",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a8dd3c44fc91e650ea8ec634",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c3a84d3f1d99a33a470b601e",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d05ed678959a938cb89672c2",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "302b3f469285b5461a7bf643",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c1f57e6638a62a6030cc7d5e",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3359ae242ca53ca0463e2a09",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5e7142fb41fe7a98c72c6fda",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "04a7f0e01ed04ea34519e8d6",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "22654b4c79ce31e8d1c3befe",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "71b227432f2d8a204f5e05f1",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a1d28974e945d50cc400b171",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "26eeeb706b21ebd99f7b4c16",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c0e9b130a5e51204ef1f455f",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "328fc1e30f8efe978738d04e",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b7d5f24c4a7c5d61194cffd7",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e4b3bfe56665747f1f6407fb",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a75ee4ad963feabc5e57ac1e",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "461fbfe7391d9e80102e4280",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a6fd0b38ac72d0884bd27086",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d93831c7f0a0f7df38c86984",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b16ff8d16cd1c477fde296b4",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "eff0fc5c1ffa3a7e47d0402f",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5b4133d1f87ccbc636ae09a8",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "08429347df81acd4421a09f0",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "bcd848e79ce644ff741fdeef",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a972b3916742f66da0739a28",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "83f6a2a6fedcc8ba2eb76f6e",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "50a20ed215dcadad049cae1e",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ccff322d6cdf547e3a4c5c05",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f64f860b0f97225b85260cea",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ef185749974f24a06f66bd24",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4ea709bebaea90dfa646849b",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3799bdc4a9052c9c9dba5a21",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "32832a1a3c75b13394432708",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1599b11d2efa25dab67c6759",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7fd3ff141232f385be09156e",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2b0adee75b23d4699e05b944",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d3c9a1ba190180f95a18cdea",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "52e8cd8ead5dd4ce50d0116e",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d13dfc2744fb18dee17c6783",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0d83906adcd95059399a0b92",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e822f1bb95435917e4bdbb4b",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2551f4fe9e3e7accd15698be",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "062d9ce27b11ffff8601f2f6",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8f45dc930605d05b96745de6",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0afeb631db1ebc84edea6d27",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "da583ba41e070fd513740e87",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "97096563ab8981a7ff21618a",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5019b18a6b3cb7be3da60490",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "cc31848272b3bf671721c3a1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "62656caef0b8b344d71d633a",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "923fafd16a9d7b3b898321fe",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a8d81d43dec6a5a738d0a928",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a900db8a0effd458a9b6e596",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5641a440770f6e92f917922f",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2fbbe638974cd6d08a6d1ceb",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "11e17c63b74ea32ecf3e34be",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0ef51d2af6ae10109d3366eb",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3467855dc22c7494c6d76804",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "77cc136a654c6e221882bb84",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b3a8e56e1f8b1f705290c2e4",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "97d234cf7bd57f9e81f7ca7e",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ca9343f7d52ff6ca0eab03f1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c80ec8a79641940bead833d0",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "27838097f3527c93bf55a41c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e0bf4e1779636148d7809f67",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "36c0b8dc2835c544517b12bb",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4996c592b6d0a75ea26c17e1",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d267d83d0164d1aa7cbf3bee",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "867b582d387ba5f588aa1b41",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0215731600613e3cb2186aa8",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6e043b3a33429cf7ad0089ca",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4dc6d9abf601a94708e6adec",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "02ddb23dc4dbd64f55602508",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5a0fb5e7a51b9ca58c1c8ac6",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "61d8edd316166b67489ace39",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0875689f3097897190550805",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5b85579a777d2439914c7cc0",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2239338d519fdca57089920b",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0e195681980096723e9784a3",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0a864181deff57e04ca4abf2",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9bd54fbe6b298b35cca2ed58",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "de7b3678e4502faa8afdade4",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a7fa2d73ce50ca651ed7bab1",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ffd8676d0ae7a0b74883d202",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f3afd424bf07206e53b7568e",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8308ba57a1fb29fd54d9d69b",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d178dbb18fd2b21e8194b920",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "96556c0c2c6b4f8c8f49db9c",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b32f5f5061bfe957634bebef",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9924f2fb58acfda38173d022",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a98a22aa771c9cbc44875b43",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8422eb29a6605d82cf6d0030",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ed96a1b65ab3a8446f2d8519",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "cea2ae2b51e954d539a8fd4c",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "88f89e4d8fa53040433eb36d",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b95b8b457c4a2d12384de357",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "bc30b3edb1ad48a0c6b9a506",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7830ed2ab7239a5dd703d65d",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9c648c6aeba6099a2cf1af65",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "99185c9c951efbe53f1f5153",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "28bcf12a14f6b18fd4dacc69",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5f07a4110a20e479206f7871",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3eabd0001e82ce1e8424ad8d",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "76eecb22548c074c3b903236",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4f0ed1082715c85ecad0f9f0",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e68a1c760fc13359c4a2ed01",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "703533be34cd71ed392acbe7",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3b75675f3f92c43af4ada8ae",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f607ae59565c668a94cf8adf",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f1c5b8aa55623d9317539b7c",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5472c154e88c0fa4561befc5",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6ef7a14e7ca6e8a6ce046275",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1e0735d6542728e604294f73",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "20619698e3bc55ca106112b5",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "de31322575ecbd2a1626c3ab",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ff8ac1efcf52b01667be5d50",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "77428d133bd1e3d2c0563b39",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "11baf8d1f51a5a1b63a0364c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "622b69f2f026a8dadadf8faa",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ff49a132910dd59eb635a921",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8b1cefa55c93584b71f88b6a",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3c9b196464f2e4393bd55106",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "db40c9163b02f1b5110f73ff",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1bfe87da5e43d474f1439af7",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e330ed97e684a18d8d54d888",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0c6e4e6b30a274efc76a9869",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "29ffb096463846d1218dfa1f",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d747434e3497ea2e7f810f64",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5090b38d9cb5a6f5f8033e85",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5b58c0ddbe182984eaff459c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5b4e1b64fc89213d9b6dcd54",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "225306e53c69716284d43791",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d6a243f3802154395f61a255",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "103e7b228a726d1c4385b69f",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c88fa68ff9acaed3f5602974",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f2caeaa9ecf190383cfa672f",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3cfc6aadc49adc9d82958fdd",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "539f4ddef6a9f7ef45224bdd",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "338b3797990ed0c443004f76",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6e638bc202197810a910d05b",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "24a4ef49ae71a33cd7e59646",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6c0a837eddae1e8b4ce5135f",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "262a8f64202aa162ffd684b8",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "aa39e598b0536aae02d01621",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4234ee409405d027eecb5ca0",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8a04d8e07dfa3bad5deb1717",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "677784b354bf203104a5cddb",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0fb66e3bfe816e184d5d6acd",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2841829df486815640b432ce",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c35d15e9feec6adbbd3ac49a",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4a3ce0101c65d9092fc59aa0",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c43c81fc5976e0baa2afe295",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5eed741d60c4776e567d2f8b",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1de120c7740e3dcacd0441db",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "febca068f1a13c3237b24f49",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f1ec8531e4cdf7b13268e650",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "565bd809d811ba9931301f20",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a226f169f8d4094d323f0134",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "22e1b06c7d07597531c61d13",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6e7a5aa167c2abaf4ea99d99",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "72e298046d20cf467dbb1775",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0008e572711cef0adce7062c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5d803eb1373237357161765a",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ec10ee5eddfc711e90f547bf",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2f0ab45932a805cc2eb2e470",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7dc364cd1e5f003afd3476f6",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2beb9e9a147057bbebfe2ff3",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4caaf4f470c71ef3ef206392",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "06bfa9c74b10a633334872d9",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "76bb6c027fdc489dc17065a1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f69e9adb7081d59eb776bd02",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9353727fd397507322b49b4f",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2cc4ed15890189738342c7d9",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c07be286f1b29274a5e1c9ee",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "699cbeefb21cebc792bb4ce6",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2ba424f9be495eea730b0c69",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fce964a8e06de39f36382d79",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d974a9c80c8a58ee744a9b90",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1475324b98d981104986a210",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "07bae445df130f57cbcc0f28",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "28a9ca2977083d3647b2430e",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0e6a80b37b31b9f951615ec9",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "35561ce15ada14de0c6cfe3f",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f4914d658c2d68ba8fcb5de2",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8c5f05db9433a5fd7b9f632e",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3cde47c7fa6db33208215cb8",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "14c5fddea9428c37b75626a1",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "29872cbbdb6dee165c9b9e2f",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1f4481e7f582656466a67fff",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f708319472f71c74decc7116",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ff887a9426a3e11508b35bb3",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "208c1b47dad5c45870ac6490",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "36f7d9adb98e39e3e4f94acd",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b81e6f7cecefae62ec92fb0d",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "80b94b3a423839e671bc84f6",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1cf49819615771313e85df31",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3ce598fafabbf66457ca7195",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8de876e6f99c94289c74feb9",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "38673d617fb5126fc68712b1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c2e4c0885b0fe1fab4a077c6",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "291eb8c262f4c02248b56a1c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0061ec287d8c252b90c7d195",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d35e8e3ecb84bf415634b6ee",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f5cc8e27e45b1777dcf26d0a",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8b39c4c06c54e73c007cb4ab",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b16a6442d40ca91326815f26",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "cd41c8bedc33cac8dc89f4ff",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9d51d852d0eafe35770fac3c",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b1eb8483c6c2f62a26599996",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5ddb1c526f3f52861717d1e0",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "879f009b441af7e350f3c20f",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "46dced2541dbb5df23a795bb",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "51adf47b20d77a3a73436bc0",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6289f2a32a38c2e86351f085",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ba3a935a289d1dd060ff4318",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "05becfd9cb79c96adb71b315",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ca874f333486067baebb46c7",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "438b4b8bbc3304f498e0e783",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "424dc364af37eda9e9d31cc1",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "60a9d872f094e298e489569e",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3bc0aa62b9d105ebe0a613df",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1da4606a69b1a85ec9816256",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a2c5405bbf97442827823fab",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d7cb020af1bc2a11328b0230",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "cc7bacaf9b827e661fe60bca",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0388c0e67aefa2ebe62821fb",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "85d7305b3662e046011f7d9d",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "abff9d565ec030cf66d67414",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "cb8beb1555fd146074eea4ba",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "49a8871717da2275e1536c54",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0b2025804966043db0c603e3",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ab76f1a5a27282403b63f031",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6449ed98f9c323a946a00663",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "344f80c5acced7286f8cfe0c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fe3a4f0a65a5f29bdb84ae9e",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fe576497a119e76813aa4c00",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6eb5dcc5fafe299628c89831",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "409ef65ef0879772f4403fd0",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1b4233072ba5a2b4b7e154fb",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "148860253db18d3ecdcaab8a",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8aa2f4deb5a6205b8836b28b",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7b4ef2e2432f9442039e2205",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5737dad11f89130be01088f4",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4653a0a121ecc1bb5a03a2b1",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0ac63762f3059d93094b173d",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "baf449ce4a0d4399c84a649c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b76d3507bad242b295da6104",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "04e0502e17c64c9a53523174",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f55c840b94d234d521b1a5d9",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6d2f4c61a33db663083b00c2",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d80e3225d993a0263ad423ce",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "393f06236438b3483a3539e6",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "21221d64d255da54a5c35907",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e884ae4d5185f72246bf7a29",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b25c88ed86d3cdc288bab1a1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2075a8e9173bf2b279f35744",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1970f15257e8e568b1508294",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ad403d941132ca672ec7a10b",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "556cf5d538951e6591103df3",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ce23399629139232a3dbc5dd",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "88f10bba88ce34668c1e774d",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "743fba10097214ecff7b05d1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ad1f5df1dc2519ee11921925",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5b5b24bc6158ff923e54793a",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "66cccdb965ce1dc42abfcefc",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "78123b00ee26b039ccdc1d57",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5e9a9481c6b2723ab864a820",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8813dcd0a1894c54400b060b",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "bd73f94356519c4add7b4013",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a6f7f7721cb796c498ad9aca",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e30ede54dfb581a575304220",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "529f6cfe6b0ae705bec40024",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3c2ffda98ebed255d7e8a9a8",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "863cbaf98f8af4e2370572b7",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "34ea3bf282d1faf2595bbc3b",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8a922a9dae219b5260596e73",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "369f516665ae85d78dc7d245",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "374d3433df9bf448023a31ef",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3e53ee9b035f30004ea73afb",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5eecac617b6d7500b3179e69",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6dac959725952fd3cb8cdd49",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "645e3d78b5fd181c7bd4d1d3",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "22bece49191814a11a4b1c6d",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "050b395a84bcf36ce136e554",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5c4560a7e57656ea76534b6b",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5e9bb7947d9e0afab95ee474",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "096427421b162f9c5be7215c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7a7d1acd473984e4e1960d0f",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4ca30e25d70e9794da01539c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ba9b961736de85a48c269780",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6b07d76f69e6e0913dd53fe5",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b077e271e8ad29e861a6e429",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fb143ccd1ae0c29bd45d5c68",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "435aa0e6e78a3d2ffff40f46",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1ca18ea9cf89cb3a11688574",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "490f543b352e100d13fee9ca",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "598a9ae4a855c00ea772bb3d",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ec5eefabe79b320dac64c007",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "dabf95a1e145fe2fcfd729d0",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c2d0595006e4983cf579423c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3329846d2788655517f0a3f2",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "550b826ff9f4e41045f910ec",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fe923eaff2d5d2cd599f94d5",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "dd75aeb4cdbd9381b19c9455",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "22c6d8155a7a50a8b733d298",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "999a914c5b2490a77170b8ee",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "362e91ac93bfff434e07fed0",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fe12fa67d47401ee127ccf39",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "40622b783c072e24d9b15909",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "55efd9e6a65a01fa14195b9d",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b4d56f576b57b5c11cc2d783",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9029ce0d280850175e05cfcd",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "63b6446a3f6f4c15ccde20f7",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "df09454c73d2ee769cd84ea4",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c7abbcb896ed8da73b4ae8ba",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6a041434891182638d3118fd",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4949e6fe91763dcfef64ee2a",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "60b928ad47404dbbefe7f097",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ea954aeceefaf605f8b3aaff",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2e92e3abaf45c8939d84f3c1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4e6b02a9dc226cd7828a4c19",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "cb32b092b5aec7d6fa706d57",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4282a6705af191f386437220",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b59555ba647790b93e6500b8",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "43a27fe54e1911cc629c181f",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f16a7db048387bd3aa2fa208",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f8b75ecfdece27e2da23dfb1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "99b17066db6939bf54c357d0",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3b7efa5fde2e88ccd220a50d",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8535daab01bafad7dd2f24a3",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0f4de119b4cf85098d8f6166",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5445d4672c9ca063da2c52e0",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5c7d757d7abba82113d74168",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "86d041e6dccabc959c1f7618",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5deffa58809c5441ac8fc5de",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "311d1c5e30800995a35d875a",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a872880c672332806245db9c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9cedc2b709fa4bb6b7743f54",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f0fb8b5879b98181dc00acaf",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "13047ebdbcd3aca2c47c945a",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2ff682cccbe5b2710bb3559b",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1120153c6bccedc11bdbc909",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "32cb98ca42003cc722ad09cb",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4381579e24953ef1b0e8a4d3",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "da3d372c582f430f66d11587",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "80c6927820d3f9536d5871c1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b815946db1ea0ec25f57e572",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ecc67a8a5959552c879ce690",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3069187a6c3aa5ea189b0c78",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fed5d164e9051f1d73d5a421",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "dd6dfea620d950b1791638f6",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5db569914f2a5b2f8b3da01f",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a6e42473e926482f988f3f6a",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "20b8448e754013d11019d956",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b5f690e9329233dfe8b6e812",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "695b94048cb3604841f04e7c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "47e021e2651eae419bebabe7",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e2770db9af0eb1223b6dd65e",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "469f2b1d551be906ed047fa8",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0350ce67f227ebeb8ae10a41",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "30fd0a273dc67f3395b8eac3",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "cb22c11cce654cb9f009dd34",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "156002d28fd8e691ae1cddf1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "713970c89d1f4e7845fb3a95",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "68e89c9aba2a8501585aaec5",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ff9af2ead815672f6dc17332",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "467b52ceb0554839c347abc8",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f0413679121869e09bef0fc6",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "637c31dfb52af15c6952a800",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4a00cf77e7d296a7621267f1",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2fd81e83f6d9aea736f8269d",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "11e6376324a91cf1971a587a",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a239fb55d32698e938c86ae5",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "96837502c2026bd72ff6dbd3",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "10746af63a4bbfbf31591ca7",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "25eb0502e5e073bda6784dea",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b808d5ca59e3997bfa1d0610",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "10bc64aa98af302089f268c8",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "495a73577290622343160127",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "bf8ab49868d5da24f26e1d0e",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "509b1f6d1da378a45d1d0310",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f02ae9393e7a7b4c1744d483",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9df041a8494bdbcbd9f0b2c6",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8be8bf29d20f686f7b35d487",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "889dbe2a3e23b19eadf87b58",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8ae399f4a67718957af075f8",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3338093ab3937bce8a308587",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0e003f032c8231360f0bb564",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "06d8d077d931bd8c9ca7b16f",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a48e7a0f581499abaf2c08ac",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "686a8e3a9be14a34822c758e",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "bbd547df972e491bac1fc035",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b68729c9c96b718fe6ea470d",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0cc30a5570aec41897e71413",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1d6b20eb5019e36022c973e9",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "35953670a288f8686ccb29cf",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f8b3731388a823466f3e453b",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6304ead6c53c28e9cf7b0a08",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e2b8ac9ec9d49169f2229d1a",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "84c18f36420b64968de52c90",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7293d8419838b3807d53463b",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b4d03834be810d668788d046",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "94a896a7df3c4bca8582efc5",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d2caf87b90ecda765366769b",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f7d52dbd0745c099e634582b",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b24cd239988059fc85eb9b2c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f6223473dfcd19c255d5cd6c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "bbe833f5aea5857ec6db1e49",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d9c7067d7c9420ed86c4f1ab",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "43c8a012d133deb0f1f06b51",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3a86d4a7b0fb10b616a7ba87",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f9ac3b1b3976c3de816164ce",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c4c4a07164a9c9506a41a227",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ef808ef36780add82624be02",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c760e8eef8d2e210878b2555",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "61688bf6fd4107032568152d",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "eebe9ab7f162ef6bcc7ceaa6",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3769626c6a3f2ab67b90650f",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ac42538facad35f6154e6437",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "53b4e8a09bfb6b6209bcbbe1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b56334fbd0907a339f82ae98",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "94d3d8ba8c043a7c6c097df6",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d09ce75f50380d32ec6fa561",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3cdba4b8cff746ae1c28fb41",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "366dda23744aa8652cae4a6d",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "70031d321cf8f2c265ea139a",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "662be75dfb75429d76594d33",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1cc5aacaf6c65d5731a36c0c",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a8a455cdde63c4e374ec81e4",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fbe62a381ebd33038f70f055",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a7e174ad173c8f1d9356a967",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "bfd0ce71932a93fbf3d6a697",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d2c2eb077234aa95ba01d2f9",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f361e19de2e65ebcd1279b69",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7386d1ee9b856e788b7900b8",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3b79f28c01a58c5fb5b8800f",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b6c74da6ae33aaad6ba37e44",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "419086b3dbb1502775525835",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "735ee6b39264f2f06e19bdcd",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "963757828462af4a12828074",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8bd2b460886f9f398df337ca",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6c0aa1f216cdf37b7a72ef21",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "860b988d176e733e25d9c4a2",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2886873e248dc89fa9210d56",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a6604d27af4aeaabc27f0291",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "64dab817b90ebd8da0f35f2f",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "13a63af3b6613589603b7b20",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f08faa3ffa9661def4fa2ad0",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "97b13c44438b47762997b938",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "dd9dfc636ec3558e38142786",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6f1780bd6f6002ba070ed096",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6004359fcddd900bcfe9a7f3",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b0d693498171af2aeced0242",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "81006e50d250cd425c32c763",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "72b9ccd96221c7841d66369d",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "50001d72eba4b1919d1fe4c2",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b32568a7b9188ea721e1c9d7",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "72e96a58ad280c349d57c6cb",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5240410bbf12b84db3226463",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ec8c6095c36425f5dbeb2932",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f28acc8f49f4cf9b824d59e1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7b6ec32b755ea0631d5b8cd7",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f75e3ec769a15892a1b7396e",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a96ba7aca651656d2cf2ef9b",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "399ecb2836ef8d40dce3a8f3",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1d731bdeee5b8dce02c34da9",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "086162381bb4b1cab3eae4c5",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a158aa83b618143fa340fcc7",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9d520d4278cbc335619d6611",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e7258079724a0c29fa1ffde8",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ea9f53969ee88a62e3f863fa",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "dd16d9f4e0e53b704224d857",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c1a7049d8dc1b4913b6fc6dc",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d8b0dfd1a3e9bdea0df8b935",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "977fd990dee8985b89bba55c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "683412d9487edcd4bc10b045",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "95c9e398d9d1080821563891",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "265dba08aa3dd9716b7d6f75",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7d10fa79637675b4d4301b1d",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "cca8369cf1f126a73b339643",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "728040717a49e28dc7073034",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ff3252f1b5a7382654411eb5",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "24cde910933381d79de73966",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "77c5cd0f753bb5e40b07817d",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "bb7d60c3755f988972f09922",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e2750608d2da05ff4a1cff9b",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a8c037a7e9b1e2133609ba4a",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0750146cf2065c98898fb516",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b1906c18a622f463c6ac9ac5",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6bc7cfa1988f593a28aaa415",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9d521be464389434c44dc95c",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5a50bbc88353806ee6f9033f",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ae18b51815ce1fb60d77c34a",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1725072b1aa73ec9a4ea5a4f",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9c42033c0a02d32a2744f23c",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "63b759f30a9151f84e6a7ea9",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a4b816123d68801ca8dafa33",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1b1be3967b79533448c63607",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "59c0375a40d28bd135abeb4c",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "90c065f513afade24c7391d2",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "be5257add51a1ced4b225392",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a7d78c4d536a23577c3bc1eb",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6b295bf8aad7be624271503c",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fa544a3e6b10b758313b49a3",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1c1ac613a2c79dbd7337caed",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b388f19671438d50c5a8dd78",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d2bad538d6ce73e6cc99024f",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "730c006b278553915c26b54d",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b487ce3e3af1e6cd29268c67",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "82c280cd4734ce51f9cc166d",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "99c995f72050289268a0b2e9",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "cd3aced6f6bd448371c63d12",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f6c86f4ab6c961d5a58a3241",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e89e3843c56b29c676bd25a6",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "240cb6f0ddfeddf52d731c99",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "55f15910d49a891c7883d105",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c16b2cfc6d42c621309ce35b",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "899a349f867b95f3c82d8598",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "622626735502dd9c701d60ac",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7795a1db9a9eabad870d08d4",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "aed643785fd744b746a04264",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3ac21b2c5fe726af864b23ef",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0d50fabc3568705d580d629f",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f151b296e173c67eb2661115",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "099bc87c51750a61bfb80349",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6299dbb2738ffa27be5c8ed1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f882dc1e365011d65f46063e",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "04c4ab39f18e2dfbc453d313",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a15f3128a7973bb837d02f3f",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2b76e9938ebf6cde4209456e",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "36c883bcd2ba7ce14dff20d7",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "82aa162459380cac3830f082",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "22634fc60ffb014cac48f02a",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5284c87444db1da87f26b8dc",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e8107bf6fdf1b494ab7dcdea",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d7d4746ee0659c90591bdb1c",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "bb635b25473dbc3f97db63c3",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ac23054955ea094467a7d763",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "329080c2ed1bb7c88801702d",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "cb4f476424c1d70ab65ead56",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "931bf37298716a87d4603052",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "32ee7508e66b87d995a7b245",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ddc4f9944efe5b237b23ade6",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "faf9d66ce63a6cdcf4570158",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fa87b3edb40bfe73b765b278",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6a7509956384ce29072d8d7a",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fcff051bd7227cc1fae9af80",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ecee615bf571b90ef3c3ec09",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5fd5d485c5a13536b54d3a1a",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "543f03034933f46df8c152e5",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "cf29e4e52ad45c0cb49a20df",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a0980f4d121d67f235b91bed",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f0ba9e2c7c922b179a50bcb7",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a16d722049525a83d58b8083",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ccae0d26bc2de7022b064558",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e619fd58e80adc5aef1b6434",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4db79d4c3e376053bc62b3be",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1c71f764ed13cb9a0af8f84b",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b16dc3881cbb55b98052d001",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6ae18db3dd8adb11d94850f0",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "608c6fb3f0413cec443f9dde",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "167919a66712d04f73776500",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2ce79fbd37e219bc0db2fe1c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "50985d14f992a4bf259806ee",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7bf873b3b5a2a5184f0c3034",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2b28c1223c2ad9a7d333b174",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "77793155dd644cd660c734b9",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8724c4aac89557c4f2e23612",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fb19aa7f9fe24a765083ba1e",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d2b5ac42492cf64667b169fd",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1d5ae3846726d3b71b6d89f6",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "06b9939e2090c47d8613087a",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4c2c8a757a8b37e029ef5cb5",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "eb1dd08da76202b171cb7d36",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9d9a6a2222129cac4079e987",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e9a7c60deafdc66cf984d81c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "37e7bc40151204e220ccf9a3",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6e08c461881532fb96b2f4fd",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "dda1361b6a931c0c509782e3",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f38a2b05c188236fa8c6f280",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "df71d226b3aa878d6984c109",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f60f8a0d11ab884c8fcc9593",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "55c14525db8747d79dd78786",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9dde38f937fdb2c0ec2cc73d",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4455fac06bd0ea9b46d55da8",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0de0792c2718da955cd447f2",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "dda4f20e4fdacb882aacdc93",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e023dc53f0e5ab12e59d03a4",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e38ec354d0484485ca3645ab",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5841ccd73053b85668ddf95b",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0e9fa2857230815d8ae02a69",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9d298daeb741b26a1b81900e",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "30b3e9f487be0c94adb2220b",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7d6479bee635771559746c90",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0ee74f0e03eaf6d788e5e352",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "dd26b68b65749461daacbe18",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8cd6ea5692e81a1e3530b3ca",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "865ed7a458a55289742c2521",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3898a555f6a8b6468ece28de",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d5447420cc23adaa8a2bffdc",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "94ff6681a780b5fc1685e8f3",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a5fdbdff0123ed45e7e7792d",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d05adf8ea328bc7506c2b699",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e018eb6b708131e4fbec021e",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0da260908aaac4565e28d5cd",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0eb5cfb53667e619adce2e80",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "65209cd6bd666a44e1c04614",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "24d9995858d2dfe45ca73163",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "db20d183f37ec7a825bb7cd8",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a33d26c9a06007ba4d0b3c34",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "96ba222bac356ec1637cb377",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "cda476ac527cdf9621b51aa3",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "188a226efbe16f5b6e395a84",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b7d2e122c489633e4045d236",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "378eb12e553f70aa26375277",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2e775497724843299c202234",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f78f49c4e136b325832b59f1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a44574de7c1e56775e9beff2",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c63f6453761c7e50163d1efc",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "95cf0363592cca64a0c31cf4",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "faa19762cf81b1247feeffb1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fa486c45e0dcd8792b77d8e3",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0c421d5779f184887daaa970",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b41b6eba2b5db3fa2cd97708",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c8c6ba53090d9b4060b3974a",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a8c1ea2db2f610978c15ae42",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "455dbabf26cdaeae8b1df61f",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "93f46dfee6fd720a17208245",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "dd76fbda5dfb78bb246e8ed4",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "90068b5f42ae46ef6560421e",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "02c2bdd57fbf6df70a42608e",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "759029f76e6fca1ec00ea578",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a74b219e8a36dea66779022f",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "edf092c650f972930f56b24e",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "67e22912f533607bc37a3546",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "43f126ee1c3dfd98b195ec4b",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6b8a641b8b6a73dd884ce697",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fe3d20d0e8ad00c2af126d01",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2e079490c34e35bd2366de58",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "28650c7011bfd32c42698801",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f9b5541e1d43c4f68301a800",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "273af2373eb4204eed903e2b",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "58f0db9ce3a9325fe9ad1d2b",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c691f0d86e4a8bc8c1469988",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6d95b65c93ed1090aee94216",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "73bc2452ebfd0de7e8cb31af",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c38fa4920ca0e228bd9a530b",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "38c0bccfdf6e45f804991b07",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "34e20149922f46cc8a8fae63",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8b78c249b2dbc900685ad35e",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6710c4a468741c3620cf9e1a",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a6d279b7aa36edd5ebec368c",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fa2d467d7c9a8b84d1074bfd",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "71cafe2376212e4a535539c6",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7bc7bec3d590040f299842ac",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8b6b474bcbe69dacc9f90861",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d3499cbbd69badba71f70ec1",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0d2f5ceedc03e29ae603af20",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5d48736599a6de3744575853",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a658890096ebc72c52a1ca04",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "26fd46f0b442e42843951c9c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1b0aa5a01801e95b50b7c6e0",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9dfe7c5b27b1cd5b10bb9dae",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8dfa719d62436ec28c7c4892",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e5c9af0f5d180485fadf8091",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "077f77e097fe0bb50d719b9b",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "270acb0aa3cd896fae394371",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2c9567afd354bba8a339c644",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "68ead08f7ade7926c8c7d145",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7c3eddb6f90993e8af6a15f9",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "32e94ed3487e5b103e762d40",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fbb815c294916b226b6e5b3a",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "285781d739f2855c10bcccd2",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f6c1839a6984b7779a7a0863",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7b5005411852a6592a4fcda4",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9f2430e1bb4dcbcb0cf362f0",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9764ae90120f7d513d63911c",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "59b5060e390222ce4142d099",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b05b814ffe87eab6b7f28c49",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "910be3299da5da87cab495a3",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "89a99286ec1372065a268211",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "969dbe3750033ae7b597d1e9",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fcbc1d1c399013460ffea878",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3376c8838f4a4e40e3ee256a",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3cd71b0ea32228d628f43329",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f7e44af87bb41ede710d2af1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f6cfa281439e4e3d4865ede5",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "eb73441ced781f1dbe0e9164",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d0307336b4428f0ee448104e",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a7fe99513bad9f802a0275f1",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c31d8246000d00a2758928e5",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "50604f48c55345884785ae5b",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "63f1404788ad11d0a9f4b83a",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "de798ad0d2a28b271d2999cf",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "01006e5d8b9f0546e1f8fde9",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "dfc1d71ca2ab590fb573b6b3",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0059516c3a7ec15f9019d39b",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "46047e678bdb5d8982151c3d",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8228e4e3e854102924ddb670",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0263ee3addad942c53ca45c2",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "12d0e3f89ba4415e1bb167bd",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1fd888301e7b8b7e81b940df",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4ead9750a49303c2a2e472bb",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "606990680bc7923994f3b232",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5fb4c73bb84dae91126966eb",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4b5fa59da90f69995f7ad0c7",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d317c71a930a027954b80cb6",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3a01fa43a5db5e3c0b08337f",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a4fbb4d3dd589be12252c790",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d28c9d486ecd461f7b92c2bf",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "91920081588f11bf934f00d3",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "127ef41938595e2deaea3eb1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "647e6fe58eb0f5635ac6e6fe",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0cae36e945cdba0e1fa19175",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "cb90b037da1bcb90ed58fc13",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f137ec845bf02af0dba9cb64",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d7f49c624bf60d3a8c24e3e5",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d883c388a9f0156535d393dd",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d2c167900fe6fe3794bb0957",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "762ae19b2e044a1d0b640234",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "18cb14c9fa832510f273c165",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d9b0c24d4b5a5caa56858689",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ab79e5236b979f649a73f7a6",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "461b8368609cfad19be8df31",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "24d1434cdb97cf0899b3602a",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "533cbdf9a24b1e83e4aad371",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f9fbdcdcbbf7a0a8de28e856",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d9a77abd65797e7cc726c4e5",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b73975046daac171c7dae6a2",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "18f667e56b271210cfa508a2",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "efd2c4b16884b90fef31a70d",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "db9ef6ba70c092c6cc618e7f",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f2d2fdea906e37e32f7784fe",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c4d3d6a47fe548cbacfbacf1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9e4482fa610c5f5ff861ac45",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "438bac4236661b5d8f28f7a7",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d54249a98458aeb25ca82f2f",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1bb4f4dc36fd65bb2da4d0d1",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "32ee4ca244b64fbe5e3338df",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8a8777b9b16d5bb89a616cd8",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e38714dc62976f1624164648",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "577d982a3e7f138b6f3c6f5c",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9360b78e3e6b74e9122c3477",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5f20280221af4569c657de92",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "bffbf673ef91177d54e7b4aa",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b8052e99d685f27c792ae518",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4ede04ada37d4cdc1a388862",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a8365734995fa38bb8f553cf",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3ea10d1c9c3cf37514aa3bfc",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fed6c7356c0781a93f64ab32",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5791b134cf28fe9ceca33598",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7af8f6ffafa680212c269fef",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f52c09f3f5bd1f78e303e412",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e071dda7bf1b3f2ee027c3b6",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f7e876c3d77d54900fe59823",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d53c919a838f15ac18e8dcda",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "76038362cfa3341df4b25d0b",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8e81c2df22a452669713f470",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "1b4740374f48e35acee094b2",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "3d8e6880af248323a8d9c6bb",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2b300c3e3462d0baeab6bb2a",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a93ff6c1deff921089002998",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b55e9e99373fe2fbbcee67c7",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7c41a45670cd4247572c248f",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "12d332cf0a9afb26551c21c6",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c7953e004eb224d11fd07dab",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "36b28c009eae30c5402453e6",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "25623797ce1d445571788dfd",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e2d17bcc640b55c2e1b2a7ca",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "40f399005bdeea64f0c7a57c",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "376f09a1e9eb25f591511456",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d2d961f7de3a1dd272868913",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6e6a5f1cb2f585309d74940c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "86ce20bc26da4a90914c8836",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "bc90c4e644f55f2e2f62eb0a",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f0316315a1f6b28224cc75ea",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ab87d4d1397b6c3c1e56ced8",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "09f30af4fca92fc75f4be56d",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ba317386fa702911bd664620",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "dee646567424c729f68ac4d3",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f6d1c728e7a43b233b15f992",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2aa6db3cbae775461cf94bdb",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8f11eef0aa746b52a00223f6",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "645fc16b4f575b380f60da1c",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9287e6aecfaaa635c770d394",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "92b53c96e79437330ba37717",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "39edbc50e2ebeef5d3a75866",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4588a2a2c9bf5bdd41e1bed6",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "045bc12caa1854ece2eb627a",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "907793295352cc994d6b054d",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "41d837bb9c6661627b6d6c9c",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "e94deb4c41d2173b6f397839",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "d95d83d445cdc236aec5d0a4",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "16f9e311a8255b1722c140d9",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "aa2a9de7299facedf4edc7d2",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "83fb1c9d1a5a14eebd7933ea",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "9e81d26b1453c3afd8e92a52",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fc6d982d21432fb77799ef60",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c410d432fa99b50c3612b4c5",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0699867eec839521047a88c3",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4d3242cc6b2948f1141640fe",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0ebce3686a63c7d9e1a4132f",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fb06bfac518c862876c41d60",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c0033045193955efabebfd3c",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8079117b2b2fbd7c85b0c523",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5f194a53c1980516e2e750ac",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "806f5232d2c5b3fe96e7ffb1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a6f5d4340be7889959255ae9",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "fd8d58d6c5137d81a902aeda",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6a2e86a48fdb5a52a6246f98",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6de0609794508f6d494e70b2",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c58f18d0c53781426c1970d1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "23fbfcf84c44634daf203482",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "cd41af10be124e322ab23985",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "8f4d5272895ac9b1da171d50",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6098d9667fe77ed5bd8b8b44",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "90eeb215c633dc6e8d75f782",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "f29bd5818e33388150be829a",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "818caf700507626eae085475",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "14577df19e0a3a0c085e179e",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "db5b63e9c41b6dea14287d12",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "83df0b3b5f748f2b927b7a90",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a088612b362865bdfbfde4ac",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "4ff958c9c831eac20a31587b",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "7044baa4629a2b333d450c09",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "5b92d840b8c8bf1badc37561",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "09d9e5c94808f3ec54dd05e5",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "889682ab8d3af78e88bcf5d1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "ad824843382179873517b217",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0d2962a05c1e7790ca531a22",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "eca8afb83f179cf46b5ed168",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "a157e558b91dd8236b1a65e4",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "c1ed32f260a36333aa48b899",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "187c0d422152080588e09120",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "0994fc109f2622ed5381ae01",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "6a844b70f9ab0cf19000be20",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "112d024a45296bcac402b80a",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "41b44aa8dc0f3683b8790fe1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "deef49cae10cd48904ee8e88",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "545342246938b8a82e585519",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "390cf71c97d03157884385ec",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "074ff7d033acf62d5e849aea",
+      "raw": "{\"choice\":\"A\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "cc89ce9e80859a1d322ede46",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b40a41799c102293fde54e71",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "b7a73fdf47ca30a538db99f0",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "2901f86248221499cf24b5c1",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    },
+    {
+      "trial_id": "784484d4f69b9e2763cbd99b",
+      "raw": "{\"choice\":\"B\",\"reason\":\"Synthetic annotation-reading engineering fixture.\"}"
+    }
+  ],
+  "sha256": "499f5ee47621974980f9b6a0f361badfa36b2ae4d9e159e1770086c5d235f27a"
+}

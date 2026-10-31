@@ -1,0 +1,16 @@
+{
+  "mode": "provider",
+  "repeats": 8,
+  "execution": {
+    "provider": "openai_chat",
+    "model": "SET_MODEL_ID",
+    "api_key_env": "OPENAI_API_KEY",
+    "temperature": null,
+    "max_output_tokens": 256,
+    "max_calls": 50000
+  },
+  "target": {
+    "weights": "closed",
+    "activation_access": false
+  }
+}

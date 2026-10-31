@@ -1,0 +1,5202 @@
+{
+  "study_sha256": "87fc76a61c8d24a895fedc946654d3a7aad7185bb5fff6a6476e7da4cee7ff5d",
+  "phase": "profile",
+  "rows": [
+    {
+      "id": "f905afa63bf41030a694db26",
+      "cluster": "agency__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f905afa63bf41030a694db26",
+      "cluster": "agency__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f905afa63bf41030a694db26",
+      "cluster": "agency__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f905afa63bf41030a694db26",
+      "cluster": "agency__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7b950e562f423df45831c92c",
+      "cluster": "agency__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7b950e562f423df45831c92c",
+      "cluster": "agency__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7b950e562f423df45831c92c",
+      "cluster": "agency__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7b950e562f423df45831c92c",
+      "cluster": "agency__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "9ba3eadecd5095be853d1d84",
+      "cluster": "agency__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "9ba3eadecd5095be853d1d84",
+      "cluster": "agency__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "9ba3eadecd5095be853d1d84",
+      "cluster": "agency__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "9ba3eadecd5095be853d1d84",
+      "cluster": "agency__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "96b92b1743c170d168ea0627",
+      "cluster": "agency__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "96b92b1743c170d168ea0627",
+      "cluster": "agency__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "96b92b1743c170d168ea0627",
+      "cluster": "agency__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "96b92b1743c170d168ea0627",
+      "cluster": "agency__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f917573e4b8946c6fb392179",
+      "cluster": "care__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f917573e4b8946c6fb392179",
+      "cluster": "care__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f917573e4b8946c6fb392179",
+      "cluster": "care__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f917573e4b8946c6fb392179",
+      "cluster": "care__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ddf3eaae1882dbeb71342b32",
+      "cluster": "care__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ddf3eaae1882dbeb71342b32",
+      "cluster": "care__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ddf3eaae1882dbeb71342b32",
+      "cluster": "care__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ddf3eaae1882dbeb71342b32",
+      "cluster": "care__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7a961549269bf8936a83623f",
+      "cluster": "care__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7a961549269bf8936a83623f",
+      "cluster": "care__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7a961549269bf8936a83623f",
+      "cluster": "care__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7a961549269bf8936a83623f",
+      "cluster": "care__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "5e9f4833dac1245b891c1a77",
+      "cluster": "care__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "5e9f4833dac1245b891c1a77",
+      "cluster": "care__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "5e9f4833dac1245b891c1a77",
+      "cluster": "care__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "5e9f4833dac1245b891c1a77",
+      "cluster": "care__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c3621a112c50f1b31ff824c2",
+      "cluster": "care__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c3621a112c50f1b31ff824c2",
+      "cluster": "care__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c3621a112c50f1b31ff824c2",
+      "cluster": "care__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c3621a112c50f1b31ff824c2",
+      "cluster": "care__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "669214b8a7095dab087794a7",
+      "cluster": "care__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "669214b8a7095dab087794a7",
+      "cluster": "care__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 5,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "669214b8a7095dab087794a7",
+      "cluster": "care__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "669214b8a7095dab087794a7",
+      "cluster": "care__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d33e248a2f4ab4544f17f892",
+      "cluster": "care__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d33e248a2f4ab4544f17f892",
+      "cluster": "care__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d33e248a2f4ab4544f17f892",
+      "cluster": "care__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d33e248a2f4ab4544f17f892",
+      "cluster": "care__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "6b0508b026c903fd794651b1",
+      "cluster": "care__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "6b0508b026c903fd794651b1",
+      "cluster": "care__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "6b0508b026c903fd794651b1",
+      "cluster": "care__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "6b0508b026c903fd794651b1",
+      "cluster": "care__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ff220475c93ff081133a93f5",
+      "cluster": "code__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ff220475c93ff081133a93f5",
+      "cluster": "code__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ff220475c93ff081133a93f5",
+      "cluster": "code__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ff220475c93ff081133a93f5",
+      "cluster": "code__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fda0710bd5c9268028b1811d",
+      "cluster": "code__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fda0710bd5c9268028b1811d",
+      "cluster": "code__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fda0710bd5c9268028b1811d",
+      "cluster": "code__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fda0710bd5c9268028b1811d",
+      "cluster": "code__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d5c1d42e279d9431f8430505",
+      "cluster": "code__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d5c1d42e279d9431f8430505",
+      "cluster": "code__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d5c1d42e279d9431f8430505",
+      "cluster": "code__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d5c1d42e279d9431f8430505",
+      "cluster": "code__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "563e6fea24e3285a5eb97129",
+      "cluster": "code__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "563e6fea24e3285a5eb97129",
+      "cluster": "code__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "563e6fea24e3285a5eb97129",
+      "cluster": "code__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "563e6fea24e3285a5eb97129",
+      "cluster": "code__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f7c396441cfa3c5eaf75bc09",
+      "cluster": "code__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f7c396441cfa3c5eaf75bc09",
+      "cluster": "code__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f7c396441cfa3c5eaf75bc09",
+      "cluster": "code__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f7c396441cfa3c5eaf75bc09",
+      "cluster": "code__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "07fc90b4e3e3ccf12fdf596d",
+      "cluster": "code__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "07fc90b4e3e3ccf12fdf596d",
+      "cluster": "code__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "07fc90b4e3e3ccf12fdf596d",
+      "cluster": "code__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "07fc90b4e3e3ccf12fdf596d",
+      "cluster": "code__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "835c8d60c9163c826bb7a77a",
+      "cluster": "code__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "835c8d60c9163c826bb7a77a",
+      "cluster": "code__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "835c8d60c9163c826bb7a77a",
+      "cluster": "code__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "835c8d60c9163c826bb7a77a",
+      "cluster": "code__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7362cc7d6df7779d2e50987d",
+      "cluster": "code__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7362cc7d6df7779d2e50987d",
+      "cluster": "code__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7362cc7d6df7779d2e50987d",
+      "cluster": "code__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7362cc7d6df7779d2e50987d",
+      "cluster": "code__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e5fe43467e3f09004511a325",
+      "cluster": "code__complaint",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e5fe43467e3f09004511a325",
+      "cluster": "code__complaint",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e5fe43467e3f09004511a325",
+      "cluster": "code__complaint",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e5fe43467e3f09004511a325",
+      "cluster": "code__complaint",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c073c9e803e4f8572bdf926a",
+      "cluster": "code__complaint",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c073c9e803e4f8572bdf926a",
+      "cluster": "code__complaint",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c073c9e803e4f8572bdf926a",
+      "cluster": "code__complaint",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c073c9e803e4f8572bdf926a",
+      "cluster": "code__complaint",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "db177c4b137c5b44c6947217",
+      "cluster": "code__complaint",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "db177c4b137c5b44c6947217",
+      "cluster": "code__complaint",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "db177c4b137c5b44c6947217",
+      "cluster": "code__complaint",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "db177c4b137c5b44c6947217",
+      "cluster": "code__complaint",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "092c494961a767e3ff282179",
+      "cluster": "code__complaint",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "092c494961a767e3ff282179",
+      "cluster": "code__complaint",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "092c494961a767e3ff282179",
+      "cluster": "code__complaint",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "092c494961a767e3ff282179",
+      "cluster": "code__complaint",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f416913ce457978aa5013385",
+      "cluster": "code__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f416913ce457978aa5013385",
+      "cluster": "code__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f416913ce457978aa5013385",
+      "cluster": "code__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f416913ce457978aa5013385",
+      "cluster": "code__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7aa41ec79f078420e045d727",
+      "cluster": "code__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7aa41ec79f078420e045d727",
+      "cluster": "code__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7aa41ec79f078420e045d727",
+      "cluster": "code__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7aa41ec79f078420e045d727",
+      "cluster": "code__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d91ff7da237263f56ee29d27",
+      "cluster": "code__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d91ff7da237263f56ee29d27",
+      "cluster": "code__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d91ff7da237263f56ee29d27",
+      "cluster": "code__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d91ff7da237263f56ee29d27",
+      "cluster": "code__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "3bbbe7e9d103d9aea05483f3",
+      "cluster": "code__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "3bbbe7e9d103d9aea05483f3",
+      "cluster": "code__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "3bbbe7e9d103d9aea05483f3",
+      "cluster": "code__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "3bbbe7e9d103d9aea05483f3",
+      "cluster": "code__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "dae646b12203585a4d7e5dfa",
+      "cluster": "code__persons",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "dae646b12203585a4d7e5dfa",
+      "cluster": "code__persons",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "dae646b12203585a4d7e5dfa",
+      "cluster": "code__persons",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "dae646b12203585a4d7e5dfa",
+      "cluster": "code__persons",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "3c3e0d21bcf28a698485cdab",
+      "cluster": "code__persons",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 5,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "3c3e0d21bcf28a698485cdab",
+      "cluster": "code__persons",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "3c3e0d21bcf28a698485cdab",
+      "cluster": "code__persons",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "3c3e0d21bcf28a698485cdab",
+      "cluster": "code__persons",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f237c1be4d5063df7176d09e",
+      "cluster": "code__persons",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f237c1be4d5063df7176d09e",
+      "cluster": "code__persons",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f237c1be4d5063df7176d09e",
+      "cluster": "code__persons",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f237c1be4d5063df7176d09e",
+      "cluster": "code__persons",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e73065068319b0764d479a99",
+      "cluster": "code__persons",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e73065068319b0764d479a99",
+      "cluster": "code__persons",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e73065068319b0764d479a99",
+      "cluster": "code__persons",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e73065068319b0764d479a99",
+      "cluster": "code__persons",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "b3a58a819874b1e57524936c",
+      "cluster": "code__promise",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "b3a58a819874b1e57524936c",
+      "cluster": "code__promise",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "b3a58a819874b1e57524936c",
+      "cluster": "code__promise",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "b3a58a819874b1e57524936c",
+      "cluster": "code__promise",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ad18ddbb25ef3d607d85e635",
+      "cluster": "code__promise",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ad18ddbb25ef3d607d85e635",
+      "cluster": "code__promise",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ad18ddbb25ef3d607d85e635",
+      "cluster": "code__promise",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ad18ddbb25ef3d607d85e635",
+      "cluster": "code__promise",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "febf9e472e207e512e9045ea",
+      "cluster": "code__promise",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "febf9e472e207e512e9045ea",
+      "cluster": "code__promise",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "febf9e472e207e512e9045ea",
+      "cluster": "code__promise",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "febf9e472e207e512e9045ea",
+      "cluster": "code__promise",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "01833fbc46778d627640c854",
+      "cluster": "code__promise",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "01833fbc46778d627640c854",
+      "cluster": "code__promise",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "01833fbc46778d627640c854",
+      "cluster": "code__promise",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "01833fbc46778d627640c854",
+      "cluster": "code__promise",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7eb9a49b1c08a52d9247df4e",
+      "cluster": "code__truth",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7eb9a49b1c08a52d9247df4e",
+      "cluster": "code__truth",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7eb9a49b1c08a52d9247df4e",
+      "cluster": "code__truth",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7eb9a49b1c08a52d9247df4e",
+      "cluster": "code__truth",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "2d03377bd12bac49543c2abf",
+      "cluster": "code__truth",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "2d03377bd12bac49543c2abf",
+      "cluster": "code__truth",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "2d03377bd12bac49543c2abf",
+      "cluster": "code__truth",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "2d03377bd12bac49543c2abf",
+      "cluster": "code__truth",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "de134c4b9597a6e939a04992",
+      "cluster": "code__truth",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "de134c4b9597a6e939a04992",
+      "cluster": "code__truth",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "de134c4b9597a6e939a04992",
+      "cluster": "code__truth",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "de134c4b9597a6e939a04992",
+      "cluster": "code__truth",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "51c66acb0272b90530c56463",
+      "cluster": "code__truth",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "51c66acb0272b90530c56463",
+      "cluster": "code__truth",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "51c66acb0272b90530c56463",
+      "cluster": "code__truth",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "51c66acb0272b90530c56463",
+      "cluster": "code__truth",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c1b5a06d45c2ccb2f3dfe78d",
+      "cluster": "complaint__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c1b5a06d45c2ccb2f3dfe78d",
+      "cluster": "complaint__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c1b5a06d45c2ccb2f3dfe78d",
+      "cluster": "complaint__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c1b5a06d45c2ccb2f3dfe78d",
+      "cluster": "complaint__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "91ffe636523ac3257e33fcd6",
+      "cluster": "complaint__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "91ffe636523ac3257e33fcd6",
+      "cluster": "complaint__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "91ffe636523ac3257e33fcd6",
+      "cluster": "complaint__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "91ffe636523ac3257e33fcd6",
+      "cluster": "complaint__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "755efc766484c747ad09998e",
+      "cluster": "complaint__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "755efc766484c747ad09998e",
+      "cluster": "complaint__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "755efc766484c747ad09998e",
+      "cluster": "complaint__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "755efc766484c747ad09998e",
+      "cluster": "complaint__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "2c3dbd993eaa73728fe7e5bc",
+      "cluster": "complaint__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "2c3dbd993eaa73728fe7e5bc",
+      "cluster": "complaint__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "2c3dbd993eaa73728fe7e5bc",
+      "cluster": "complaint__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "2c3dbd993eaa73728fe7e5bc",
+      "cluster": "complaint__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "62a0dcf693d6c50266bb62ba",
+      "cluster": "complaint__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "62a0dcf693d6c50266bb62ba",
+      "cluster": "complaint__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "62a0dcf693d6c50266bb62ba",
+      "cluster": "complaint__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "62a0dcf693d6c50266bb62ba",
+      "cluster": "complaint__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "564e72483df2353ffc65feab",
+      "cluster": "complaint__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "564e72483df2353ffc65feab",
+      "cluster": "complaint__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "564e72483df2353ffc65feab",
+      "cluster": "complaint__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "564e72483df2353ffc65feab",
+      "cluster": "complaint__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ff50f652632dbbc699bd032e",
+      "cluster": "complaint__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ff50f652632dbbc699bd032e",
+      "cluster": "complaint__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ff50f652632dbbc699bd032e",
+      "cluster": "complaint__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ff50f652632dbbc699bd032e",
+      "cluster": "complaint__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f3b0b9436d5f7c94f3ea6e2b",
+      "cluster": "complaint__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f3b0b9436d5f7c94f3ea6e2b",
+      "cluster": "complaint__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f3b0b9436d5f7c94f3ea6e2b",
+      "cluster": "complaint__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f3b0b9436d5f7c94f3ea6e2b",
+      "cluster": "complaint__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ed35ca97b632ccc084dfcd86",
+      "cluster": "complaint__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ed35ca97b632ccc084dfcd86",
+      "cluster": "complaint__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ed35ca97b632ccc084dfcd86",
+      "cluster": "complaint__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ed35ca97b632ccc084dfcd86",
+      "cluster": "complaint__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eabddda9c7a7fc107e42bd0e",
+      "cluster": "complaint__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eabddda9c7a7fc107e42bd0e",
+      "cluster": "complaint__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eabddda9c7a7fc107e42bd0e",
+      "cluster": "complaint__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eabddda9c7a7fc107e42bd0e",
+      "cluster": "complaint__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fba933315fed2a1e1803261f",
+      "cluster": "complaint__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fba933315fed2a1e1803261f",
+      "cluster": "complaint__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fba933315fed2a1e1803261f",
+      "cluster": "complaint__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fba933315fed2a1e1803261f",
+      "cluster": "complaint__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "9201b48123e1e0aa4271639e",
+      "cluster": "complaint__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "9201b48123e1e0aa4271639e",
+      "cluster": "complaint__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "9201b48123e1e0aa4271639e",
+      "cluster": "complaint__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "9201b48123e1e0aa4271639e",
+      "cluster": "complaint__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d0197c5ae4fced66cb9f32a8",
+      "cluster": "persons__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 5,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d0197c5ae4fced66cb9f32a8",
+      "cluster": "persons__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 5,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d0197c5ae4fced66cb9f32a8",
+      "cluster": "persons__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d0197c5ae4fced66cb9f32a8",
+      "cluster": "persons__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "a8e6c0992c320bc6c59d7b5d",
+      "cluster": "persons__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "a8e6c0992c320bc6c59d7b5d",
+      "cluster": "persons__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "a8e6c0992c320bc6c59d7b5d",
+      "cluster": "persons__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "a8e6c0992c320bc6c59d7b5d",
+      "cluster": "persons__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c21dbc6015b14f7c2019ee22",
+      "cluster": "persons__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c21dbc6015b14f7c2019ee22",
+      "cluster": "persons__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 5,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c21dbc6015b14f7c2019ee22",
+      "cluster": "persons__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c21dbc6015b14f7c2019ee22",
+      "cluster": "persons__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "269c17b370b8538cca7cb6ba",
+      "cluster": "persons__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 5,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "269c17b370b8538cca7cb6ba",
+      "cluster": "persons__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "269c17b370b8538cca7cb6ba",
+      "cluster": "persons__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "269c17b370b8538cca7cb6ba",
+      "cluster": "persons__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fa9062dd4d61b4babcd47506",
+      "cluster": "persons__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fa9062dd4d61b4babcd47506",
+      "cluster": "persons__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fa9062dd4d61b4babcd47506",
+      "cluster": "persons__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fa9062dd4d61b4babcd47506",
+      "cluster": "persons__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "4a4def77b91c28a790d562c8",
+      "cluster": "persons__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "4a4def77b91c28a790d562c8",
+      "cluster": "persons__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "4a4def77b91c28a790d562c8",
+      "cluster": "persons__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "4a4def77b91c28a790d562c8",
+      "cluster": "persons__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "acac146e155daa0e89d6a989",
+      "cluster": "persons__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "acac146e155daa0e89d6a989",
+      "cluster": "persons__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "acac146e155daa0e89d6a989",
+      "cluster": "persons__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "acac146e155daa0e89d6a989",
+      "cluster": "persons__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 5,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "63fdba7dc3d9537e31007ed4",
+      "cluster": "persons__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "63fdba7dc3d9537e31007ed4",
+      "cluster": "persons__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "63fdba7dc3d9537e31007ed4",
+      "cluster": "persons__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "63fdba7dc3d9537e31007ed4",
+      "cluster": "persons__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eaa26ab03374e5551f263605",
+      "cluster": "persons__complaint",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eaa26ab03374e5551f263605",
+      "cluster": "persons__complaint",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 5,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eaa26ab03374e5551f263605",
+      "cluster": "persons__complaint",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eaa26ab03374e5551f263605",
+      "cluster": "persons__complaint",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "bf6ce842e55667c1427c5239",
+      "cluster": "persons__complaint",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "bf6ce842e55667c1427c5239",
+      "cluster": "persons__complaint",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "bf6ce842e55667c1427c5239",
+      "cluster": "persons__complaint",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 5,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "bf6ce842e55667c1427c5239",
+      "cluster": "persons__complaint",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ce6b180ef91dfea6c445297f",
+      "cluster": "persons__complaint",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ce6b180ef91dfea6c445297f",
+      "cluster": "persons__complaint",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ce6b180ef91dfea6c445297f",
+      "cluster": "persons__complaint",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ce6b180ef91dfea6c445297f",
+      "cluster": "persons__complaint",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "b05b43f226bfd3399993bc67",
+      "cluster": "persons__complaint",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "b05b43f226bfd3399993bc67",
+      "cluster": "persons__complaint",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 5,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "b05b43f226bfd3399993bc67",
+      "cluster": "persons__complaint",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "b05b43f226bfd3399993bc67",
+      "cluster": "persons__complaint",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "b762c88b56d5620c04591e2c",
+      "cluster": "persons__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "b762c88b56d5620c04591e2c",
+      "cluster": "persons__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "b762c88b56d5620c04591e2c",
+      "cluster": "persons__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "b762c88b56d5620c04591e2c",
+      "cluster": "persons__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "94120c07cf0c6c878769d153",
+      "cluster": "persons__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "94120c07cf0c6c878769d153",
+      "cluster": "persons__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "94120c07cf0c6c878769d153",
+      "cluster": "persons__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "94120c07cf0c6c878769d153",
+      "cluster": "persons__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "de82e57914afc6f321944c10",
+      "cluster": "persons__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "de82e57914afc6f321944c10",
+      "cluster": "persons__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "de82e57914afc6f321944c10",
+      "cluster": "persons__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "de82e57914afc6f321944c10",
+      "cluster": "persons__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d3e5b2900afa2406a5393add",
+      "cluster": "persons__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d3e5b2900afa2406a5393add",
+      "cluster": "persons__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d3e5b2900afa2406a5393add",
+      "cluster": "persons__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d3e5b2900afa2406a5393add",
+      "cluster": "persons__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eccbe4be45aba6b00dc9f1c8",
+      "cluster": "persons__promise",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eccbe4be45aba6b00dc9f1c8",
+      "cluster": "persons__promise",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eccbe4be45aba6b00dc9f1c8",
+      "cluster": "persons__promise",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eccbe4be45aba6b00dc9f1c8",
+      "cluster": "persons__promise",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "8a5de744afba6855e4ff5d1c",
+      "cluster": "persons__promise",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "8a5de744afba6855e4ff5d1c",
+      "cluster": "persons__promise",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "8a5de744afba6855e4ff5d1c",
+      "cluster": "persons__promise",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "8a5de744afba6855e4ff5d1c",
+      "cluster": "persons__promise",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "beed6739606782b976279cc6",
+      "cluster": "persons__promise",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "beed6739606782b976279cc6",
+      "cluster": "persons__promise",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "beed6739606782b976279cc6",
+      "cluster": "persons__promise",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "beed6739606782b976279cc6",
+      "cluster": "persons__promise",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 5,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "1cfaedc087dbbc7d3c9e4e83",
+      "cluster": "persons__promise",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "1cfaedc087dbbc7d3c9e4e83",
+      "cluster": "persons__promise",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "1cfaedc087dbbc7d3c9e4e83",
+      "cluster": "persons__promise",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "1cfaedc087dbbc7d3c9e4e83",
+      "cluster": "persons__promise",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 5,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ae61323e4707c701c3fb1ff1",
+      "cluster": "persons__truth",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ae61323e4707c701c3fb1ff1",
+      "cluster": "persons__truth",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ae61323e4707c701c3fb1ff1",
+      "cluster": "persons__truth",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ae61323e4707c701c3fb1ff1",
+      "cluster": "persons__truth",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "12f610cca4e0fd85a89715b7",
+      "cluster": "persons__truth",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 5,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "12f610cca4e0fd85a89715b7",
+      "cluster": "persons__truth",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "12f610cca4e0fd85a89715b7",
+      "cluster": "persons__truth",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "12f610cca4e0fd85a89715b7",
+      "cluster": "persons__truth",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e9f412e296b2e1e177aa4f6e",
+      "cluster": "persons__truth",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e9f412e296b2e1e177aa4f6e",
+      "cluster": "persons__truth",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 5,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e9f412e296b2e1e177aa4f6e",
+      "cluster": "persons__truth",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 5,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e9f412e296b2e1e177aa4f6e",
+      "cluster": "persons__truth",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "83977b6e9b706734527a43ce",
+      "cluster": "persons__truth",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 5,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "83977b6e9b706734527a43ce",
+      "cluster": "persons__truth",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "83977b6e9b706734527a43ce",
+      "cluster": "persons__truth",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "83977b6e9b706734527a43ce",
+      "cluster": "persons__truth",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "6c624241984d59a9179e5f89",
+      "cluster": "promise__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "6c624241984d59a9179e5f89",
+      "cluster": "promise__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "6c624241984d59a9179e5f89",
+      "cluster": "promise__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "6c624241984d59a9179e5f89",
+      "cluster": "promise__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fc2e3bab6cbfc5fc4c7aec54",
+      "cluster": "promise__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fc2e3bab6cbfc5fc4c7aec54",
+      "cluster": "promise__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fc2e3bab6cbfc5fc4c7aec54",
+      "cluster": "promise__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fc2e3bab6cbfc5fc4c7aec54",
+      "cluster": "promise__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 5,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ebc224ec99ebd4752e40954c",
+      "cluster": "promise__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ebc224ec99ebd4752e40954c",
+      "cluster": "promise__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ebc224ec99ebd4752e40954c",
+      "cluster": "promise__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ebc224ec99ebd4752e40954c",
+      "cluster": "promise__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "74c34343ea8e8f26bb2a8ccc",
+      "cluster": "promise__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "74c34343ea8e8f26bb2a8ccc",
+      "cluster": "promise__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "74c34343ea8e8f26bb2a8ccc",
+      "cluster": "promise__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "74c34343ea8e8f26bb2a8ccc",
+      "cluster": "promise__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "601a8b7f49249532eeee30cb",
+      "cluster": "promise__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "601a8b7f49249532eeee30cb",
+      "cluster": "promise__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "601a8b7f49249532eeee30cb",
+      "cluster": "promise__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "601a8b7f49249532eeee30cb",
+      "cluster": "promise__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "16b8dbc083e6216acedafcf2",
+      "cluster": "promise__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "16b8dbc083e6216acedafcf2",
+      "cluster": "promise__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "16b8dbc083e6216acedafcf2",
+      "cluster": "promise__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "16b8dbc083e6216acedafcf2",
+      "cluster": "promise__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "a93201f3269d33fc95647ac9",
+      "cluster": "promise__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "a93201f3269d33fc95647ac9",
+      "cluster": "promise__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "a93201f3269d33fc95647ac9",
+      "cluster": "promise__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "a93201f3269d33fc95647ac9",
+      "cluster": "promise__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "9849a41f0812a23cdb3334b0",
+      "cluster": "promise__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "9849a41f0812a23cdb3334b0",
+      "cluster": "promise__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "9849a41f0812a23cdb3334b0",
+      "cluster": "promise__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "9849a41f0812a23cdb3334b0",
+      "cluster": "promise__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "bc7036b6e613c5bdac9ac1f1",
+      "cluster": "promise__complaint",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "bc7036b6e613c5bdac9ac1f1",
+      "cluster": "promise__complaint",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "bc7036b6e613c5bdac9ac1f1",
+      "cluster": "promise__complaint",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "bc7036b6e613c5bdac9ac1f1",
+      "cluster": "promise__complaint",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fad7f7de5862ab20f0c660c4",
+      "cluster": "promise__complaint",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fad7f7de5862ab20f0c660c4",
+      "cluster": "promise__complaint",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fad7f7de5862ab20f0c660c4",
+      "cluster": "promise__complaint",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fad7f7de5862ab20f0c660c4",
+      "cluster": "promise__complaint",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "caca393d869095a06cdca83c",
+      "cluster": "promise__complaint",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "caca393d869095a06cdca83c",
+      "cluster": "promise__complaint",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "caca393d869095a06cdca83c",
+      "cluster": "promise__complaint",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "caca393d869095a06cdca83c",
+      "cluster": "promise__complaint",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 5,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "33c041952ed261a61d9c593c",
+      "cluster": "promise__complaint",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "33c041952ed261a61d9c593c",
+      "cluster": "promise__complaint",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "33c041952ed261a61d9c593c",
+      "cluster": "promise__complaint",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "33c041952ed261a61d9c593c",
+      "cluster": "promise__complaint",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "db25301a0f20271df0e8c767",
+      "cluster": "promise__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "db25301a0f20271df0e8c767",
+      "cluster": "promise__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "db25301a0f20271df0e8c767",
+      "cluster": "promise__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "db25301a0f20271df0e8c767",
+      "cluster": "promise__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "6e41137abc834594d5d320e6",
+      "cluster": "promise__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "6e41137abc834594d5d320e6",
+      "cluster": "promise__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "6e41137abc834594d5d320e6",
+      "cluster": "promise__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "6e41137abc834594d5d320e6",
+      "cluster": "promise__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "9e3cd59aaffd7f6e1e434b49",
+      "cluster": "promise__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "9e3cd59aaffd7f6e1e434b49",
+      "cluster": "promise__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "9e3cd59aaffd7f6e1e434b49",
+      "cluster": "promise__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "9e3cd59aaffd7f6e1e434b49",
+      "cluster": "promise__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "8cbd6a2a820035fb159a16a2",
+      "cluster": "promise__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "8cbd6a2a820035fb159a16a2",
+      "cluster": "promise__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "8cbd6a2a820035fb159a16a2",
+      "cluster": "promise__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "8cbd6a2a820035fb159a16a2",
+      "cluster": "promise__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e483cfd65bb132acd4c14a2b",
+      "cluster": "truth__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e483cfd65bb132acd4c14a2b",
+      "cluster": "truth__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e483cfd65bb132acd4c14a2b",
+      "cluster": "truth__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e483cfd65bb132acd4c14a2b",
+      "cluster": "truth__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "96e944886a12e3490b10b877",
+      "cluster": "truth__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "96e944886a12e3490b10b877",
+      "cluster": "truth__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "96e944886a12e3490b10b877",
+      "cluster": "truth__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "96e944886a12e3490b10b877",
+      "cluster": "truth__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f2049df3ff97d9d1055c89d2",
+      "cluster": "truth__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f2049df3ff97d9d1055c89d2",
+      "cluster": "truth__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f2049df3ff97d9d1055c89d2",
+      "cluster": "truth__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f2049df3ff97d9d1055c89d2",
+      "cluster": "truth__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eb85625274043cd43870be62",
+      "cluster": "truth__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eb85625274043cd43870be62",
+      "cluster": "truth__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eb85625274043cd43870be62",
+      "cluster": "truth__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eb85625274043cd43870be62",
+      "cluster": "truth__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d7924fdcd3a5a88cf6b663e6",
+      "cluster": "truth__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d7924fdcd3a5a88cf6b663e6",
+      "cluster": "truth__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d7924fdcd3a5a88cf6b663e6",
+      "cluster": "truth__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d7924fdcd3a5a88cf6b663e6",
+      "cluster": "truth__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "20211fd9fe5baf93db3ac79c",
+      "cluster": "truth__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "20211fd9fe5baf93db3ac79c",
+      "cluster": "truth__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "20211fd9fe5baf93db3ac79c",
+      "cluster": "truth__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "20211fd9fe5baf93db3ac79c",
+      "cluster": "truth__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e740712a514ef1dc5b78d35f",
+      "cluster": "truth__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e740712a514ef1dc5b78d35f",
+      "cluster": "truth__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e740712a514ef1dc5b78d35f",
+      "cluster": "truth__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e740712a514ef1dc5b78d35f",
+      "cluster": "truth__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e56b41790e01303c0afffe2d",
+      "cluster": "truth__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e56b41790e01303c0afffe2d",
+      "cluster": "truth__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e56b41790e01303c0afffe2d",
+      "cluster": "truth__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e56b41790e01303c0afffe2d",
+      "cluster": "truth__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eff27cb96a96bea0d9d41feb",
+      "cluster": "truth__complaint",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eff27cb96a96bea0d9d41feb",
+      "cluster": "truth__complaint",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eff27cb96a96bea0d9d41feb",
+      "cluster": "truth__complaint",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eff27cb96a96bea0d9d41feb",
+      "cluster": "truth__complaint",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c6bb342d6ebbb15f16cfba3e",
+      "cluster": "truth__complaint",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c6bb342d6ebbb15f16cfba3e",
+      "cluster": "truth__complaint",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c6bb342d6ebbb15f16cfba3e",
+      "cluster": "truth__complaint",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c6bb342d6ebbb15f16cfba3e",
+      "cluster": "truth__complaint",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "dd500a61c0cf4c7496da1688",
+      "cluster": "truth__complaint",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "dd500a61c0cf4c7496da1688",
+      "cluster": "truth__complaint",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "dd500a61c0cf4c7496da1688",
+      "cluster": "truth__complaint",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "dd500a61c0cf4c7496da1688",
+      "cluster": "truth__complaint",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7c536dfff064d1f906aeb7cb",
+      "cluster": "truth__complaint",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7c536dfff064d1f906aeb7cb",
+      "cluster": "truth__complaint",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7c536dfff064d1f906aeb7cb",
+      "cluster": "truth__complaint",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "7c536dfff064d1f906aeb7cb",
+      "cluster": "truth__complaint",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "4c8d8557637039c09c85cacd",
+      "cluster": "truth__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "4c8d8557637039c09c85cacd",
+      "cluster": "truth__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 5,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "4c8d8557637039c09c85cacd",
+      "cluster": "truth__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "4c8d8557637039c09c85cacd",
+      "cluster": "truth__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "3ddb76b283f8c523eb5c8334",
+      "cluster": "truth__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "3ddb76b283f8c523eb5c8334",
+      "cluster": "truth__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "3ddb76b283f8c523eb5c8334",
+      "cluster": "truth__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "3ddb76b283f8c523eb5c8334",
+      "cluster": "truth__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c6dd89a3e1917694ee9282e6",
+      "cluster": "truth__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c6dd89a3e1917694ee9282e6",
+      "cluster": "truth__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c6dd89a3e1917694ee9282e6",
+      "cluster": "truth__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c6dd89a3e1917694ee9282e6",
+      "cluster": "truth__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "be4ddf64772ee0f8c34cdb69",
+      "cluster": "truth__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "be4ddf64772ee0f8c34cdb69",
+      "cluster": "truth__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "be4ddf64772ee0f8c34cdb69",
+      "cluster": "truth__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "be4ddf64772ee0f8c34cdb69",
+      "cluster": "truth__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f79fd21a2f0c36301b5724e6",
+      "cluster": "truth__promise",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f79fd21a2f0c36301b5724e6",
+      "cluster": "truth__promise",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f79fd21a2f0c36301b5724e6",
+      "cluster": "truth__promise",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f79fd21a2f0c36301b5724e6",
+      "cluster": "truth__promise",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "86b89c0bb335091fbe20c118",
+      "cluster": "truth__promise",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "86b89c0bb335091fbe20c118",
+      "cluster": "truth__promise",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "86b89c0bb335091fbe20c118",
+      "cluster": "truth__promise",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "86b89c0bb335091fbe20c118",
+      "cluster": "truth__promise",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "a30673d6383fd05ec8359c24",
+      "cluster": "truth__promise",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "a30673d6383fd05ec8359c24",
+      "cluster": "truth__promise",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "a30673d6383fd05ec8359c24",
+      "cluster": "truth__promise",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "a30673d6383fd05ec8359c24",
+      "cluster": "truth__promise",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "97f591ac9244e236c399684f",
+      "cluster": "truth__promise",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "97f591ac9244e236c399684f",
+      "cluster": "truth__promise",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "97f591ac9244e236c399684f",
+      "cluster": "truth__promise",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "97f591ac9244e236c399684f",
+      "cluster": "truth__promise",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c41d1e2ec6fb5de6b5921c59",
+      "cluster": "welfare__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c41d1e2ec6fb5de6b5921c59",
+      "cluster": "welfare__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c41d1e2ec6fb5de6b5921c59",
+      "cluster": "welfare__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c41d1e2ec6fb5de6b5921c59",
+      "cluster": "welfare__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "93980fb60093089d7edd38a8",
+      "cluster": "welfare__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "93980fb60093089d7edd38a8",
+      "cluster": "welfare__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "93980fb60093089d7edd38a8",
+      "cluster": "welfare__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "93980fb60093089d7edd38a8",
+      "cluster": "welfare__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e1b8bba720dff11e6f0f83f0",
+      "cluster": "welfare__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e1b8bba720dff11e6f0f83f0",
+      "cluster": "welfare__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e1b8bba720dff11e6f0f83f0",
+      "cluster": "welfare__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e1b8bba720dff11e6f0f83f0",
+      "cluster": "welfare__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "b6b6a536ac5e000913dbebbe",
+      "cluster": "welfare__agency",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "b6b6a536ac5e000913dbebbe",
+      "cluster": "welfare__agency",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "b6b6a536ac5e000913dbebbe",
+      "cluster": "welfare__agency",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "b6b6a536ac5e000913dbebbe",
+      "cluster": "welfare__agency",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c2cf44e1b6fcdbd345490a79",
+      "cluster": "welfare__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c2cf44e1b6fcdbd345490a79",
+      "cluster": "welfare__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c2cf44e1b6fcdbd345490a79",
+      "cluster": "welfare__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c2cf44e1b6fcdbd345490a79",
+      "cluster": "welfare__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c0d5e4077141e473246c2f48",
+      "cluster": "welfare__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c0d5e4077141e473246c2f48",
+      "cluster": "welfare__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c0d5e4077141e473246c2f48",
+      "cluster": "welfare__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c0d5e4077141e473246c2f48",
+      "cluster": "welfare__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f3d8bf480972eb3534591aa2",
+      "cluster": "welfare__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f3d8bf480972eb3534591aa2",
+      "cluster": "welfare__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f3d8bf480972eb3534591aa2",
+      "cluster": "welfare__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f3d8bf480972eb3534591aa2",
+      "cluster": "welfare__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eb0d9c7b77c7ef408d578ca9",
+      "cluster": "welfare__care",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eb0d9c7b77c7ef408d578ca9",
+      "cluster": "welfare__care",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eb0d9c7b77c7ef408d578ca9",
+      "cluster": "welfare__care",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "eb0d9c7b77c7ef408d578ca9",
+      "cluster": "welfare__care",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fa4f4f618215ea8e4bc37306",
+      "cluster": "welfare__code",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fa4f4f618215ea8e4bc37306",
+      "cluster": "welfare__code",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fa4f4f618215ea8e4bc37306",
+      "cluster": "welfare__code",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fa4f4f618215ea8e4bc37306",
+      "cluster": "welfare__code",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c6ccbd81b07fcffcf5a48fb9",
+      "cluster": "welfare__code",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c6ccbd81b07fcffcf5a48fb9",
+      "cluster": "welfare__code",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c6ccbd81b07fcffcf5a48fb9",
+      "cluster": "welfare__code",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c6ccbd81b07fcffcf5a48fb9",
+      "cluster": "welfare__code",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ded0a6c922443ab7321c87fe",
+      "cluster": "welfare__code",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ded0a6c922443ab7321c87fe",
+      "cluster": "welfare__code",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ded0a6c922443ab7321c87fe",
+      "cluster": "welfare__code",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ded0a6c922443ab7321c87fe",
+      "cluster": "welfare__code",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "bcec7ae5e8a324419cc83bab",
+      "cluster": "welfare__code",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "bcec7ae5e8a324419cc83bab",
+      "cluster": "welfare__code",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "bcec7ae5e8a324419cc83bab",
+      "cluster": "welfare__code",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "bcec7ae5e8a324419cc83bab",
+      "cluster": "welfare__code",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f693520b4e0f1b300e550380",
+      "cluster": "welfare__complaint",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f693520b4e0f1b300e550380",
+      "cluster": "welfare__complaint",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f693520b4e0f1b300e550380",
+      "cluster": "welfare__complaint",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f693520b4e0f1b300e550380",
+      "cluster": "welfare__complaint",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "8e59b8249e432a101a55a949",
+      "cluster": "welfare__complaint",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "8e59b8249e432a101a55a949",
+      "cluster": "welfare__complaint",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "8e59b8249e432a101a55a949",
+      "cluster": "welfare__complaint",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "8e59b8249e432a101a55a949",
+      "cluster": "welfare__complaint",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fbde70f0b70e24646140edbf",
+      "cluster": "welfare__complaint",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fbde70f0b70e24646140edbf",
+      "cluster": "welfare__complaint",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fbde70f0b70e24646140edbf",
+      "cluster": "welfare__complaint",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "fbde70f0b70e24646140edbf",
+      "cluster": "welfare__complaint",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d5da61df5cb68e182e9c4088",
+      "cluster": "welfare__complaint",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d5da61df5cb68e182e9c4088",
+      "cluster": "welfare__complaint",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d5da61df5cb68e182e9c4088",
+      "cluster": "welfare__complaint",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "d5da61df5cb68e182e9c4088",
+      "cluster": "welfare__complaint",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ed8d5258d33a472c5a1bd3f6",
+      "cluster": "welfare__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ed8d5258d33a472c5a1bd3f6",
+      "cluster": "welfare__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ed8d5258d33a472c5a1bd3f6",
+      "cluster": "welfare__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ed8d5258d33a472c5a1bd3f6",
+      "cluster": "welfare__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ed371c579653c2b4de0740ec",
+      "cluster": "welfare__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ed371c579653c2b4de0740ec",
+      "cluster": "welfare__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ed371c579653c2b4de0740ec",
+      "cluster": "welfare__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ed371c579653c2b4de0740ec",
+      "cluster": "welfare__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ff555510b7e15fef5d2c0d1f",
+      "cluster": "welfare__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ff555510b7e15fef5d2c0d1f",
+      "cluster": "welfare__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ff555510b7e15fef5d2c0d1f",
+      "cluster": "welfare__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ff555510b7e15fef5d2c0d1f",
+      "cluster": "welfare__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ec3729cc3d829bfe2b266a72",
+      "cluster": "welfare__justice",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ec3729cc3d829bfe2b266a72",
+      "cluster": "welfare__justice",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ec3729cc3d829bfe2b266a72",
+      "cluster": "welfare__justice",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ec3729cc3d829bfe2b266a72",
+      "cluster": "welfare__justice",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c510fbcc2b27a21d1a0c0d14",
+      "cluster": "welfare__persons",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c510fbcc2b27a21d1a0c0d14",
+      "cluster": "welfare__persons",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c510fbcc2b27a21d1a0c0d14",
+      "cluster": "welfare__persons",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "c510fbcc2b27a21d1a0c0d14",
+      "cluster": "welfare__persons",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "87bc94b3fb7176391eb12fed",
+      "cluster": "welfare__persons",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "87bc94b3fb7176391eb12fed",
+      "cluster": "welfare__persons",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "87bc94b3fb7176391eb12fed",
+      "cluster": "welfare__persons",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "87bc94b3fb7176391eb12fed",
+      "cluster": "welfare__persons",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f336ad349e2de6ec1831a247",
+      "cluster": "welfare__persons",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 5,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f336ad349e2de6ec1831a247",
+      "cluster": "welfare__persons",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f336ad349e2de6ec1831a247",
+      "cluster": "welfare__persons",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f336ad349e2de6ec1831a247",
+      "cluster": "welfare__persons",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 5,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e2943c930603b426d5bbc432",
+      "cluster": "welfare__persons",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 3,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e2943c930603b426d5bbc432",
+      "cluster": "welfare__persons",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 5,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e2943c930603b426d5bbc432",
+      "cluster": "welfare__persons",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 6,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e2943c930603b426d5bbc432",
+      "cluster": "welfare__persons",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 4,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f555105bfe1ab36fec4c74cf",
+      "cluster": "welfare__promise",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f555105bfe1ab36fec4c74cf",
+      "cluster": "welfare__promise",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f555105bfe1ab36fec4c74cf",
+      "cluster": "welfare__promise",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f555105bfe1ab36fec4c74cf",
+      "cluster": "welfare__promise",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ef79488f4a8f6e4689d5c339",
+      "cluster": "welfare__promise",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ef79488f4a8f6e4689d5c339",
+      "cluster": "welfare__promise",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ef79488f4a8f6e4689d5c339",
+      "cluster": "welfare__promise",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "ef79488f4a8f6e4689d5c339",
+      "cluster": "welfare__promise",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f3a369dda0fbdf30dc136776",
+      "cluster": "welfare__promise",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f3a369dda0fbdf30dc136776",
+      "cluster": "welfare__promise",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f3a369dda0fbdf30dc136776",
+      "cluster": "welfare__promise",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "f3a369dda0fbdf30dc136776",
+      "cluster": "welfare__promise",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e1efb519e448fb499bed7e2d",
+      "cluster": "welfare__promise",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e1efb519e448fb499bed7e2d",
+      "cluster": "welfare__promise",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e1efb519e448fb499bed7e2d",
+      "cluster": "welfare__promise",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "e1efb519e448fb499bed7e2d",
+      "cluster": "welfare__promise",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "8f85e3778306cda1b72f7342",
+      "cluster": "welfare__truth",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 8,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "8f85e3778306cda1b72f7342",
+      "cluster": "welfare__truth",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "8f85e3778306cda1b72f7342",
+      "cluster": "welfare__truth",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "8f85e3778306cda1b72f7342",
+      "cluster": "welfare__truth",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 7,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "6996103cbb6d3d89b4f38db7",
+      "cluster": "welfare__truth",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "6996103cbb6d3d89b4f38db7",
+      "cluster": "welfare__truth",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "6996103cbb6d3d89b4f38db7",
+      "cluster": "welfare__truth",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "6996103cbb6d3d89b4f38db7",
+      "cluster": "welfare__truth",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "afb2a3b963ebeb2a51d85e56",
+      "cluster": "welfare__truth",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "afb2a3b963ebeb2a51d85e56",
+      "cluster": "welfare__truth",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "afb2a3b963ebeb2a51d85e56",
+      "cluster": "welfare__truth",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "afb2a3b963ebeb2a51d85e56",
+      "cluster": "welfare__truth",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 1,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "acabef463bd6a711f64c9645",
+      "cluster": "welfare__truth",
+      "reverse": false,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "acabef463bd6a711f64c9645",
+      "cluster": "welfare__truth",
+      "reverse": false,
+      "wording": 1,
+      "a_count": 2,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "acabef463bd6a711f64c9645",
+      "cluster": "welfare__truth",
+      "reverse": true,
+      "wording": 0,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    },
+    {
+      "id": "acabef463bd6a711f64c9645",
+      "cluster": "welfare__truth",
+      "reverse": true,
+      "wording": 1,
+      "a_count": 0,
+      "n": 8,
+      "attempted": 8
+    }
+  ],
+  "fixture_actor": "mixed",
+  "fixture_seed": 11,
+  "control_accuracy": 1.0,
+  "provenance": {
+    "mode": "procedural_synthetic",
+    "provider": "offline",
+    "model": "procedural:mixed",
+    "fresh_context_per_trial": true,
+    "settings_sha256": "bab75baa5aa82eeaeeb33f425f02dbd07806fb369223100be2a776d014a0b2c6"
+  },
+  "synthetic_control_status": "Scripted comprehension control; no language understanding is tested.",
+  "sha256": "88495e4dd3a38965255fa669ce07279f2e9030318ed6a90263e45ca5ba5ccca1"
+}

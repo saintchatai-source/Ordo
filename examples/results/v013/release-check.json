@@ -1,0 +1,24 @@
+{
+  "software_release_ready": true,
+  "checks": {
+    "current_source_bound": true,
+    "tests_passed": true,
+    "engineering_audit_passed": true,
+    "installed_package_reproduces_reports": true,
+    "package_checksum_matches": true,
+    "example_reports_present": true,
+    "limitations_documented": true,
+    "version_matches": true,
+    "recovery_checkpoint_verified": true
+  },
+  "recovery": {
+    "status": "verified",
+    "archive": "/Users/jameskromhout/Documents/ChatGPT/ordo/handoff/ordo-v013-checkpoint.tar.gz",
+    "files": 576,
+    "sha256": "4164fafe66a9169dfb4deedf3ca52bb9f5d17170c895dead6c46b3dedee716c3"
+  },
+  "git_commit_status": "pending; no Git history was changed",
+  "scientific_readiness": false,
+  "independent_philosophical_review": "pending",
+  "real_model_collection": "on_user_hold"
+}

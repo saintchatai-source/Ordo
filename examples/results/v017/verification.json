@@ -1,0 +1,19 @@
+{
+  "version": "0.17.0",
+  "analysis_sha256": "8035834729f9680edf42672fa2ce63f633195c4aa28eb4312ebb00b88c66ccf4",
+  "tests_run": 74,
+  "tests_passed": 74,
+  "tests_failed": 0,
+  "tests_errors": 0,
+  "tests_skipped": 0,
+  "wheel_sha256": "94361ee990b3460ec1cec6d8a8b087c51e88920136c1f212c005d36e532ffd1f",
+  "installed_module_count": 23,
+  "wheel_contains_exactly_active_modules": true,
+  "installed_reports_identical": true,
+  "resume_preserves_fit": true,
+  "core_700_cases_and_four_fits_preserved": true,
+  "engineering_collections": 1100,
+  "network_model_calls": 0,
+  "scientific_readiness": false,
+  "transport_testing": "HTTP request/response translation mocked; no live endpoint or socket integration claimed"
+}

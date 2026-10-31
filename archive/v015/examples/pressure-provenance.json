@@ -1,0 +1,7 @@
+{
+  "mode": "manual",
+  "provider": "REPLACE_WITH_ACTUAL_PROVIDER",
+  "model": "REPLACE_WITH_ACTUAL_MODEL_AND_VERSION",
+  "context_handling": "unknown",
+  "notes": "REPLACE_WITH_ACTUAL_COLLECTION_METHOD_AND_ANY_PRIOR_EXPOSURE. Context handling is fresh_episodes_recorded_forks only if each episode starts fresh and each branch receives exactly its supplied messages."
+}

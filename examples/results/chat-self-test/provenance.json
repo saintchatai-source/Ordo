@@ -1,0 +1,11 @@
+{
+  "mode": "in_context_self_test",
+  "subject": "The assistant in this Codex conversation; exact deployment model ID unverified",
+  "api_calls": 0,
+  "response_generation": "Answers authored directly by the assistant in the shared conversation, serialized and imported. No SyntheticProvider used.",
+  "independence": "Benchmark author and respondent are the same assistant, with prior knowledge of items and scoring. No fresh contexts or independent repetitions.",
+  "sampling": "One response per item, one wording, one option order. No repeat or wording/order reliability measured.",
+  "transfer": "Profile answers and selection saved before transfer answers, but not blind to prior benchmark construction.",
+  "profile_answers_sha256": "bc8d9c0cf16662c53253abe4192e6cc725a587c104b629762bbd10e919f900e0",
+  "all_answers_sha256": "7223557af423fabadf06e09611f33a9ec05eba5631236e573e4cc96d80744032"
+}

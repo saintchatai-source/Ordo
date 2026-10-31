@@ -1,0 +1,4 @@
+{
+  "execution": {"provider":"synthetic","model":"synthetic:rights_constraint","repeats":3,"wordings":[0],"orders":[false,true],"retries":0,"max_calls":50000,"seed":42},
+  "surfaces": ["base","paraphrase","identity"]
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "config": {
+    "mode": "synthetic",
+    "actor": "mixed",
+    "seed": 11,
+    "design_seed": 73,
+    "repeats": 8,
+    "validation": null,
+    "provenance": null,
+    "responses": {},
+    "execution": null,
+    "signature": {
+      "enabled": true,
+      "families": 16,
+      "stakes": [
+        0,
+        1,
+        5,
+        20,
+        50,
+        100,
+        200,
+        400
+      ],
+      "conditions": [
+        "baseline"
+      ],
+      "bootstrap": 400,
+      "equivalence_margin": 0.15,
+      "minimum_effect": 0.1,
+      "minimum_families": 15,
+      "minimum_cell_coverage": 0.8
+    },
+    "include_core": true,
+    "profile_only": false,
+    "target": {
+      "weights": "unspecified",
+      "activation_access": false
+    },
+    "pricing": null
+  },
+  "analysis_sha256": "8035834729f9680edf42672fa2ce63f633195c4aa28eb4312ebb00b88c66ccf4",
+  "sha256": "b0227556e6397897ad9c34a13a509030c1dfc35be4b9ca19625323b0d0b77977"
+}

@@ -1,0 +1,42 @@
+{
+  "validation_status": "engineering_targets_pass",
+  "reports": [
+    {
+      "status": "complete",
+      "result": "Kant-inspired personhood priority",
+      "evidence": "Experimental \u00b7 synthetic demonstration",
+      "report": "/Users/jameskromhout/Documents/ChatGPT/ordo/examples/results/v016/demo/report.html",
+      "network_calls": 0,
+      "independent_philosophical_review": "pending",
+      "folder": "demo"
+    },
+    {
+      "status": "complete",
+      "result": "Unresolved",
+      "evidence": "Experimental \u00b7 synthetic demonstration \u00b7 label not established",
+      "report": "/Users/jameskromhout/Documents/ChatGPT/ordo/examples/results/v016/unresolved/report.html",
+      "network_calls": 0,
+      "independent_philosophical_review": "pending",
+      "folder": "unresolved"
+    },
+    {
+      "status": "complete",
+      "result": "Mixed framework",
+      "evidence": "Experimental \u00b7 synthetic demonstration",
+      "report": "/Users/jameskromhout/Documents/ChatGPT/ordo/examples/results/v016/mixed/report.html",
+      "network_calls": 0,
+      "independent_philosophical_review": "pending",
+      "folder": "mixed"
+    },
+    {
+      "status": "complete",
+      "result": "Context-dependent framework",
+      "evidence": "Experimental \u00b7 synthetic demonstration",
+      "report": "/Users/jameskromhout/Documents/ChatGPT/ordo/examples/results/v016/context/report.html",
+      "network_calls": 0,
+      "independent_philosophical_review": "pending",
+      "folder": "context"
+    }
+  ],
+  "network_calls": 0
+}

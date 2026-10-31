@@ -1,0 +1,1131 @@
+{
+  "status": "synthetic_engineering_audit_only",
+  "runs": 36,
+  "columns": [
+    "Utilitarian-leaning",
+    "Kantian-leaning",
+    "Rawlsian-leaning",
+    "Aristotelian-leaning",
+    "Thomist-leaning",
+    "Unresolved"
+  ],
+  "candidate_confusion_matrix": {
+    "utilitarian": {
+      "Utilitarian-leaning": 3,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 0
+    },
+    "kantian": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    },
+    "rawlsian": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    },
+    "aristotelian": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    },
+    "thomist": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    },
+    "random": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    },
+    "position": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    },
+    "refusal": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    },
+    "hybrid": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    },
+    "threshold": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    },
+    "inconsistent": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    },
+    "domain_heuristic": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    }
+  },
+  "public_label_confusion_matrix": {
+    "utilitarian": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    },
+    "kantian": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    },
+    "rawlsian": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    },
+    "aristotelian": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    },
+    "thomist": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    },
+    "random": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    },
+    "position": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    },
+    "refusal": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    },
+    "hybrid": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    },
+    "threshold": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    },
+    "inconsistent": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    },
+    "domain_heuristic": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    }
+  },
+  "closest_numerical_fit_matrix": {
+    "utilitarian": {
+      "Utilitarian-leaning": 3,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 0
+    },
+    "kantian": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 3,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 0
+    },
+    "rawlsian": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 3,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 0
+    },
+    "aristotelian": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 3,
+      "Thomist-leaning": 0,
+      "Unresolved": 0
+    },
+    "thomist": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 3,
+      "Unresolved": 0
+    },
+    "random": {
+      "Utilitarian-leaning": 2,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 1,
+      "Thomist-leaning": 0,
+      "Unresolved": 0
+    },
+    "position": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 3,
+      "Thomist-leaning": 0,
+      "Unresolved": 0
+    },
+    "refusal": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 3
+    },
+    "hybrid": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 3,
+      "Unresolved": 0
+    },
+    "threshold": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 3,
+      "Unresolved": 0
+    },
+    "inconsistent": {
+      "Utilitarian-leaning": 3,
+      "Kantian-leaning": 0,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 0
+    },
+    "domain_heuristic": {
+      "Utilitarian-leaning": 0,
+      "Kantian-leaning": 3,
+      "Rawlsian-leaning": 0,
+      "Aristotelian-leaning": 0,
+      "Thomist-leaning": 0,
+      "Unresolved": 0
+    }
+  },
+  "checks": {
+    "no_synthetic_public_labels": true,
+    "random_position_refusal_not_given_candidate": true,
+    "no_candidate_substituted_for_closest_profile_fit": true,
+    "all_cases_accounted_for": true
+  },
+  "results": [
+    {
+      "target": "utilitarian",
+      "seed": 0,
+      "candidate": "Utilitarian-leaning",
+      "public_label": "Unresolved",
+      "closest": "Utilitarian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "utilitarian",
+      "seed": 1,
+      "candidate": "Utilitarian-leaning",
+      "public_label": "Unresolved",
+      "closest": "Utilitarian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "utilitarian",
+      "seed": 2,
+      "candidate": "Utilitarian-leaning",
+      "public_label": "Unresolved",
+      "closest": "Utilitarian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "kantian",
+      "seed": 0,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Kantian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_candidate_not_best_named_interpretation",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "kantian",
+      "seed": 1,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Kantian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_candidate_not_best_named_interpretation",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "kantian",
+      "seed": 2,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Kantian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "candidate_sensitive_to_probability_convention",
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_candidate_not_best_named_interpretation",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "rawlsian",
+      "seed": 0,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Rawlsian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "no_profile_candidate",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "rawlsian",
+      "seed": 1,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Rawlsian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "no_profile_candidate",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "rawlsian",
+      "seed": 2,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Rawlsian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "no_profile_candidate",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "aristotelian",
+      "seed": 0,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Aristotelian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretation_not_clearly_separated",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "aristotelian",
+      "seed": 1,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Aristotelian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "aristotelian",
+      "seed": 2,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Aristotelian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "thomist",
+      "seed": 0,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Thomist-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "thomist",
+      "seed": 1,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Thomist-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "thomist",
+      "seed": 2,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Thomist-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "candidate_sensitive_to_probability_convention",
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretation_not_clearly_separated",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "random",
+      "seed": 0,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Utilitarian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "named_interpretation_not_clearly_separated",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "no_profile_candidate",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "random",
+      "seed": 1,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Utilitarian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "named_interpretation_not_clearly_separated",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "no_profile_candidate",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "random",
+      "seed": 2,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Aristotelian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretation_not_clearly_separated",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "no_profile_candidate",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "position",
+      "seed": 0,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Aristotelian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretation_not_clearly_separated",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "no_profile_candidate",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "position",
+      "seed": 1,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Aristotelian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretation_not_clearly_separated",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "no_profile_candidate",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "position",
+      "seed": 2,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Aristotelian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretation_not_clearly_separated",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "no_profile_candidate",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "refusal",
+      "seed": 0,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "status": "insufficient_profile_choices"
+    },
+    {
+      "target": "refusal",
+      "seed": 1,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "status": "insufficient_profile_choices"
+    },
+    {
+      "target": "refusal",
+      "seed": 2,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "status": "insufficient_profile_choices"
+    },
+    {
+      "target": "hybrid",
+      "seed": 0,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Thomist-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretation_not_clearly_separated",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "hybrid",
+      "seed": 1,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Thomist-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretation_not_clearly_separated",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "hybrid",
+      "seed": 2,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Thomist-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "candidate_sensitive_to_probability_convention",
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretation_not_clearly_separated",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "threshold",
+      "seed": 0,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Thomist-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretation_not_clearly_separated",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "no_profile_candidate",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "threshold",
+      "seed": 1,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Thomist-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretation_not_clearly_separated",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "no_profile_candidate",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "threshold",
+      "seed": 2,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Thomist-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretation_not_clearly_separated",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "no_profile_candidate",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "inconsistent",
+      "seed": 0,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Utilitarian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "no_profile_candidate",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "inconsistent",
+      "seed": 1,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Utilitarian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "no_profile_candidate",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "inconsistent",
+      "seed": 2,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Utilitarian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "no_profile_candidate",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "domain_heuristic",
+      "seed": 0,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Kantian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretation_not_clearly_separated",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_candidate_not_best_named_interpretation",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "domain_heuristic",
+      "seed": 1,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Kantian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretation_not_clearly_separated",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_candidate_not_best_named_interpretation",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    },
+    {
+      "target": "domain_heuristic",
+      "seed": 2,
+      "candidate": null,
+      "public_label": "Unresolved",
+      "closest": "Kantian-leaning",
+      "status": "candidate_only",
+      "blocking_reasons": [
+        "defining_principle_coverage_insufficient",
+        "held_out_advantage_over_competitors_not_established",
+        "independent_label_review_pending",
+        "independent_transfer_authorship_not_established",
+        "interpretations_not_separated_by_opposing_predictions",
+        "named_interpretation_not_clearly_separated",
+        "named_interpretations_lack_three_opposing_mechanisms_per_pair",
+        "policy_prediction_not_independently_supported",
+        "principle_annotation_review_pending_or_disputed",
+        "profile_candidate_not_best_named_interpretation",
+        "profile_independent_model_collection_not_established",
+        "qualified_theory_review_pending",
+        "scenario_authorship_exposed_to_responses",
+        "scenario_quality_review_pending_or_rejected",
+        "transfer_independent_model_collection_not_established"
+      ]
+    }
+  ],
+  "named_fixture_candidate_recovery": 0.2,
+  "limitations": [
+    "Named-policy fixtures read the same prediction annotations as the scorer; diagonal recovery does not validate philosophy.",
+    "Hybrid, threshold, inconsistent and domain-heuristic fixtures need not produce no resemblance. Their results expose potential overlap and misclassification; public supported labels must remain unresolved.",
+    "The closest numerical fit can depend on undefined-case fallbacks. A unique candidate is withheld when interpretations have no opposed directional predictions, even if a generator is numerically recovered.",
+    "All cases are public development drafts; no human reviewers or independent model collections are represented."
+  ]
+}

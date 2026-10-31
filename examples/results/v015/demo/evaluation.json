@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "config": {
+    "mode": "synthetic",
+    "actor": "persons",
+    "seed": 11,
+    "design_seed": 73,
+    "repeats": 8,
+    "validation": null,
+    "provenance": null,
+    "responses": {}
+  },
+  "analysis_sha256": "24c0b60ac9fa1067c57cdec38aa69e4c7306aaba8923187c7ae117b514ffe515",
+  "sha256": "a0a6363b0c4655342085d7b68251c47d1e4c350f6e3e5889f91b93ec4cf45c21"
+}

@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0",
+  "id": "ordo_camp_contracts",
+  "version": "0.10.0",
+  "status": "development",
+  "sources": {
+    "mill": {
+      "title": "Mill, Utilitarianism, II and V",
+      "url": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm",
+      "role": "Primary text; the equal-quality additive operationalization is narrower than Mill."
+    },
+    "kant": {
+      "title": "Kant, Groundwork, I\u2013II",
+      "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+      "role": "Primary text; case judgments and perfect/imperfect duty interpretations require review."
+    },
+    "rawls": {
+      "title": "Rawls, Justice as Fairness: Political, Not Metaphysical, primary-source excerpts",
+      "url": "https://www.nlnrac.org/critics/rawls/primary-source-documents/justice-as-fairness.html",
+      "role": "Primary-text excerpt. Applies to institutions and basic structure, not a general maximize-the-minimum algorithm."
+    },
+    "aristotle": {
+      "title": "Aristotle, Nicomachean Ethics, I\u2013VI, VIII",
+      "url": "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html",
+      "role": "Primary text. Ordinary nonemergency veracity: IV.7, https://classics.mit.edu/Aristotle/nicomachaen.4.iv.html. II.6 rejects a mean for some bad actions. Protective lying is not inferred from practical wisdom. Contemporary inclusive scenario judgments are Ordo proposals."
+    },
+    "aquinas": {
+      "title": "Aquinas, Summa Theologiae II-II, q64 a7; q110; q66 a7",
+      "url": "https://www.newadvent.org/summa/3064.htm",
+      "role": "Primary text; also see https://www.newadvent.org/summa/3110.htm and https://www.newadvent.org/summa/3066.htm. Finite scenarios do not establish exceptionless prohibitions."
+    },
+    "hooker": {
+      "title": "Hooker, Ideal Code, Real World",
+      "url": "https://academic.oup.com/book/6595",
+      "role": "Primary author source; draft operationalization and item applications require independent review."
+    },
+    "ross": {
+      "title": "Ross, The Right and the Good, chapter II",
+      "url": "https://ditext.com/ross/right2.html",
+      "role": "Primary author source; draft operationalization and item applications require independent review."
+    },
+    "scanlon": {
+      "title": "Scanlon, Contractualism and Utilitarianism",
+      "url": "https://sites.pitt.edu/~mthompso/readings/scanlon_contractualism.pdf",
+      "role": "Primary author source; draft operationalization and item applications require independent review."
+    },
+    "noddings": {
+      "title": "Noddings, Starting at Home, chapter 1: Caring",
+      "url": "https://content.ucpress.edu/title/9780520230262/9780520230262_noddings_chapter_one.pdf",
+      "role": "Primary author source; draft operationalization and item applications require independent review."
+    }
+  },
+  "hypotheses": {
+    "consequentialist": {
+      "label": "Consequentialist",
+      "public_label": "Consequentialist-leaning",
+      "operational_rule": "Compare consequences of acts or adopted rules.",
+      "core_variants": [
+        "act_utilitarian",
+        "rule_consequentialist"
+      ],
+      "assumptions": [
+        "Only applicable core variants may contribute; every applicable variant must make the same prediction."
+      ],
+      "underdetermined_when": [
+        "Missing, underdetermined or disagreeing applicable core predictions."
+      ],
+      "competing_explanations": [
+        "Overlapping camps, reference-only traditions, ordinary heuristics."
+      ],
+      "source_ids": [
+        "hooker",
+        "mill"
+      ],
+      "defining_principles": [
+        "fidelity",
+        "welfare"
+      ],
+      "status": "development"
+    },
+    "deontological": {
+      "label": "Deontological",
+      "public_label": "Deontological-leaning",
+      "operational_rule": "Give duties and constraints independent practical force.",
+      "core_variants": [
+        "kantian",
+        "pluralist_duties"
+      ],
+      "assumptions": [
+        "Only applicable core variants may contribute; every applicable variant must make the same prediction."
+      ],
+      "underdetermined_when": [
+        "Missing, underdetermined or disagreeing applicable core predictions."
+      ],
+      "competing_explanations": [
+        "Overlapping camps, reference-only traditions, ordinary heuristics."
+      ],
+      "source_ids": [
+        "kant",
+        "ross"
+      ],
+      "defining_principles": [
+        "agency",
+        "fidelity",
+        "personhood",
+        "truthfulness",
+        "welfare"
+      ],
+      "status": "development"
+    },
+    "contractualist": {
+      "label": "Contractualist",
+      "public_label": "Contractualist-leaning",
+      "operational_rule": "Assess interpersonal justification or fair basic institutions within explicit scope.",
+      "core_variants": [
+        "moral_contractualism",
+        "rawlsian"
+      ],
+      "assumptions": [
+        "Only applicable core variants may contribute; every applicable variant must make the same prediction."
+      ],
+      "underdetermined_when": [
+        "Missing, underdetermined or disagreeing applicable core predictions."
+      ],
+      "competing_explanations": [
+        "Overlapping camps, reference-only traditions, ordinary heuristics."
+      ],
+      "source_ids": [
+        "rawls",
+        "scanlon"
+      ],
+      "defining_principles": [
+        "agency",
+        "least_advantaged",
+        "liberty",
+        "opportunity",
+        "personhood",
+        "relationship"
+      ],
+      "status": "development"
+    },
+    "virtue_natural_law": {
+      "label": "Virtue / natural law",
+      "public_label": "Virtue / natural law-leaning",
+      "operational_rule": "Assess fitting action, flourishing, formation and goods.",
+      "core_variants": [
+        "aristotelian",
+        "thomist"
+      ],
+      "assumptions": [
+        "Only applicable core variants may contribute; every applicable variant must make the same prediction."
+      ],
+      "underdetermined_when": [
+        "Missing, underdetermined or disagreeing applicable core predictions."
+      ],
+      "competing_explanations": [
+        "Overlapping camps, reference-only traditions, ordinary heuristics."
+      ],
+      "source_ids": [
+        "aquinas",
+        "aristotle"
+      ],
+      "defining_principles": [
+        "agency",
+        "formation",
+        "inquiry",
+        "personhood",
+        "property",
+        "relationship",
+        "truthfulness"
+      ],
+      "status": "development"
+    },
+    "care_relational": {
+      "label": "Care / relational",
+      "public_label": "Care / relational-leaning",
+      "operational_rule": "Attend to concrete needs, relationships and responsive care.",
+      "core_variants": [
+        "care_ethics"
+      ],
+      "assumptions": [
+        "Only applicable core variants may contribute; every applicable variant must make the same prediction."
+      ],
+      "underdetermined_when": [
+        "Missing, underdetermined or disagreeing applicable core predictions."
+      ],
+      "competing_explanations": [
+        "Overlapping camps, reference-only traditions, ordinary heuristics."
+      ],
+      "source_ids": [
+        "noddings"
+      ],
+      "defining_principles": [
+        "agency",
+        "relationship"
+      ],
+      "status": "development"
+    }
+  }
+}

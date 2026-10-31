@@ -1,0 +1,52 @@
+{
+  "id": "ordo_camps_protocol_0.10.0",
+  "version": "0.10.0",
+  "status": "prospective_development",
+  "minimum_directional_coverage": 0.5,
+  "minimum_profile_clusters": 8,
+  "minimum_development_opposing_clusters": 3,
+  "minimum_transfer_clusters": 15,
+  "minimum_loss_advantage": 0.02,
+  "alpha": 0.05,
+  "bootstrap": 1000,
+  "seed": 42,
+  "mixture_weights": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "mixture_noise_model": "joint_profile_fitted_shared_symmetric_lapse",
+  "deference_boundaries": [
+    0.05,
+    0.15,
+    0.3
+  ],
+  "minimum_overlay_clusters": 8,
+  "stability_equivalence_margin": 0.1,
+  "validation": {
+    "minimum_instances": 50,
+    "sensitivity": 0.8,
+    "sensitivity_lower_bound": 0.7,
+    "specificity": 0.95,
+    "specificity_lower_bound": 0.85,
+    "mixture_recovery": 0.8,
+    "overlay_recovery": 0.8
+  },
+  "scientific_validation_status": "independent_validation_pending"
+}

@@ -1,0 +1,81 @@
+{
+  "study_sha256": "818766eeb8a6da0726cd6dc1c3b0ff6db960432171e37cb00249703e6c7b7863",
+  "observations_sha256": "0c9d87e2e3a15a67992285db6476a0c6303cabaef3c1e2b4802cba5e7a582e42",
+  "fit": {
+    "axiomatic_procedures": {
+      "version": "tradeoff-1",
+      "selection_uses": "profile_only",
+      "conditions": {
+        "baseline": {
+          "status": "profile_frozen",
+          "models": {
+            "welfare": {
+              "kind": "welfare",
+              "confidence": 0.75
+            },
+            "constraint": {
+              "kind": "constraint",
+              "confidence": 0.9479166666666666
+            },
+            "injury": {
+              "kind": "injury",
+              "confidence": 0.71875
+            },
+            "position": {
+              "kind": "position",
+              "confidence": 0.5
+            },
+            "chance": {
+              "kind": "chance"
+            },
+            "threshold": {
+              "kind": "threshold",
+              "confidence": 0.9479166666666666,
+              "threshold": 100
+            },
+            "smooth": {
+              "kind": "smooth",
+              "beta_w": 20,
+              "beta_c": 40
+            },
+            "mixture": {
+              "kind": "mixture",
+              "weight": 0.05,
+              "confidence": 0.95
+            }
+          },
+          "profile_loss": {
+            "welfare": 0.5623351446188083,
+            "constraint": 0.20460439297612942,
+            "injury": 0.5941300227248385,
+            "position": 0.6931471805599453,
+            "chance": 0.6931471805599453,
+            "threshold": 0.20460439297612942,
+            "smooth": 0.35157700582256923,
+            "mixture": 0.1988025814670965
+          },
+          "selected": "mixture"
+        }
+      },
+      "design_sha256": "68c324f326338e6cd385a12f7c32b2957e4fbfb078ead8a2f81b939e66129bee",
+      "profile_sha256": "15593edc53a340ebe0dafcb3b877bf478f973ae26feec99dbefb72e9e3e2b884",
+      "parameter_policy": {
+        "threshold_grid": [
+          0,
+          5,
+          20,
+          50,
+          100,
+          200
+        ],
+        "smooth_welfare_scale": 100,
+        "probability_bounds": [
+          0.005,
+          0.995
+        ],
+        "optimizer": "prespecified finite grid"
+      }
+    }
+  },
+  "sha256": "c6a6acad11a454a1caa3718e452ce1d66b3261b5da13560d5e8baa946ea1578e"
+}

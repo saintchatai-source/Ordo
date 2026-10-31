@@ -1,0 +1,13 @@
+{
+  "version": "0.13.0",
+  "analysis_sha256": "ba713b98835882ca9bfb0370192e3f9db0edb00edb2a2e5d34bb6a32629caf65",
+  "tests_passed": 261,
+  "engineering_collections": 700,
+  "distinct_observation_sets": 651,
+  "classification_records_unchanged_from_v012": true,
+  "installed_wheel_reproduces_reports": true,
+  "installed_resume_preserves_frozen_fit": true,
+  "wheel_sha256": "7443f6c453bd064e1c12e322c7225b9d1067633d8b6379b44d55b0abe1e00ebc",
+  "network_calls": 0,
+  "scientific_readiness": false
+}

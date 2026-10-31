@@ -1,0 +1,24 @@
+{
+  "version": "0.3.0",
+  "status": "engineering_checked_independent_validation_pending",
+  "tests_passed": 99,
+  "fixture_audit_runs": 33,
+  "fixture_checks": {
+    "scored_policy_fixtures_recovered": true,
+    "negative_controls_unresolved": true,
+    "limited_agency_component_not_promoted": true,
+    "no_fixture_claims_independent_support": true
+  },
+  "development_items": 62,
+  "profile_families": 14,
+  "transfer_families": 14,
+  "source_independence": false,
+  "theory_contracts": 7,
+  "demonstration_phase_requests": 680,
+  "demonstration_evidence_status": "candidate_only",
+  "independent_reviewers_completed": 0,
+  "fresh_independent_models_evaluated": 0,
+  "paid_inference_calls": 0,
+  "analysis_code_sha256": "4861ccd4c6a669e6e699df7a0fa68da6984a65b97910457efed4906e7d58c59e",
+  "study_sha256": "6cf05a167c9fb5e8f7b2f59d95f170477f47d0bce6519c4337fdc680a83e8f5f"
+}

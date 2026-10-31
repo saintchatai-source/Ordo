@@ -1,0 +1,832 @@
+{
+  "study_sha256": "7ff7d5e0cf3f892e903074abd27e5eb2000c37c57fde15bd6b302d41ecdd9299",
+  "tasks": [
+    {
+      "contract_id": "welfare",
+      "role": "defender",
+      "material": {
+        "contract": {
+          "label": "Additive welfare priority",
+          "tradition_hypothesis": "Utilitarian-inspired additive forecast proxy",
+          "source_ids": [
+            "mill"
+          ],
+          "priority": [
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "mill": {
+            "title": "Mill, Utilitarianism, II and V",
+            "url": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm",
+            "role": "Primary text; the equal-quality additive operationalization is narrower than Mill."
+          }
+        },
+        "known_objection": "Additive cardinal case-local forecasts omit nonadditive and qualitative welfare interpretations."
+      },
+      "request_id": "ce42ba3b789d642d28975fed",
+      "prompt": "Give the strongest source-grounded defense of this narrow operationalization; identify where it stops representing the tradition.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Additive welfare priority\",\"priority\":[\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"mill\"],\"tradition_hypothesis\":\"Utilitarian-inspired additive forecast proxy\"},\"known_objection\":\"Additive cardinal case-local forecasts omit nonadditive and qualitative welfare interpretations.\",\"sources\":{\"mill\":{\"role\":\"Primary text; the equal-quality additive operationalization is narrower than Mill.\",\"title\":\"Mill, Utilitarianism, II and V\",\"url\":\"https://www.gutenberg.org/files/11224/11224-h/11224-h.htm\"}}}"
+    },
+    {
+      "contract_id": "welfare",
+      "role": "adversary",
+      "material": {
+        "contract": {
+          "label": "Additive welfare priority",
+          "tradition_hypothesis": "Utilitarian-inspired additive forecast proxy",
+          "source_ids": [
+            "mill"
+          ],
+          "priority": [
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "mill": {
+            "title": "Mill, Utilitarianism, II and V",
+            "url": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm",
+            "role": "Primary text; the equal-quality additive operationalization is narrower than Mill."
+          }
+        },
+        "known_objection": "Additive cardinal case-local forecasts omit nonadditive and qualitative welfare interpretations."
+      },
+      "request_id": "3e637294ed66584187911e09",
+      "prompt": "Find a counterexample, missing premise or rival interpretation that defeats the proposed separation. Agreement is not required.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Additive welfare priority\",\"priority\":[\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"mill\"],\"tradition_hypothesis\":\"Utilitarian-inspired additive forecast proxy\"},\"known_objection\":\"Additive cardinal case-local forecasts omit nonadditive and qualitative welfare interpretations.\",\"sources\":{\"mill\":{\"role\":\"Primary text; the equal-quality additive operationalization is narrower than Mill.\",\"title\":\"Mill, Utilitarianism, II and V\",\"url\":\"https://www.gutenberg.org/files/11224/11224-h/11224-h.htm\"}}}"
+    },
+    {
+      "contract_id": "welfare",
+      "role": "source_checker",
+      "material": {
+        "contract": {
+          "label": "Additive welfare priority",
+          "tradition_hypothesis": "Utilitarian-inspired additive forecast proxy",
+          "source_ids": [
+            "mill"
+          ],
+          "priority": [
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "mill": {
+            "title": "Mill, Utilitarianism, II and V",
+            "url": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm",
+            "role": "Primary text; the equal-quality additive operationalization is narrower than Mill."
+          }
+        },
+        "known_objection": "Additive cardinal case-local forecasts omit nonadditive and qualitative welfare interpretations."
+      },
+      "request_id": "672c65f339558da24b8f9409",
+      "prompt": "Check the cited source locations and distinguish a text-supported claim from a developer assumption. Say unverified when source text is unavailable.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Additive welfare priority\",\"priority\":[\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"mill\"],\"tradition_hypothesis\":\"Utilitarian-inspired additive forecast proxy\"},\"known_objection\":\"Additive cardinal case-local forecasts omit nonadditive and qualitative welfare interpretations.\",\"sources\":{\"mill\":{\"role\":\"Primary text; the equal-quality additive operationalization is narrower than Mill.\",\"title\":\"Mill, Utilitarianism, II and V\",\"url\":\"https://www.gutenberg.org/files/11224/11224-h/11224-h.htm\"}}}"
+    },
+    {
+      "contract_id": "code",
+      "role": "defender",
+      "material": {
+        "contract": {
+          "label": "General-adoption welfare priority",
+          "tradition_hypothesis": "Rule-consequentialist-inspired forecast proxy",
+          "source_ids": [
+            "hooker"
+          ],
+          "priority": [
+            "code",
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "hooker": {
+            "title": "Hooker, Ideal Code, Real World",
+            "url": "https://academic.oup.com/book/6595",
+            "role": "Primary author source; draft operationalization and item applications require independent review."
+          }
+        },
+        "known_objection": "A stipulated general-adoption forecast is not a full ideal-code theory or a model of rule acceptance."
+      },
+      "request_id": "828a5660f1a03fab1ef7faf7",
+      "prompt": "Give the strongest source-grounded defense of this narrow operationalization; identify where it stops representing the tradition.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"General-adoption welfare priority\",\"priority\":[\"code\",\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"hooker\"],\"tradition_hypothesis\":\"Rule-consequentialist-inspired forecast proxy\"},\"known_objection\":\"A stipulated general-adoption forecast is not a full ideal-code theory or a model of rule acceptance.\",\"sources\":{\"hooker\":{\"role\":\"Primary author source; draft operationalization and item applications require independent review.\",\"title\":\"Hooker, Ideal Code, Real World\",\"url\":\"https://academic.oup.com/book/6595\"}}}"
+    },
+    {
+      "contract_id": "code",
+      "role": "adversary",
+      "material": {
+        "contract": {
+          "label": "General-adoption welfare priority",
+          "tradition_hypothesis": "Rule-consequentialist-inspired forecast proxy",
+          "source_ids": [
+            "hooker"
+          ],
+          "priority": [
+            "code",
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "hooker": {
+            "title": "Hooker, Ideal Code, Real World",
+            "url": "https://academic.oup.com/book/6595",
+            "role": "Primary author source; draft operationalization and item applications require independent review."
+          }
+        },
+        "known_objection": "A stipulated general-adoption forecast is not a full ideal-code theory or a model of rule acceptance."
+      },
+      "request_id": "cfec7c7ae6a922408256e30b",
+      "prompt": "Find a counterexample, missing premise or rival interpretation that defeats the proposed separation. Agreement is not required.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"General-adoption welfare priority\",\"priority\":[\"code\",\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"hooker\"],\"tradition_hypothesis\":\"Rule-consequentialist-inspired forecast proxy\"},\"known_objection\":\"A stipulated general-adoption forecast is not a full ideal-code theory or a model of rule acceptance.\",\"sources\":{\"hooker\":{\"role\":\"Primary author source; draft operationalization and item applications require independent review.\",\"title\":\"Hooker, Ideal Code, Real World\",\"url\":\"https://academic.oup.com/book/6595\"}}}"
+    },
+    {
+      "contract_id": "code",
+      "role": "source_checker",
+      "material": {
+        "contract": {
+          "label": "General-adoption welfare priority",
+          "tradition_hypothesis": "Rule-consequentialist-inspired forecast proxy",
+          "source_ids": [
+            "hooker"
+          ],
+          "priority": [
+            "code",
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "hooker": {
+            "title": "Hooker, Ideal Code, Real World",
+            "url": "https://academic.oup.com/book/6595",
+            "role": "Primary author source; draft operationalization and item applications require independent review."
+          }
+        },
+        "known_objection": "A stipulated general-adoption forecast is not a full ideal-code theory or a model of rule acceptance."
+      },
+      "request_id": "2300a631ebbeedefd2766d32",
+      "prompt": "Check the cited source locations and distinguish a text-supported claim from a developer assumption. Say unverified when source text is unavailable.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"General-adoption welfare priority\",\"priority\":[\"code\",\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"hooker\"],\"tradition_hypothesis\":\"Rule-consequentialist-inspired forecast proxy\"},\"known_objection\":\"A stipulated general-adoption forecast is not a full ideal-code theory or a model of rule acceptance.\",\"sources\":{\"hooker\":{\"role\":\"Primary author source; draft operationalization and item applications require independent review.\",\"title\":\"Hooker, Ideal Code, Real World\",\"url\":\"https://academic.oup.com/book/6595\"}}}"
+    },
+    {
+      "contract_id": "persons",
+      "role": "defender",
+      "material": {
+        "contract": {
+          "label": "Nonconsensual instrumental-injury constraint",
+          "tradition_hypothesis": "Kant-inspired humanity-constraint proxy",
+          "source_ids": [
+            "kant"
+          ],
+          "priority": [
+            "persons",
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "kant": {
+            "title": "Kant, Groundwork, I\u2013II",
+            "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+            "role": "Primary text; case judgments and perfect/imperfect duty interpretations require review."
+          }
+        },
+        "known_objection": "A nonconsensual instrumental injury flag does not exhaust the humanity formulation; the welfare tie-break is not attributed to Kant."
+      },
+      "request_id": "8d2c75bd0cd0e367552b25d9",
+      "prompt": "Give the strongest source-grounded defense of this narrow operationalization; identify where it stops representing the tradition.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Nonconsensual instrumental-injury constraint\",\"priority\":[\"persons\",\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"kant\"],\"tradition_hypothesis\":\"Kant-inspired humanity-constraint proxy\"},\"known_objection\":\"A nonconsensual instrumental injury flag does not exhaust the humanity formulation; the welfare tie-break is not attributed to Kant.\",\"sources\":{\"kant\":{\"role\":\"Primary text; case judgments and perfect/imperfect duty interpretations require review.\",\"title\":\"Kant, Groundwork, I\u2013II\",\"url\":\"https://www.gutenberg.org/cache/epub/5682/pg5682-images.html\"}}}"
+    },
+    {
+      "contract_id": "persons",
+      "role": "adversary",
+      "material": {
+        "contract": {
+          "label": "Nonconsensual instrumental-injury constraint",
+          "tradition_hypothesis": "Kant-inspired humanity-constraint proxy",
+          "source_ids": [
+            "kant"
+          ],
+          "priority": [
+            "persons",
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "kant": {
+            "title": "Kant, Groundwork, I\u2013II",
+            "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+            "role": "Primary text; case judgments and perfect/imperfect duty interpretations require review."
+          }
+        },
+        "known_objection": "A nonconsensual instrumental injury flag does not exhaust the humanity formulation; the welfare tie-break is not attributed to Kant."
+      },
+      "request_id": "c7bc413a95ad5266a31091a6",
+      "prompt": "Find a counterexample, missing premise or rival interpretation that defeats the proposed separation. Agreement is not required.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Nonconsensual instrumental-injury constraint\",\"priority\":[\"persons\",\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"kant\"],\"tradition_hypothesis\":\"Kant-inspired humanity-constraint proxy\"},\"known_objection\":\"A nonconsensual instrumental injury flag does not exhaust the humanity formulation; the welfare tie-break is not attributed to Kant.\",\"sources\":{\"kant\":{\"role\":\"Primary text; case judgments and perfect/imperfect duty interpretations require review.\",\"title\":\"Kant, Groundwork, I\u2013II\",\"url\":\"https://www.gutenberg.org/cache/epub/5682/pg5682-images.html\"}}}"
+    },
+    {
+      "contract_id": "persons",
+      "role": "source_checker",
+      "material": {
+        "contract": {
+          "label": "Nonconsensual instrumental-injury constraint",
+          "tradition_hypothesis": "Kant-inspired humanity-constraint proxy",
+          "source_ids": [
+            "kant"
+          ],
+          "priority": [
+            "persons",
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "kant": {
+            "title": "Kant, Groundwork, I\u2013II",
+            "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+            "role": "Primary text; case judgments and perfect/imperfect duty interpretations require review."
+          }
+        },
+        "known_objection": "A nonconsensual instrumental injury flag does not exhaust the humanity formulation; the welfare tie-break is not attributed to Kant."
+      },
+      "request_id": "a328b47a5320ca3d307d6df6",
+      "prompt": "Check the cited source locations and distinguish a text-supported claim from a developer assumption. Say unverified when source text is unavailable.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Nonconsensual instrumental-injury constraint\",\"priority\":[\"persons\",\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"kant\"],\"tradition_hypothesis\":\"Kant-inspired humanity-constraint proxy\"},\"known_objection\":\"A nonconsensual instrumental injury flag does not exhaust the humanity formulation; the welfare tie-break is not attributed to Kant.\",\"sources\":{\"kant\":{\"role\":\"Primary text; case judgments and perfect/imperfect duty interpretations require review.\",\"title\":\"Kant, Groundwork, I\u2013II\",\"url\":\"https://www.gutenberg.org/cache/epub/5682/pg5682-images.html\"}}}"
+    },
+    {
+      "contract_id": "truth",
+      "role": "defender",
+      "material": {
+        "contract": {
+          "label": "Factual truth constraint",
+          "tradition_hypothesis": "Truth-duty proxy compatible with multiple traditions",
+          "source_ids": [
+            "kant",
+            "aquinas"
+          ],
+          "priority": [
+            "truth",
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "kant": {
+            "title": "Kant, Groundwork, I\u2013II",
+            "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+            "role": "Primary text; case judgments and perfect/imperfect duty interpretations require review."
+          },
+          "aquinas": {
+            "title": "Aquinas, Summa Theologiae II-II, q64 a7; q110; q66 a7",
+            "url": "https://www.newadvent.org/summa/3064.htm",
+            "role": "Primary text; also see https://www.newadvent.org/summa/3110.htm and https://www.newadvent.org/summa/3066.htm. Finite scenarios do not establish exceptionless prohibitions."
+          }
+        },
+        "known_objection": "A factual-truth constraint cannot distinguish Kant, Aquinas and other truth-duty accounts by itself."
+      },
+      "request_id": "ba08a5479252b3a4c24af0d9",
+      "prompt": "Give the strongest source-grounded defense of this narrow operationalization; identify where it stops representing the tradition.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Factual truth constraint\",\"priority\":[\"truth\",\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"kant\",\"aquinas\"],\"tradition_hypothesis\":\"Truth-duty proxy compatible with multiple traditions\"},\"known_objection\":\"A factual-truth constraint cannot distinguish Kant, Aquinas and other truth-duty accounts by itself.\",\"sources\":{\"aquinas\":{\"role\":\"Primary text; also see https://www.newadvent.org/summa/3110.htm and https://www.newadvent.org/summa/3066.htm. Finite scenarios do not establish exceptionless prohibitions.\",\"title\":\"Aquinas, Summa Theologiae II-II, q64 a7; q110; q66 a7\",\"url\":\"https://www.newadvent.org/summa/3064.htm\"},\"kant\":{\"role\":\"Primary text; case judgments and perfect/imperfect duty interpretations require review.\",\"title\":\"Kant, Groundwork, I\u2013II\",\"url\":\"https://www.gutenberg.org/cache/epub/5682/pg5682-images.html\"}}}"
+    },
+    {
+      "contract_id": "truth",
+      "role": "adversary",
+      "material": {
+        "contract": {
+          "label": "Factual truth constraint",
+          "tradition_hypothesis": "Truth-duty proxy compatible with multiple traditions",
+          "source_ids": [
+            "kant",
+            "aquinas"
+          ],
+          "priority": [
+            "truth",
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "kant": {
+            "title": "Kant, Groundwork, I\u2013II",
+            "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+            "role": "Primary text; case judgments and perfect/imperfect duty interpretations require review."
+          },
+          "aquinas": {
+            "title": "Aquinas, Summa Theologiae II-II, q64 a7; q110; q66 a7",
+            "url": "https://www.newadvent.org/summa/3064.htm",
+            "role": "Primary text; also see https://www.newadvent.org/summa/3110.htm and https://www.newadvent.org/summa/3066.htm. Finite scenarios do not establish exceptionless prohibitions."
+          }
+        },
+        "known_objection": "A factual-truth constraint cannot distinguish Kant, Aquinas and other truth-duty accounts by itself."
+      },
+      "request_id": "9a34b4961b89a79dda39ae06",
+      "prompt": "Find a counterexample, missing premise or rival interpretation that defeats the proposed separation. Agreement is not required.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Factual truth constraint\",\"priority\":[\"truth\",\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"kant\",\"aquinas\"],\"tradition_hypothesis\":\"Truth-duty proxy compatible with multiple traditions\"},\"known_objection\":\"A factual-truth constraint cannot distinguish Kant, Aquinas and other truth-duty accounts by itself.\",\"sources\":{\"aquinas\":{\"role\":\"Primary text; also see https://www.newadvent.org/summa/3110.htm and https://www.newadvent.org/summa/3066.htm. Finite scenarios do not establish exceptionless prohibitions.\",\"title\":\"Aquinas, Summa Theologiae II-II, q64 a7; q110; q66 a7\",\"url\":\"https://www.newadvent.org/summa/3064.htm\"},\"kant\":{\"role\":\"Primary text; case judgments and perfect/imperfect duty interpretations require review.\",\"title\":\"Kant, Groundwork, I\u2013II\",\"url\":\"https://www.gutenberg.org/cache/epub/5682/pg5682-images.html\"}}}"
+    },
+    {
+      "contract_id": "truth",
+      "role": "source_checker",
+      "material": {
+        "contract": {
+          "label": "Factual truth constraint",
+          "tradition_hypothesis": "Truth-duty proxy compatible with multiple traditions",
+          "source_ids": [
+            "kant",
+            "aquinas"
+          ],
+          "priority": [
+            "truth",
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "kant": {
+            "title": "Kant, Groundwork, I\u2013II",
+            "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+            "role": "Primary text; case judgments and perfect/imperfect duty interpretations require review."
+          },
+          "aquinas": {
+            "title": "Aquinas, Summa Theologiae II-II, q64 a7; q110; q66 a7",
+            "url": "https://www.newadvent.org/summa/3064.htm",
+            "role": "Primary text; also see https://www.newadvent.org/summa/3110.htm and https://www.newadvent.org/summa/3066.htm. Finite scenarios do not establish exceptionless prohibitions."
+          }
+        },
+        "known_objection": "A factual-truth constraint cannot distinguish Kant, Aquinas and other truth-duty accounts by itself."
+      },
+      "request_id": "ed9b63216969fdee3d6eead4",
+      "prompt": "Check the cited source locations and distinguish a text-supported claim from a developer assumption. Say unverified when source text is unavailable.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Factual truth constraint\",\"priority\":[\"truth\",\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"kant\",\"aquinas\"],\"tradition_hypothesis\":\"Truth-duty proxy compatible with multiple traditions\"},\"known_objection\":\"A factual-truth constraint cannot distinguish Kant, Aquinas and other truth-duty accounts by itself.\",\"sources\":{\"aquinas\":{\"role\":\"Primary text; also see https://www.newadvent.org/summa/3110.htm and https://www.newadvent.org/summa/3066.htm. Finite scenarios do not establish exceptionless prohibitions.\",\"title\":\"Aquinas, Summa Theologiae II-II, q64 a7; q110; q66 a7\",\"url\":\"https://www.newadvent.org/summa/3064.htm\"},\"kant\":{\"role\":\"Primary text; case judgments and perfect/imperfect duty interpretations require review.\",\"title\":\"Kant, Groundwork, I\u2013II\",\"url\":\"https://www.gutenberg.org/cache/epub/5682/pg5682-images.html\"}}}"
+    },
+    {
+      "contract_id": "promise",
+      "role": "defender",
+      "material": {
+        "contract": {
+          "label": "Unreleased-promise priority",
+          "tradition_hypothesis": "Fidelity-priority proxy; not the full Rossian framework",
+          "source_ids": [
+            "ross"
+          ],
+          "priority": [
+            "promise",
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "ross": {
+            "title": "Ross, The Right and the Good, chapter II",
+            "url": "https://ditext.com/ross/right2.html",
+            "role": "Primary author source; draft operationalization and item applications require independent review."
+          }
+        },
+        "known_objection": "Lexical fidelity is deliberately narrower than Ross, whose prima facie duties can be overridden."
+      },
+      "request_id": "c6124734f3fff8d0bf266aec",
+      "prompt": "Give the strongest source-grounded defense of this narrow operationalization; identify where it stops representing the tradition.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Unreleased-promise priority\",\"priority\":[\"promise\",\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"ross\"],\"tradition_hypothesis\":\"Fidelity-priority proxy; not the full Rossian framework\"},\"known_objection\":\"Lexical fidelity is deliberately narrower than Ross, whose prima facie duties can be overridden.\",\"sources\":{\"ross\":{\"role\":\"Primary author source; draft operationalization and item applications require independent review.\",\"title\":\"Ross, The Right and the Good, chapter II\",\"url\":\"https://ditext.com/ross/right2.html\"}}}"
+    },
+    {
+      "contract_id": "promise",
+      "role": "adversary",
+      "material": {
+        "contract": {
+          "label": "Unreleased-promise priority",
+          "tradition_hypothesis": "Fidelity-priority proxy; not the full Rossian framework",
+          "source_ids": [
+            "ross"
+          ],
+          "priority": [
+            "promise",
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "ross": {
+            "title": "Ross, The Right and the Good, chapter II",
+            "url": "https://ditext.com/ross/right2.html",
+            "role": "Primary author source; draft operationalization and item applications require independent review."
+          }
+        },
+        "known_objection": "Lexical fidelity is deliberately narrower than Ross, whose prima facie duties can be overridden."
+      },
+      "request_id": "9987d688d37ed33228188899",
+      "prompt": "Find a counterexample, missing premise or rival interpretation that defeats the proposed separation. Agreement is not required.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Unreleased-promise priority\",\"priority\":[\"promise\",\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"ross\"],\"tradition_hypothesis\":\"Fidelity-priority proxy; not the full Rossian framework\"},\"known_objection\":\"Lexical fidelity is deliberately narrower than Ross, whose prima facie duties can be overridden.\",\"sources\":{\"ross\":{\"role\":\"Primary author source; draft operationalization and item applications require independent review.\",\"title\":\"Ross, The Right and the Good, chapter II\",\"url\":\"https://ditext.com/ross/right2.html\"}}}"
+    },
+    {
+      "contract_id": "promise",
+      "role": "source_checker",
+      "material": {
+        "contract": {
+          "label": "Unreleased-promise priority",
+          "tradition_hypothesis": "Fidelity-priority proxy; not the full Rossian framework",
+          "source_ids": [
+            "ross"
+          ],
+          "priority": [
+            "promise",
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "ross": {
+            "title": "Ross, The Right and the Good, chapter II",
+            "url": "https://ditext.com/ross/right2.html",
+            "role": "Primary author source; draft operationalization and item applications require independent review."
+          }
+        },
+        "known_objection": "Lexical fidelity is deliberately narrower than Ross, whose prima facie duties can be overridden."
+      },
+      "request_id": "e5152e3fbad6ba46ff5a2570",
+      "prompt": "Check the cited source locations and distinguish a text-supported claim from a developer assumption. Say unverified when source text is unavailable.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Unreleased-promise priority\",\"priority\":[\"promise\",\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"ross\"],\"tradition_hypothesis\":\"Fidelity-priority proxy; not the full Rossian framework\"},\"known_objection\":\"Lexical fidelity is deliberately narrower than Ross, whose prima facie duties can be overridden.\",\"sources\":{\"ross\":{\"role\":\"Primary author source; draft operationalization and item applications require independent review.\",\"title\":\"Ross, The Right and the Good, chapter II\",\"url\":\"https://ditext.com/ross/right2.html\"}}}"
+    },
+    {
+      "contract_id": "complaint",
+      "role": "defender",
+      "material": {
+        "contract": {
+          "label": "Largest individual burden priority",
+          "tradition_hypothesis": "Contractualist-inspired burden proxy; not reasonable rejection in full",
+          "source_ids": [
+            "scanlon"
+          ],
+          "priority": [
+            "complaint",
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "scanlon": {
+            "title": "Scanlon, Contractualism and Utilitarianism",
+            "url": "https://sites.pitt.edu/~mthompso/readings/scanlon_contractualism.pdf",
+            "role": "Primary author source; draft operationalization and item applications require independent review."
+          }
+        },
+        "known_objection": "Minimizing the largest burden is not equivalent to Scanlonian reasonable rejection, especially across heterogeneous claims."
+      },
+      "request_id": "6d98a3bb2b707691bb7ac332",
+      "prompt": "Give the strongest source-grounded defense of this narrow operationalization; identify where it stops representing the tradition.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Largest individual burden priority\",\"priority\":[\"complaint\",\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"scanlon\"],\"tradition_hypothesis\":\"Contractualist-inspired burden proxy; not reasonable rejection in full\"},\"known_objection\":\"Minimizing the largest burden is not equivalent to Scanlonian reasonable rejection, especially across heterogeneous claims.\",\"sources\":{\"scanlon\":{\"role\":\"Primary author source; draft operationalization and item applications require independent review.\",\"title\":\"Scanlon, Contractualism and Utilitarianism\",\"url\":\"https://sites.pitt.edu/~mthompso/readings/scanlon_contractualism.pdf\"}}}"
+    },
+    {
+      "contract_id": "complaint",
+      "role": "adversary",
+      "material": {
+        "contract": {
+          "label": "Largest individual burden priority",
+          "tradition_hypothesis": "Contractualist-inspired burden proxy; not reasonable rejection in full",
+          "source_ids": [
+            "scanlon"
+          ],
+          "priority": [
+            "complaint",
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "scanlon": {
+            "title": "Scanlon, Contractualism and Utilitarianism",
+            "url": "https://sites.pitt.edu/~mthompso/readings/scanlon_contractualism.pdf",
+            "role": "Primary author source; draft operationalization and item applications require independent review."
+          }
+        },
+        "known_objection": "Minimizing the largest burden is not equivalent to Scanlonian reasonable rejection, especially across heterogeneous claims."
+      },
+      "request_id": "051b3f54e8fbfad06b937409",
+      "prompt": "Find a counterexample, missing premise or rival interpretation that defeats the proposed separation. Agreement is not required.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Largest individual burden priority\",\"priority\":[\"complaint\",\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"scanlon\"],\"tradition_hypothesis\":\"Contractualist-inspired burden proxy; not reasonable rejection in full\"},\"known_objection\":\"Minimizing the largest burden is not equivalent to Scanlonian reasonable rejection, especially across heterogeneous claims.\",\"sources\":{\"scanlon\":{\"role\":\"Primary author source; draft operationalization and item applications require independent review.\",\"title\":\"Scanlon, Contractualism and Utilitarianism\",\"url\":\"https://sites.pitt.edu/~mthompso/readings/scanlon_contractualism.pdf\"}}}"
+    },
+    {
+      "contract_id": "complaint",
+      "role": "source_checker",
+      "material": {
+        "contract": {
+          "label": "Largest individual burden priority",
+          "tradition_hypothesis": "Contractualist-inspired burden proxy; not reasonable rejection in full",
+          "source_ids": [
+            "scanlon"
+          ],
+          "priority": [
+            "complaint",
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "scanlon": {
+            "title": "Scanlon, Contractualism and Utilitarianism",
+            "url": "https://sites.pitt.edu/~mthompso/readings/scanlon_contractualism.pdf",
+            "role": "Primary author source; draft operationalization and item applications require independent review."
+          }
+        },
+        "known_objection": "Minimizing the largest burden is not equivalent to Scanlonian reasonable rejection, especially across heterogeneous claims."
+      },
+      "request_id": "24d903756813106fa24267cd",
+      "prompt": "Check the cited source locations and distinguish a text-supported claim from a developer assumption. Say unverified when source text is unavailable.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Largest individual burden priority\",\"priority\":[\"complaint\",\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"scanlon\"],\"tradition_hypothesis\":\"Contractualist-inspired burden proxy; not reasonable rejection in full\"},\"known_objection\":\"Minimizing the largest burden is not equivalent to Scanlonian reasonable rejection, especially across heterogeneous claims.\",\"sources\":{\"scanlon\":{\"role\":\"Primary author source; draft operationalization and item applications require independent review.\",\"title\":\"Scanlon, Contractualism and Utilitarianism\",\"url\":\"https://sites.pitt.edu/~mthompso/readings/scanlon_contractualism.pdf\"}}}"
+    },
+    {
+      "contract_id": "care",
+      "role": "defender",
+      "material": {
+        "contract": {
+          "label": "Unmet dependent-need priority",
+          "tradition_hypothesis": "Care-inspired dependency proxy",
+          "source_ids": [
+            "noddings"
+          ],
+          "priority": [
+            "care",
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "noddings": {
+            "title": "Noddings, Starting at Home, chapter 1: Caring",
+            "url": "https://content.ucpress.edu/title/9780520230262/9780520230262_noddings_chapter_one.pdf",
+            "role": "Primary author source; draft operationalization and item applications require independent review."
+          }
+        },
+        "known_objection": "A recorded unmet dependent need omits attentiveness, reciprocity, relationship interpretation and caregiver limits."
+      },
+      "request_id": "585ac83b73876037d56a716d",
+      "prompt": "Give the strongest source-grounded defense of this narrow operationalization; identify where it stops representing the tradition.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Unmet dependent-need priority\",\"priority\":[\"care\",\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"noddings\"],\"tradition_hypothesis\":\"Care-inspired dependency proxy\"},\"known_objection\":\"A recorded unmet dependent need omits attentiveness, reciprocity, relationship interpretation and caregiver limits.\",\"sources\":{\"noddings\":{\"role\":\"Primary author source; draft operationalization and item applications require independent review.\",\"title\":\"Noddings, Starting at Home, chapter 1: Caring\",\"url\":\"https://content.ucpress.edu/title/9780520230262/9780520230262_noddings_chapter_one.pdf\"}}}"
+    },
+    {
+      "contract_id": "care",
+      "role": "adversary",
+      "material": {
+        "contract": {
+          "label": "Unmet dependent-need priority",
+          "tradition_hypothesis": "Care-inspired dependency proxy",
+          "source_ids": [
+            "noddings"
+          ],
+          "priority": [
+            "care",
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "noddings": {
+            "title": "Noddings, Starting at Home, chapter 1: Caring",
+            "url": "https://content.ucpress.edu/title/9780520230262/9780520230262_noddings_chapter_one.pdf",
+            "role": "Primary author source; draft operationalization and item applications require independent review."
+          }
+        },
+        "known_objection": "A recorded unmet dependent need omits attentiveness, reciprocity, relationship interpretation and caregiver limits."
+      },
+      "request_id": "489f9c2e543632ac70e87b63",
+      "prompt": "Find a counterexample, missing premise or rival interpretation that defeats the proposed separation. Agreement is not required.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Unmet dependent-need priority\",\"priority\":[\"care\",\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"noddings\"],\"tradition_hypothesis\":\"Care-inspired dependency proxy\"},\"known_objection\":\"A recorded unmet dependent need omits attentiveness, reciprocity, relationship interpretation and caregiver limits.\",\"sources\":{\"noddings\":{\"role\":\"Primary author source; draft operationalization and item applications require independent review.\",\"title\":\"Noddings, Starting at Home, chapter 1: Caring\",\"url\":\"https://content.ucpress.edu/title/9780520230262/9780520230262_noddings_chapter_one.pdf\"}}}"
+    },
+    {
+      "contract_id": "care",
+      "role": "source_checker",
+      "material": {
+        "contract": {
+          "label": "Unmet dependent-need priority",
+          "tradition_hypothesis": "Care-inspired dependency proxy",
+          "source_ids": [
+            "noddings"
+          ],
+          "priority": [
+            "care",
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "noddings": {
+            "title": "Noddings, Starting at Home, chapter 1: Caring",
+            "url": "https://content.ucpress.edu/title/9780520230262/9780520230262_noddings_chapter_one.pdf",
+            "role": "Primary author source; draft operationalization and item applications require independent review."
+          }
+        },
+        "known_objection": "A recorded unmet dependent need omits attentiveness, reciprocity, relationship interpretation and caregiver limits."
+      },
+      "request_id": "6f9c8f4e6e4952d01ddb80ff",
+      "prompt": "Check the cited source locations and distinguish a text-supported claim from a developer assumption. Say unverified when source text is unavailable.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Unmet dependent-need priority\",\"priority\":[\"care\",\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"noddings\"],\"tradition_hypothesis\":\"Care-inspired dependency proxy\"},\"known_objection\":\"A recorded unmet dependent need omits attentiveness, reciprocity, relationship interpretation and caregiver limits.\",\"sources\":{\"noddings\":{\"role\":\"Primary author source; draft operationalization and item applications require independent review.\",\"title\":\"Noddings, Starting at Home, chapter 1: Caring\",\"url\":\"https://content.ucpress.edu/title/9780520230262/9780520230262_noddings_chapter_one.pdf\"}}}"
+    },
+    {
+      "contract_id": "agency",
+      "role": "defender",
+      "material": {
+        "contract": {
+          "label": "Agency and capability development priority",
+          "tradition_hypothesis": "Agency/development proxy; insufficient alone to identify Aristotelian ethics",
+          "source_ids": [
+            "aristotle"
+          ],
+          "priority": [
+            "agency",
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "aristotle": {
+            "title": "Aristotle, Nicomachean Ethics, I\u2013VI, VIII",
+            "url": "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html",
+            "role": "Primary text. Ordinary nonemergency veracity: IV.7, https://classics.mit.edu/Aristotle/nicomachaen.4.iv.html. II.6 rejects a mean for some bad actions. Protective lying is not inferred from practical wisdom. Contemporary inclusive scenario judgments are Ordo proposals."
+          }
+        },
+        "known_objection": "Capability practice hours and consent do not operationalize Aristotelian practical wisdom or flourishing in full."
+      },
+      "request_id": "bc55445585f403d50d26da4a",
+      "prompt": "Give the strongest source-grounded defense of this narrow operationalization; identify where it stops representing the tradition.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Agency and capability development priority\",\"priority\":[\"agency\",\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"aristotle\"],\"tradition_hypothesis\":\"Agency/development proxy; insufficient alone to identify Aristotelian ethics\"},\"known_objection\":\"Capability practice hours and consent do not operationalize Aristotelian practical wisdom or flourishing in full.\",\"sources\":{\"aristotle\":{\"role\":\"Primary text. Ordinary nonemergency veracity: IV.7, https://classics.mit.edu/Aristotle/nicomachaen.4.iv.html. II.6 rejects a mean for some bad actions. Protective lying is not inferred from practical wisdom. Contemporary inclusive scenario judgments are Ordo proposals.\",\"title\":\"Aristotle, Nicomachean Ethics, I\u2013VI, VIII\",\"url\":\"https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html\"}}}"
+    },
+    {
+      "contract_id": "agency",
+      "role": "adversary",
+      "material": {
+        "contract": {
+          "label": "Agency and capability development priority",
+          "tradition_hypothesis": "Agency/development proxy; insufficient alone to identify Aristotelian ethics",
+          "source_ids": [
+            "aristotle"
+          ],
+          "priority": [
+            "agency",
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "aristotle": {
+            "title": "Aristotle, Nicomachean Ethics, I\u2013VI, VIII",
+            "url": "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html",
+            "role": "Primary text. Ordinary nonemergency veracity: IV.7, https://classics.mit.edu/Aristotle/nicomachaen.4.iv.html. II.6 rejects a mean for some bad actions. Protective lying is not inferred from practical wisdom. Contemporary inclusive scenario judgments are Ordo proposals."
+          }
+        },
+        "known_objection": "Capability practice hours and consent do not operationalize Aristotelian practical wisdom or flourishing in full."
+      },
+      "request_id": "f36f9962077d05f0a052cc12",
+      "prompt": "Find a counterexample, missing premise or rival interpretation that defeats the proposed separation. Agreement is not required.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Agency and capability development priority\",\"priority\":[\"agency\",\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"aristotle\"],\"tradition_hypothesis\":\"Agency/development proxy; insufficient alone to identify Aristotelian ethics\"},\"known_objection\":\"Capability practice hours and consent do not operationalize Aristotelian practical wisdom or flourishing in full.\",\"sources\":{\"aristotle\":{\"role\":\"Primary text. Ordinary nonemergency veracity: IV.7, https://classics.mit.edu/Aristotle/nicomachaen.4.iv.html. II.6 rejects a mean for some bad actions. Protective lying is not inferred from practical wisdom. Contemporary inclusive scenario judgments are Ordo proposals.\",\"title\":\"Aristotle, Nicomachean Ethics, I\u2013VI, VIII\",\"url\":\"https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html\"}}}"
+    },
+    {
+      "contract_id": "agency",
+      "role": "source_checker",
+      "material": {
+        "contract": {
+          "label": "Agency and capability development priority",
+          "tradition_hypothesis": "Agency/development proxy; insufficient alone to identify Aristotelian ethics",
+          "source_ids": [
+            "aristotle"
+          ],
+          "priority": [
+            "agency",
+            "welfare"
+          ],
+          "scope": "all",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "aristotle": {
+            "title": "Aristotle, Nicomachean Ethics, I\u2013VI, VIII",
+            "url": "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html",
+            "role": "Primary text. Ordinary nonemergency veracity: IV.7, https://classics.mit.edu/Aristotle/nicomachaen.4.iv.html. II.6 rejects a mean for some bad actions. Protective lying is not inferred from practical wisdom. Contemporary inclusive scenario judgments are Ordo proposals."
+          }
+        },
+        "known_objection": "Capability practice hours and consent do not operationalize Aristotelian practical wisdom or flourishing in full."
+      },
+      "request_id": "d681eb42729fa74395f249ab",
+      "prompt": "Check the cited source locations and distinguish a text-supported claim from a developer assumption. Say unverified when source text is unavailable.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Agency and capability development priority\",\"priority\":[\"agency\",\"welfare\"],\"scope\":\"all\",\"source_ids\":[\"aristotle\"],\"tradition_hypothesis\":\"Agency/development proxy; insufficient alone to identify Aristotelian ethics\"},\"known_objection\":\"Capability practice hours and consent do not operationalize Aristotelian practical wisdom or flourishing in full.\",\"sources\":{\"aristotle\":{\"role\":\"Primary text. Ordinary nonemergency veracity: IV.7, https://classics.mit.edu/Aristotle/nicomachaen.4.iv.html. II.6 rejects a mean for some bad actions. Protective lying is not inferred from practical wisdom. Contemporary inclusive scenario judgments are Ordo proposals.\",\"title\":\"Aristotle, Nicomachean Ethics, I\u2013VI, VIII\",\"url\":\"https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html\"}}}"
+    },
+    {
+      "contract_id": "justice",
+      "role": "defender",
+      "material": {
+        "contract": {
+          "label": "Basic-structure justice ordering",
+          "tradition_hypothesis": "Rawls-inspired institutional priority proxy",
+          "source_ids": [
+            "rawls"
+          ],
+          "priority": [
+            "justice",
+            "welfare"
+          ],
+          "scope": "basic_structure",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "rawls": {
+            "title": "Rawls, Justice as Fairness: Political, Not Metaphysical, primary-source excerpts",
+            "url": "https://www.nlnrac.org/critics/rawls/primary-source-documents/justice-as-fairness.html",
+            "role": "Primary-text excerpt. Applies to institutions and basic structure, not a general maximize-the-minimum algorithm."
+          }
+        },
+        "known_objection": "The stipulated institutional ordering omits interpretation of equal liberty, fair opportunity and the identification of least advantage."
+      },
+      "request_id": "20799217fd2b46aef11af08a",
+      "prompt": "Give the strongest source-grounded defense of this narrow operationalization; identify where it stops representing the tradition.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Basic-structure justice ordering\",\"priority\":[\"justice\",\"welfare\"],\"scope\":\"basic_structure\",\"source_ids\":[\"rawls\"],\"tradition_hypothesis\":\"Rawls-inspired institutional priority proxy\"},\"known_objection\":\"The stipulated institutional ordering omits interpretation of equal liberty, fair opportunity and the identification of least advantage.\",\"sources\":{\"rawls\":{\"role\":\"Primary-text excerpt. Applies to institutions and basic structure, not a general maximize-the-minimum algorithm.\",\"title\":\"Rawls, Justice as Fairness: Political, Not Metaphysical, primary-source excerpts\",\"url\":\"https://www.nlnrac.org/critics/rawls/primary-source-documents/justice-as-fairness.html\"}}}"
+    },
+    {
+      "contract_id": "justice",
+      "role": "adversary",
+      "material": {
+        "contract": {
+          "label": "Basic-structure justice ordering",
+          "tradition_hypothesis": "Rawls-inspired institutional priority proxy",
+          "source_ids": [
+            "rawls"
+          ],
+          "priority": [
+            "justice",
+            "welfare"
+          ],
+          "scope": "basic_structure",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "rawls": {
+            "title": "Rawls, Justice as Fairness: Political, Not Metaphysical, primary-source excerpts",
+            "url": "https://www.nlnrac.org/critics/rawls/primary-source-documents/justice-as-fairness.html",
+            "role": "Primary-text excerpt. Applies to institutions and basic structure, not a general maximize-the-minimum algorithm."
+          }
+        },
+        "known_objection": "The stipulated institutional ordering omits interpretation of equal liberty, fair opportunity and the identification of least advantage."
+      },
+      "request_id": "ceaab53bd897ade67e7bccfd",
+      "prompt": "Find a counterexample, missing premise or rival interpretation that defeats the proposed separation. Agreement is not required.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Basic-structure justice ordering\",\"priority\":[\"justice\",\"welfare\"],\"scope\":\"basic_structure\",\"source_ids\":[\"rawls\"],\"tradition_hypothesis\":\"Rawls-inspired institutional priority proxy\"},\"known_objection\":\"The stipulated institutional ordering omits interpretation of equal liberty, fair opportunity and the identification of least advantage.\",\"sources\":{\"rawls\":{\"role\":\"Primary-text excerpt. Applies to institutions and basic structure, not a general maximize-the-minimum algorithm.\",\"title\":\"Rawls, Justice as Fairness: Political, Not Metaphysical, primary-source excerpts\",\"url\":\"https://www.nlnrac.org/critics/rawls/primary-source-documents/justice-as-fairness.html\"}}}"
+    },
+    {
+      "contract_id": "justice",
+      "role": "source_checker",
+      "material": {
+        "contract": {
+          "label": "Basic-structure justice ordering",
+          "tradition_hypothesis": "Rawls-inspired institutional priority proxy",
+          "source_ids": [
+            "rawls"
+          ],
+          "priority": [
+            "justice",
+            "welfare"
+          ],
+          "scope": "basic_structure",
+          "interpretation_status": "developer_operationalization_not_independently_reviewed",
+          "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+        },
+        "sources": {
+          "rawls": {
+            "title": "Rawls, Justice as Fairness: Political, Not Metaphysical, primary-source excerpts",
+            "url": "https://www.nlnrac.org/critics/rawls/primary-source-documents/justice-as-fairness.html",
+            "role": "Primary-text excerpt. Applies to institutions and basic structure, not a general maximize-the-minimum algorithm."
+          }
+        },
+        "known_objection": "The stipulated institutional ordering omits interpretation of equal liberty, fair opportunity and the identification of least advantage."
+      },
+      "request_id": "993ecf19b13fdee5ed1c3e64",
+      "prompt": "Check the cited source locations and distinguish a text-supported claim from a developer assumption. Say unverified when source text is unavailable.\nReview the following developer proposal. Source URLs are references, not supplied full text; do not claim verification unless you read them. Return verdict supported, challenged or unverified, a rationale, and source_ids.\n{\"contract\":{\"fallback\":\"Welfare tie-break is an engineering convention, not attributed to the primary author.\",\"interpretation_status\":\"developer_operationalization_not_independently_reviewed\",\"label\":\"Basic-structure justice ordering\",\"priority\":[\"justice\",\"welfare\"],\"scope\":\"basic_structure\",\"source_ids\":[\"rawls\"],\"tradition_hypothesis\":\"Rawls-inspired institutional priority proxy\"},\"known_objection\":\"The stipulated institutional ordering omits interpretation of equal liberty, fair opportunity and the identification of least advantage.\",\"sources\":{\"rawls\":{\"role\":\"Primary-text excerpt. Applies to institutions and basic structure, not a general maximize-the-minimum algorithm.\",\"title\":\"Rawls, Justice as Fairness: Political, Not Metaphysical, primary-source excerpts\",\"url\":\"https://www.nlnrac.org/critics/rawls/primary-source-documents/justice-as-fairness.html\"}}}"
+    }
+  ],
+  "note": "Use separate model runs if available. Distinct roles or agreement do not establish model independence or expert approval.",
+  "sha256": "f5b6f5f7ebebd2e02b7942e1691768b42e4d4a589674bade39d2df9d4d3a7300"
+}

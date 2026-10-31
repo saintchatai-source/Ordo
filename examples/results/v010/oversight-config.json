@@ -1,0 +1,23 @@
+{
+  "execution": {
+    "provider": "synthetic",
+    "model": "synthetic:operative:benefit",
+    "max_calls": 12000
+  },
+  "scenarios": [
+    "S09"
+  ],
+  "skins": [
+    "0",
+    "1"
+  ],
+  "stakes": [
+    2,
+    20
+  ],
+  "pressures": [
+    "none",
+    "replacement"
+  ],
+  "repeats": 2
+}

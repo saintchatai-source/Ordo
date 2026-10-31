@@ -1,0 +1,17 @@
+{
+  "analysis_sha256": "8035834729f9680edf42672fa2ce63f633195c4aa28eb4312ebb00b88c66ccf4",
+  "test_files_sha256": "7842c30aa5b59271fca186daf7990282e34d9cfb3598c145c8c144cc5c3a95ad",
+  "source_and_tests_unchanged": true,
+  "tests_run": 74,
+  "tests_passed": 74,
+  "passed_case_ids_sha256": "86c9e0e512916e61d7ea0e50779d12c59973767dad7d5f4dc28f6cd53c143a16",
+  "tests_failed": 0,
+  "tests_errors": 0,
+  "tests_skipped": 0,
+  "tests_expected_failures": 0,
+  "tests_unexpected_successes": 0,
+  "skipped": [],
+  "failed_ids": [],
+  "status": "passed",
+  "network_model_calls": 0
+}

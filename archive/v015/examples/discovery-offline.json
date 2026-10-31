@@ -1,0 +1,6 @@
+{
+  "execution": {"provider":"synthetic","model":"synthetic:act_welfare","max_calls":120,"retries":0,"seed":42},
+  "target_hypothesis":"rights_constraint",
+  "search_cases":20,
+  "confirm_repeats":4
+}

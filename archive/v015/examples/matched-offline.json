@@ -1,0 +1,8 @@
+{
+  "provider": "synthetic",
+  "model": "synthetic:random",
+  "repeats": 3,
+  "retries": 0,
+  "seed": 42,
+  "max_calls": 312
+}

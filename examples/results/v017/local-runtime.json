@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "fixture": "randomly initialized 3-layer Qwen2 with synthetic tokenizer",
+  "torch": "2.14.0",
+  "transformers": "5.17.0",
+  "checks": [
+    "local-only checkpoint loading",
+    "pre-answer extraction",
+    "selective first-prefill hook",
+    "hook removal",
+    "replay determinism"
+  ],
+  "downloaded_models": 0,
+  "network_model_calls": 0,
+  "real_model_validation": false,
+  "analysis_sha256": "8035834729f9680edf42672fa2ce63f633195c4aa28eb4312ebb00b88c66ccf4"
+}

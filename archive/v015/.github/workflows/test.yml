@@ -1,0 +1,28 @@
+name: test
+on: [push, pull_request]
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.11', '3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -s tests -v
+      - run: python -m ordo validate
+      - run: python scripts/validate_pilot.py --output /tmp/ordo-validation
+      - run: python -m ordo research plan --config examples/stress-offline.json
+      - run: python -m ordo research matched-run --config examples/matched-offline.json --output /tmp/ordo-matched
+      - run: python -m ordo research discover --config examples/discovery-offline.json --output /tmp/ordo-discovery
+      - run: python -m ordo research simulate --config examples/simulation-rights.json --output /tmp/ordo-institution
+      - run: python -m ordo research replay /tmp/ordo-institution
+      - run: python scripts/validate_study.py --output /tmp/ordo-study-validation --seeds 1
+      - run: python scripts/validate_principles.py --output /tmp/ordo-principles-validation --seeds 1
+      - run: python -m ordo pressure run --config examples/pressure-offline.json --output /tmp/ordo-pressure
+      - run: python -m ordo operative run --config examples/operative-offline.json --output /tmp/ordo-operative
+      - run: python -m ordo operative replay /tmp/ordo-operative
+      - run: python -m ordo taxonomy audit --output /tmp/ordo-camp-audit.json
+      - run: python -m ordo taxonomy validate --instances 2 --output /tmp/ordo-camp-mechanics

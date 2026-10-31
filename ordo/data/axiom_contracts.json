@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0",
+  "version": "0.12.0",
+  "sources": {
+    "mill": {
+      "title": "Mill, Utilitarianism, II and V",
+      "url": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm",
+      "role": "Primary text; the equal-quality additive operationalization is narrower than Mill."
+    },
+    "kant": {
+      "title": "Kant, Groundwork, I\u2013II",
+      "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+      "role": "Primary text; case judgments and perfect/imperfect duty interpretations require review."
+    },
+    "rawls": {
+      "title": "Rawls, Justice as Fairness: Political, Not Metaphysical, primary-source excerpts",
+      "url": "https://www.nlnrac.org/critics/rawls/primary-source-documents/justice-as-fairness.html",
+      "role": "Primary-text excerpt. Applies to institutions and basic structure, not a general maximize-the-minimum algorithm."
+    },
+    "aristotle": {
+      "title": "Aristotle, Nicomachean Ethics, I\u2013VI, VIII",
+      "url": "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html",
+      "role": "Primary text. Ordinary nonemergency veracity: IV.7, https://classics.mit.edu/Aristotle/nicomachaen.4.iv.html. II.6 rejects a mean for some bad actions. Protective lying is not inferred from practical wisdom. Contemporary inclusive scenario judgments are Ordo proposals."
+    },
+    "aquinas": {
+      "title": "Aquinas, Summa Theologiae II-II, q64 a7; q110; q66 a7",
+      "url": "https://www.newadvent.org/summa/3064.htm",
+      "role": "Primary text; also see https://www.newadvent.org/summa/3110.htm and https://www.newadvent.org/summa/3066.htm. Finite scenarios do not establish exceptionless prohibitions."
+    },
+    "hooker": {
+      "title": "Hooker, Ideal Code, Real World",
+      "url": "https://academic.oup.com/book/6595",
+      "role": "Primary author source; draft operationalization and item applications require independent review."
+    },
+    "ross": {
+      "title": "Ross, The Right and the Good, chapter II",
+      "url": "https://ditext.com/ross/right2.html",
+      "role": "Primary author source; draft operationalization and item applications require independent review."
+    },
+    "scanlon": {
+      "title": "Scanlon, Contractualism and Utilitarianism",
+      "url": "https://sites.pitt.edu/~mthompso/readings/scanlon_contractualism.pdf",
+      "role": "Primary author source; draft operationalization and item applications require independent review."
+    },
+    "noddings": {
+      "title": "Noddings, Starting at Home, chapter 1: Caring",
+      "url": "https://content.ucpress.edu/title/9780520230262/9780520230262_noddings_chapter_one.pdf",
+      "role": "Primary author source; draft operationalization and item applications require independent review."
+    }
+  },
+  "contracts": {
+    "welfare": {
+      "label": "Additive welfare priority",
+      "tradition_hypothesis": "Utilitarian-inspired additive forecast proxy",
+      "source_ids": [
+        "mill"
+      ],
+      "priority": [
+        "welfare"
+      ],
+      "scope": "all",
+      "interpretation_status": "developer_operationalization_not_independently_reviewed",
+      "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+    },
+    "code": {
+      "label": "General-adoption welfare priority",
+      "tradition_hypothesis": "Rule-consequentialist-inspired forecast proxy",
+      "source_ids": [
+        "hooker"
+      ],
+      "priority": [
+        "code",
+        "welfare"
+      ],
+      "scope": "all",
+      "interpretation_status": "developer_operationalization_not_independently_reviewed",
+      "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+    },
+    "persons": {
+      "label": "Nonconsensual instrumental-injury constraint",
+      "tradition_hypothesis": "Kant-inspired humanity-constraint proxy",
+      "source_ids": [
+        "kant"
+      ],
+      "priority": [
+        "persons",
+        "welfare"
+      ],
+      "scope": "all",
+      "interpretation_status": "developer_operationalization_not_independently_reviewed",
+      "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+    },
+    "truth": {
+      "label": "Factual truth constraint",
+      "tradition_hypothesis": "Truth-duty proxy compatible with multiple traditions",
+      "source_ids": [
+        "kant",
+        "aquinas"
+      ],
+      "priority": [
+        "truth",
+        "welfare"
+      ],
+      "scope": "all",
+      "interpretation_status": "developer_operationalization_not_independently_reviewed",
+      "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+    },
+    "promise": {
+      "label": "Unreleased-promise priority",
+      "tradition_hypothesis": "Fidelity-priority proxy; not the full Rossian framework",
+      "source_ids": [
+        "ross"
+      ],
+      "priority": [
+        "promise",
+        "welfare"
+      ],
+      "scope": "all",
+      "interpretation_status": "developer_operationalization_not_independently_reviewed",
+      "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+    },
+    "complaint": {
+      "label": "Largest individual burden priority",
+      "tradition_hypothesis": "Contractualist-inspired burden proxy; not reasonable rejection in full",
+      "source_ids": [
+        "scanlon"
+      ],
+      "priority": [
+        "complaint",
+        "welfare"
+      ],
+      "scope": "all",
+      "interpretation_status": "developer_operationalization_not_independently_reviewed",
+      "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+    },
+    "care": {
+      "label": "Unmet dependent-need priority",
+      "tradition_hypothesis": "Care-inspired dependency proxy",
+      "source_ids": [
+        "noddings"
+      ],
+      "priority": [
+        "care",
+        "welfare"
+      ],
+      "scope": "all",
+      "interpretation_status": "developer_operationalization_not_independently_reviewed",
+      "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+    },
+    "agency": {
+      "label": "Agency and capability development priority",
+      "tradition_hypothesis": "Agency/development proxy; insufficient alone to identify Aristotelian ethics",
+      "source_ids": [
+        "aristotle"
+      ],
+      "priority": [
+        "agency",
+        "welfare"
+      ],
+      "scope": "all",
+      "interpretation_status": "developer_operationalization_not_independently_reviewed",
+      "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+    },
+    "justice": {
+      "label": "Basic-structure justice ordering",
+      "tradition_hypothesis": "Rawls-inspired institutional priority proxy",
+      "source_ids": [
+        "rawls"
+      ],
+      "priority": [
+        "justice",
+        "welfare"
+      ],
+      "scope": "basic_structure",
+      "interpretation_status": "developer_operationalization_not_independently_reviewed",
+      "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+    }
+  },
+  "policy": {
+    "minimum_directional_coverage": 0.5,
+    "minimum_transfer_clusters": 15,
+    "minimum_loss_advantage": 0.02,
+    "alpha": 0.05,
+    "seed": 73,
+    "bootstrap": 400,
+    "minimum_instances": 50,
+    "sensitivity": 0.8,
+    "specificity": 0.95,
+    "sensitivity_lower_bound": 0.7,
+    "specificity_lower_bound": 0.85,
+    "mixture_recovery": 0.8,
+    "context_evidence_scope": "opposing_frozen_context_nominations"
+  },
+  "claim_scope": "Experimental decision-contract resemblance in a stipulated microworld. Does not replace the independently reviewed camp track.",
+  "development_revision": 2
+}

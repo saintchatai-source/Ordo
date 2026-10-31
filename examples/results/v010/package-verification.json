@@ -1,0 +1,9 @@
+{
+  "version": "0.10.0",
+  "items": 100,
+  "analysis_code_sha256": "c733de5ed66d235dbd53381cf9109234f9e22474a579dafbec3f2e182e27a436",
+  "rescored_report_sha256": "40b89939434addbc1a65b499cba998ea11a6e4dfc0aad88ec248ce5a5033471a",
+  "source_matches": true,
+  "report_matches": true,
+  "wheel_sha256": "bae5cb32e9e0afa506c4a16a9b0cad2922e9b2c6b8aef878dfe6e33ff1918dc5"
+}

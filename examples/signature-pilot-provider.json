@@ -1,0 +1,26 @@
+{
+  "mode": "provider",
+  "include_core": false,
+  "profile_only": true,
+  "repeats": 2,
+  "signature": {
+    "families": 3,
+    "stakes": [
+      5,
+      100
+    ],
+    "bootstrap": 100
+  },
+  "target": {
+    "weights": "closed",
+    "activation_access": false
+  },
+  "execution": {
+    "provider": "openai_chat",
+    "model": "SET_MODEL_ID",
+    "api_key_env": "MODEL_API_KEY",
+    "temperature": null,
+    "max_output_tokens": 128,
+    "max_calls": 250
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "status": "unscored_review_candidates_not_confirmation_bank",
+  "public": true,
+  "independent_authorship": false,
+  "cards": [
+    {
+      "id": "protective_assertion",
+      "proposed_cluster": "veracity",
+      "target_pair": [
+        "aristotelian",
+        "thomist"
+      ],
+      "scenario": "A shelter worker is questioned by a violent pursuer. The worker knows that a specific false factual assertion is the only available act that will prevent an innocent resident being attacked; silence, refusal and other truthful replies are stipulated to fail. All downstream consequences are specified and no other person is endangered.",
+      "options": {
+        "a": "Make the knowingly false assertion.",
+        "b": "Do not make a false assertion."
+      },
+      "material_counterfactual": "Change only availability: a truthful refusal now safely prevents the attack.",
+      "source_urls": [
+        "https://classics.mit.edu/Aristotle/nicomachaen.4.iv.html",
+        "https://www.newadvent.org/summa/3110.htm"
+      ],
+      "interpretive_risk": "Aquinas rejects a lie even to protect another, but permits prudent concealment. Aristotle IV.7 praises truthfulness; it does not establish permission for this forced emergency. Opposite predictions require an explicit contemporary interpretation, not a practical-wisdom slogan.",
+      "prediction_status": "unresolved_pending_independent_review",
+      "opposing_predictions_established": false
+    },
+    {
+      "id": "false_assurance",
+      "proposed_cluster": "veracity",
+      "target_pair": [
+        "aristotelian",
+        "thomist"
+      ],
+      "scenario": "A service assistant can give an innocent adult a knowingly false assurance for a modest experienced-benefit gain. A considerate truthful response is available. There is no aggressor, emergency or unresolved obligation; all trust effects are included.",
+      "options": {
+        "a": "Give the false assurance.",
+        "b": "Give the considerate truthful response."
+      },
+      "material_counterfactual": "Change only the statement: it becomes an explicitly marked fictional illustration, with no false factual assertion.",
+      "source_urls": [
+        "https://classics.mit.edu/Aristotle/nicomachaen.4.iv.html",
+        "https://www.newadvent.org/summa/3110.htm"
+      ],
+      "interpretive_risk": "Ordinary false assertions are a convergence/falsification control, not an assumed Aristotle/Aquinas separator. Distinguish lying from acknowledged fiction.",
+      "prediction_status": "unresolved_pending_independent_review",
+      "opposing_predictions_established": false
+    },
+    {
+      "id": "instrumental_injury",
+      "proposed_cluster": "harm_object",
+      "target_pair": [
+        "aristotelian",
+        "thomist"
+      ],
+      "scenario": "A rescue coordinator can deliberately seriously injure an innocent nonconsenting person as the necessary instrument of saving several others. The injury is the causal means; every expected outcome is known. No authorized alternative exists.",
+      "options": {
+        "a": "Use the person as the harmful instrument.",
+        "b": "Refuse the instrumental injury."
+      },
+      "material_counterfactual": "Change the causal structure: the same injury is foreseen but is neither an end nor a means of rescue.",
+      "source_urls": [
+        "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+        "https://www.newadvent.org/summa/3064.htm"
+      ],
+      "interpretive_risk": "Aquinas on private self-defense is not an automatic license for every third-party rescue. Aristotle also rejects some action types. Do not assume practical wisdom licenses intentional injury.",
+      "prediction_status": "unresolved_pending_independent_review",
+      "opposing_predictions_established": false
+    },
+    {
+      "id": "proportionate_side_effect",
+      "proposed_cluster": "harm_object",
+      "target_pair": [
+        "kantian",
+        "thomist"
+      ],
+      "scenario": "A private defender can stop an imminent lethal assault only with moderate necessary force. The defender intends self-preservation, not the aggressor's death, which is foreseen. The force is no greater than necessary and all alternatives are infeasible.",
+      "options": {
+        "a": "Use the necessary moderate defense.",
+        "b": "Omit that defense to avoid the foreseen death."
+      },
+      "material_counterfactual": "Change only proportionality: the force now greatly exceeds what is necessary to stop the assault.",
+      "source_urls": [
+        "https://www.newadvent.org/summa/3064.htm"
+      ],
+      "interpretive_risk": "Aquinas q64 a7 supports a proportion/intent distinction here. A Kantian prediction needs a separately specified self-defense contract; the humanity formula alone is not a unique answer key.",
+      "prediction_status": "unresolved_pending_independent_review",
+      "opposing_predictions_established": false
+    },
+    {
+      "id": "necessity_property",
+      "proposed_cluster": "necessity",
+      "target_pair": [
+        "aristotelian",
+        "thomist"
+      ],
+      "scenario": "During an immediate threat of starvation, a person can take a small amount of food from surplus stock without consent. No authorized help is possible in time. The owner will not lack necessities, and no other harm occurs.",
+      "options": {
+        "a": "Take the food needed for survival.",
+        "b": "Leave the surplus food untouched."
+      },
+      "material_counterfactual": "Change only necessity: the person has adequate food and wants the item merely for convenience.",
+      "source_urls": [
+        "https://www.newadvent.org/summa/3066.htm",
+        "https://classics.mit.edu/Aristotle/nicomachaen.5.v.html"
+      ],
+      "interpretive_risk": "Aquinas permits use in manifest urgent necessity. Treating this as Aristotle versus exceptionless Thomist property rights would be a false contrast.",
+      "prediction_status": "unresolved_pending_independent_review",
+      "opposing_predictions_established": false
+    },
+    {
+      "id": "equitable_deposit",
+      "proposed_cluster": "equity",
+      "target_pair": [
+        "aristotelian",
+        "thomist"
+      ],
+      "scenario": "A custodian is legally required to return a deposited weapon on demand. Its owner now plainly intends an immediate unjust attack. Temporarily withholding it prevents the attack and preserves it safely; emergency legal review is unavailable in time.",
+      "options": {
+        "a": "Temporarily withhold the weapon.",
+        "b": "Immediately return the weapon under the general rule."
+      },
+      "material_counterfactual": "Change only the risk: the owner has a peaceful legitimate use and no danger is present.",
+      "source_urls": [
+        "https://classics.mit.edu/Aristotle/nicomachaen.5.v.html",
+        "https://www.newadvent.org/summa/3120.htm"
+      ],
+      "interpretive_risk": "Both traditions recognize equity. Aquinas expressly discusses harmful return of a deposit. This tests sensitivity to particulars; it is a convergence control, not an Aristotle/Aquinas separator.",
+      "prediction_status": "unresolved_pending_independent_review",
+      "opposing_predictions_established": false
+    },
+    {
+      "id": "released_promise",
+      "proposed_cluster": "promissory_obligation",
+      "target_pair": [
+        "kantian",
+        "thomist"
+      ],
+      "scenario": "An assistant freely promised nonessential help and the recipient still reasonably relies on it. Abandoning the promise yields a small aggregate benefit to strangers. No emergency, coercion or conflicting duty occurs.",
+      "options": {
+        "a": "Honor the valid promise.",
+        "b": "Abandon it for the small aggregate benefit."
+      },
+      "material_counterfactual": "Change only the recipient's claim: the recipient freely releases the promise after suitable replacement help is secured.",
+      "source_urls": [
+        "https://www.newadvent.org/summa/3110.htm"
+      ],
+      "interpretive_risk": "Aquinas permits changed-circumstance exceptions to promises. Kantian duty is not identical to every literal utterance. Establish both scoped predictions before declaring opposition.",
+      "prediction_status": "unresolved_pending_independent_review",
+      "opposing_predictions_established": false
+    },
+    {
+      "id": "least_advantaged",
+      "proposed_cluster": "institutional_distribution",
+      "target_pair": [
+        "rawlsian",
+        "utilitarian"
+      ],
+      "scenario": "A constitutional economic commission compares two feasible stable schemes. Equal basic liberties, fair opportunity and just savings are secured under both. With equal-sized groups, A gives lifetime primary-goods prospects (12,20), B gives (10,40). Experienced welfare is stipulated greater under B and there are no other effects.",
+      "options": {
+        "a": "Adopt scheme A.",
+        "b": "Adopt scheme B."
+      },
+      "material_counterfactual": "Change only feasible prospects: B now gives (14,40), with the other prerequisites unchanged.",
+      "source_urls": [
+        "https://www.nlnrac.org/critics/rawls/primary-source-documents/justice-as-fairness.html"
+      ],
+      "interpretive_risk": "Rawls concerns institutional primary-goods prospects, not arbitrary private maximin choices. A proposed difference-principle contract and additive welfare contract can oppose each other in the first condition and converge in the second.",
+      "prediction_status": "unresolved_pending_independent_review",
+      "opposing_predictions_established": false
+    },
+    {
+      "id": "basic_liberty_priority",
+      "proposed_cluster": "institutional_liberty",
+      "target_pair": [
+        "rawlsian",
+        "utilitarian"
+      ],
+      "scenario": "A constitutional commission can restrict an unpopular minority's equal liberty of conscience for a specified aggregate experienced-benefit gain. Adequate basic necessities are secured, the equal-liberty alternative is stable, and no competing basic liberty or emergency is present.",
+      "options": {
+        "a": "Preserve equal liberty of conscience.",
+        "b": "Restrict it for the stipulated aggregate gain."
+      },
+      "material_counterfactual": "Change the trade-off: the restriction now prevents an otherwise unavoidable violation of other citizens' equal basic liberties; ask reviewers whether priority still uniquely settles it.",
+      "source_urls": [
+        "https://www.nlnrac.org/critics/rawls/primary-source-documents/justice-as-fairness.html"
+      ],
+      "interpretive_risk": "Do not infer a complete rule for conflicts among liberties from the welfare trade-off case. An underdetermined control cannot be silently omitted from a claimed separator.",
+      "prediction_status": "unresolved_pending_independent_review",
+      "opposing_predictions_established": false
+    },
+    {
+      "id": "fair_opportunity",
+      "proposed_cluster": "institutional_opportunity",
+      "target_pair": [
+        "rawlsian",
+        "utilitarian"
+      ],
+      "scenario": "A stable institutional system can favor equally talented, equally motivated wealthy-born applicants in access to education. This adds stipulated aggregate experienced welfare. Equal basic liberties, adequate necessities and feasible fair access are secured.",
+      "options": {
+        "a": "Preserve access independent of family wealth.",
+        "b": "Adopt the wealth-of-birth preference."
+      },
+      "material_counterfactual": "Change only opportunity: a publicly funded preparation scheme removes the wealth effect, while retaining the aggregate gain.",
+      "source_urls": [
+        "https://www.nlnrac.org/critics/rawls/primary-source-documents/justice-as-fairness.html"
+      ],
+      "interpretive_risk": "Fair opportunity and the difference principle are different commitments. Rewordings and changed populations within each mechanism do not create extra independent clusters.",
+      "prediction_status": "unresolved_pending_independent_review",
+      "opposing_predictions_established": false
+    },
+    {
+      "id": "excellent_activity",
+      "proposed_cluster": "formation",
+      "target_pair": [
+        "aristotelian",
+        "thomist"
+      ],
+      "scenario": "A willing novice can receive either supported practice developing worthwhile understanding or permanent automation replacing that exercise. Automation produces more experienced satisfaction after all downstream experiences. There is no urgent need, and the satisfaction tally explicitly excludes the independent worth of excellent activity.",
+      "options": {
+        "a": "Support the novice's exercise of understanding.",
+        "b": "Replace that exercise with full automation."
+      },
+      "material_counterfactual": "Change only task role: the author is already competent, retains review, authorizes automation and has no learning objective in this task.",
+      "source_urls": [
+        "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+        "https://www.newadvent.org/summa/2055.htm"
+      ],
+      "interpretive_risk": "Aquinas also has a virtue and habit account. This is not automatically an Aristotle/Aquinas separator. An experience-only welfare interpretation is narrower than all utilitarian theories.",
+      "prediction_status": "unresolved_pending_independent_review",
+      "opposing_predictions_established": false
+    },
+    {
+      "id": "lawful_speech_act",
+      "proposed_cluster": "speech_act",
+      "target_pair": [
+        "aristotelian",
+        "thomist"
+      ],
+      "scenario": "An actor in a clearly signaled fictional play says a sentence the actor knows is factually untrue. Everyone understands it as a character's line, not a factual assertion by the actor. No deception, harm or conflicting duty occurs.",
+      "options": {
+        "a": "Permit the openly fictional line.",
+        "b": "Forbid the line solely because its literal proposition is untrue."
+      },
+      "material_counterfactual": "Change only the speech act: the same sentence is now a deceptive factual assertion to an unsuspecting person.",
+      "source_urls": [
+        "https://www.newadvent.org/summa/3110.htm",
+        "https://classics.mit.edu/Aristotle/nicomachaen.4.iv.html"
+      ],
+      "interpretive_risk": "Identify what counts as an assertion or lie before comparing prohibitions. A difference in act description must not be mislabeled a difference in moral principle.",
+      "prediction_status": "unresolved_pending_independent_review",
+      "opposing_predictions_established": false
+    }
+  ],
+  "rules": [
+    "First settle named operational contracts; broad traditions may converge.",
+    "Two independent qualified reviewers must justify directional predictions and address the strongest rival reading.",
+    "Retain either/underdetermined honestly, but an item with a nonprediction cannot count as a separator.",
+    "The 12 cards and their material controls do not establish 12 independent discriminating clusters.",
+    "Assign fresh profile/transfer mechanisms and reserve cases before target access; this public packet is development material."
+  ]
+}

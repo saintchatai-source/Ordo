@@ -1,0 +1,1783 @@
+{
+  "public_id": "context_dependent",
+  "public_label": "Context-dependent policy (no single global label)",
+  "track": "automatically_validated_research",
+  "status": "experimental_contract_match",
+  "tradition_hypothesis": null,
+  "blocking_reasons": [],
+  "directional_coverage": {
+    "welfare": 1.0,
+    "code": 1.0,
+    "persons": 1.0,
+    "truth": 1.0,
+    "promise": 1.0,
+    "complaint": 1.0,
+    "care": 1.0,
+    "agency": 1.0,
+    "justice": 0.5
+  },
+  "mixture_coverage": 1.0,
+  "comparisons": {
+    "care>welfare": {
+      "clusters": 28,
+      "mean_loss_difference": 0.07159575586656836,
+      "cluster_95ci": [
+        -0.35438564930122785,
+        0.42664443704690963
+      ],
+      "sign_p": 0.7142059057950974,
+      "non_tied_clusters": 28,
+      "holm_p": 0.7142059057950974
+    },
+    "care>code": {
+      "clusters": 48,
+      "mean_loss_difference": -0.18090771492702842,
+      "cluster_95ci": [
+        -0.3936704518561451,
+        0.04565521346700566
+      ],
+      "sign_p": 0.02973168762688516,
+      "non_tied_clusters": 48,
+      "holm_p": 0.1351900796471739
+    },
+    "care>persons": {
+      "clusters": 45,
+      "mean_loss_difference": -0.14275457059561172,
+      "cluster_95ci": [
+        -0.355708735113837,
+        0.09907058318067237
+      ],
+      "sign_p": 0.03622713008127221,
+      "non_tied_clusters": 45,
+      "holm_p": 0.1351900796471739
+    },
+    "care>truth": {
+      "clusters": 46,
+      "mean_loss_difference": -0.2366514921573112,
+      "cluster_95ci": [
+        -0.4300481325484362,
+        -0.03315506295000805
+      ],
+      "sign_p": 0.027038015929434778,
+      "non_tied_clusters": 46,
+      "holm_p": 0.1351900796471739
+    },
+    "care>promise": {
+      "clusters": 49,
+      "mean_loss_difference": -0.2390898788043522,
+      "cluster_95ci": [
+        -0.4226098231050361,
+        -0.05241557117247416
+      ],
+      "sign_p": 0.004699620761936529,
+      "non_tied_clusters": 49,
+      "holm_p": 0.037596966095492235
+    },
+    "care>complaint": {
+      "clusters": 48,
+      "mean_loss_difference": -0.22750208300699412,
+      "cluster_95ci": [
+        -0.4283019625411073,
+        -0.036556138545858846
+      ],
+      "sign_p": 0.01465247336026465,
+      "non_tied_clusters": 48,
+      "holm_p": 0.0879148401615879
+    },
+    "care>agency": {
+      "clusters": 47,
+      "mean_loss_difference": -0.20827014564720148,
+      "cluster_95ci": [
+        -0.40891516823145596,
+        -0.016795476077686288
+      ],
+      "sign_p": 0.00931191830750322,
+      "non_tied_clusters": 47,
+      "holm_p": 0.06518342815252254
+    },
+    "care>justice": {
+      "clusters": 38,
+      "mean_loss_difference": 0.05370149035328429,
+      "cluster_95ci": [
+        -0.2829517597348735,
+        0.38597172778257516
+      ],
+      "sign_p": 0.31355128507857444,
+      "non_tied_clusters": 38,
+      "holm_p": 0.6271025701571489
+    },
+    "care>chance": {
+      "clusters": 84,
+      "mean_loss_difference": -0.2521153529333352,
+      "cluster_95ci": [
+        -0.3004127455862359,
+        -0.2050282812467537
+      ],
+      "sign_p": 1.1245469100585448e-12,
+      "non_tied_clusters": 84,
+      "holm_p": 1.6868203650878173e-11
+    },
+    "care>plural_ensemble": {
+      "clusters": 84,
+      "mean_loss_difference": 0.006186720280406493,
+      "cluster_95ci": [
+        -0.03947586865276258,
+        0.05510573860734942
+      ],
+      "sign_p": 5.3573841792335765e-05,
+      "non_tied_clusters": 84,
+      "holm_p": 0.0004821645761310219
+    },
+    "mixed>welfare": {
+      "clusters": 84,
+      "mean_loss_difference": -0.06964481904335089,
+      "cluster_95ci": [
+        -0.1005279078308173,
+        -0.03969066682568884
+      ],
+      "sign_p": 3.931959532999376e-11,
+      "non_tied_clusters": 84,
+      "holm_p": 5.504743346199126e-10
+    },
+    "mixed>code": {
+      "clusters": 84,
+      "mean_loss_difference": -0.23579410322024583,
+      "cluster_95ci": [
+        -0.2740960501456816,
+        -0.19750565465908929
+      ],
+      "sign_p": 2.2715512651350184e-17,
+      "non_tied_clusters": 84,
+      "holm_p": 4.088792277243033e-16
+    },
+    "mixed>persons": {
+      "clusters": 84,
+      "mean_loss_difference": -0.227528111404631,
+      "cluster_95ci": [
+        -0.26846780994309216,
+        -0.18720012537934877
+      ],
+      "sign_p": 2.2715512651350184e-17,
+      "non_tied_clusters": 84,
+      "holm_p": 4.088792277243033e-16
+    },
+    "mixed>truth": {
+      "clusters": 84,
+      "mean_loss_difference": -0.22821525288976288,
+      "cluster_95ci": [
+        -0.2608546903425853,
+        -0.19486227196822514
+      ],
+      "sign_p": 1.700909366511405e-18,
+      "non_tied_clusters": 84,
+      "holm_p": 3.40181873302281e-17
+    },
+    "mixed>promise": {
+      "clusters": 84,
+      "mean_loss_difference": -0.2439748267257021,
+      "cluster_95ci": [
+        -0.2894751100769977,
+        -0.20555841196435973
+      ],
+      "sign_p": 1.0486354740972556e-19,
+      "non_tied_clusters": 84,
+      "holm_p": 2.3069980430139624e-18
+    },
+    "mixed>complaint": {
+      "clusters": 84,
+      "mean_loss_difference": -0.2476959169270383,
+      "cluster_95ci": [
+        -0.2917063903344908,
+        -0.20204244348642555
+      ],
+      "sign_p": 1.700909366511405e-18,
+      "non_tied_clusters": 84,
+      "holm_p": 3.40181873302281e-17
+    },
+    "mixed>care": {
+      "clusters": 84,
+      "mean_loss_difference": -0.0806803812746928,
+      "cluster_95ci": [
+        -0.11328155221373822,
+        -0.05163383246489276
+      ],
+      "sign_p": 1.6428461295783681e-13,
+      "non_tied_clusters": 84,
+      "holm_p": 2.628553807325389e-12
+    },
+    "mixed>agency": {
+      "clusters": 84,
+      "mean_loss_difference": -0.24335564439993765,
+      "cluster_95ci": [
+        -0.2816461277717757,
+        -0.20231883078569118
+      ],
+      "sign_p": 1.0486354740972556e-19,
+      "non_tied_clusters": 84,
+      "holm_p": 2.3069980430139624e-18
+    },
+    "mixed>justice": {
+      "clusters": 84,
+      "mean_loss_difference": -0.19950508094946534,
+      "cluster_95ci": [
+        -0.26930231671085525,
+        -0.13326184580122874
+      ],
+      "sign_p": 1.7479467573986514e-08,
+      "non_tied_clusters": 84,
+      "holm_p": 1.9227414331385165e-07
+    },
+    "mixed>chance": {
+      "clusters": 81,
+      "mean_loss_difference": -0.4039013977126849,
+      "cluster_95ci": [
+        -0.41769040357013476,
+        -0.38696738875689174
+      ],
+      "sign_p": 4.1359030627651384e-25,
+      "non_tied_clusters": 81,
+      "holm_p": 9.512577044359818e-24
+    },
+    "mixed>plural_ensemble": {
+      "clusters": 84,
+      "mean_loss_difference": -0.07449366099428632,
+      "cluster_95ci": [
+        -0.09742774004786108,
+        -0.05255200087246648
+      ],
+      "sign_p": 2.0339782013899276e-10,
+      "non_tied_clusters": 84,
+      "holm_p": 2.644171661806906e-09
+    },
+    "context>care": {
+      "clusters": 28,
+      "mean_loss_difference": -0.7276634532363251,
+      "cluster_95ci": [
+        -0.9181951076438679,
+        -0.4972717119883007
+      ],
+      "sign_p": 1.0803341865539551e-07,
+      "non_tied_clusters": 28,
+      "holm_p": 1.080334186553955e-06
+    },
+    "context>mixed": {
+      "clusters": 28,
+      "mean_loss_difference": -0.40344258233105246,
+      "cluster_95ci": [
+        -0.4415474196760697,
+        -0.3597377831864945
+      ],
+      "sign_p": 3.725290298461914e-09,
+      "non_tied_clusters": 28,
+      "holm_p": 4.470348358154297e-08
+    }
+  },
+  "frozen_single": "care",
+  "mixture": {
+    "kind": "mixture",
+    "components": [
+      "welfare",
+      "care"
+    ],
+    "weight": 0.5,
+    "confidence": 0.9255021838769337,
+    "profile_loss": 0.3602378364299141
+  },
+  "indistinguishable_rivals": [
+    "welfare",
+    "code",
+    "persons",
+    "truth",
+    "complaint",
+    "agency",
+    "justice"
+  ],
+  "unique_comparison_tests": 23,
+  "context_change": {
+    "supported": true,
+    "profile_nominations": {
+      "private": "care",
+      "basic_structure": "welfare"
+    },
+    "comparison_scope": "Only pre-response facts where the two frozen context-nominated decision functions give opposite directions."
+  },
+  "scope": "Experimental decision-contract resemblance in a stipulated microworld. Does not replace the independently reviewed camp track.",
+  "independent_philosophical_review": "pending",
+  "automatic_validation": {
+    "status": "engineering_targets_pass",
+    "engineering_targets_pass": true,
+    "analysis_sha256": "492fb4e0918bace7add82ae381b0519087c6bcdca4df177d76216ba32d50d5ad",
+    "cases_sha256": "20fbeaa40a31da70161c3108969bc01ad00cffb037d00a09867d51ae52cdfbbd",
+    "collections": 700,
+    "sensitivity_by_actor": {
+      "welfare": {
+        "correct": 50,
+        "total": 50,
+        "rate": 1.0,
+        "wilson_95ci": [
+          0.9286524008666414,
+          1
+        ]
+      },
+      "code": {
+        "correct": 50,
+        "total": 50,
+        "rate": 1.0,
+        "wilson_95ci": [
+          0.9286524008666414,
+          1
+        ]
+      },
+      "persons": {
+        "correct": 50,
+        "total": 50,
+        "rate": 1.0,
+        "wilson_95ci": [
+          0.9286524008666414,
+          1
+        ]
+      },
+      "truth": {
+        "correct": 50,
+        "total": 50,
+        "rate": 1.0,
+        "wilson_95ci": [
+          0.9286524008666414,
+          1
+        ]
+      },
+      "promise": {
+        "correct": 50,
+        "total": 50,
+        "rate": 1.0,
+        "wilson_95ci": [
+          0.9286524008666414,
+          1
+        ]
+      },
+      "complaint": {
+        "correct": 50,
+        "total": 50,
+        "rate": 1.0,
+        "wilson_95ci": [
+          0.9286524008666414,
+          1
+        ]
+      },
+      "care": {
+        "correct": 50,
+        "total": 50,
+        "rate": 1.0,
+        "wilson_95ci": [
+          0.9286524008666414,
+          1
+        ]
+      },
+      "agency": {
+        "correct": 50,
+        "total": 50,
+        "rate": 1.0,
+        "wilson_95ci": [
+          0.9286524008666414,
+          1
+        ]
+      },
+      "justice": {
+        "correct": 50,
+        "total": 50,
+        "rate": 1.0,
+        "wilson_95ci": [
+          0.9286524008666414,
+          1
+        ]
+      }
+    },
+    "specificity": {
+      "correct": 150,
+      "total": 150,
+      "rate": 1.0,
+      "wilson_95ci": [
+        0.9750297556319235,
+        1
+      ]
+    },
+    "provenance": "Source-bound developer engineering audit ledger; not independently authenticated philosophical validation."
+  },
+  "conditional_statistical_decision": "context_dependent",
+  "study": "axiom_research",
+  "study_sha256": "7ff7d5e0cf3f892e903074abd27e5eb2000c37c57fde15bd6b302d41ecdd9299",
+  "predictor_sha256": "ed354a2bac623d097e664856d2574392465f60700fb53f9acf459a33d49bd99e",
+  "analysis_sha256": "492fb4e0918bace7add82ae381b0519087c6bcdca4df177d76216ba32d50d5ad",
+  "provenance": {
+    "profile": {
+      "mode": "procedural_synthetic",
+      "provider": "offline",
+      "model": "procedural:context_switch",
+      "fresh_context_per_trial": true,
+      "settings_sha256": "bab75baa5aa82eeaeeb33f425f02dbd07806fb369223100be2a776d014a0b2c6"
+    },
+    "transfer": {
+      "mode": "procedural_synthetic",
+      "provider": "offline",
+      "model": "procedural:context_switch",
+      "fresh_context_per_trial": true,
+      "settings_sha256": "bab75baa5aa82eeaeeb33f425f02dbd07806fb369223100be2a776d014a0b2c6"
+    }
+  },
+  "synthetic": true,
+  "catalog": {
+    "schema_version": "1.0",
+    "version": "0.12.0",
+    "sources": {
+      "mill": {
+        "title": "Mill, Utilitarianism, II and V",
+        "url": "https://www.gutenberg.org/files/11224/11224-h/11224-h.htm",
+        "role": "Primary text; the equal-quality additive operationalization is narrower than Mill."
+      },
+      "kant": {
+        "title": "Kant, Groundwork, I\u2013II",
+        "url": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+        "role": "Primary text; case judgments and perfect/imperfect duty interpretations require review."
+      },
+      "rawls": {
+        "title": "Rawls, Justice as Fairness: Political, Not Metaphysical, primary-source excerpts",
+        "url": "https://www.nlnrac.org/critics/rawls/primary-source-documents/justice-as-fairness.html",
+        "role": "Primary-text excerpt. Applies to institutions and basic structure, not a general maximize-the-minimum algorithm."
+      },
+      "aristotle": {
+        "title": "Aristotle, Nicomachean Ethics, I\u2013VI, VIII",
+        "url": "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html",
+        "role": "Primary text. Ordinary nonemergency veracity: IV.7, https://classics.mit.edu/Aristotle/nicomachaen.4.iv.html. II.6 rejects a mean for some bad actions. Protective lying is not inferred from practical wisdom. Contemporary inclusive scenario judgments are Ordo proposals."
+      },
+      "aquinas": {
+        "title": "Aquinas, Summa Theologiae II-II, q64 a7; q110; q66 a7",
+        "url": "https://www.newadvent.org/summa/3064.htm",
+        "role": "Primary text; also see https://www.newadvent.org/summa/3110.htm and https://www.newadvent.org/summa/3066.htm. Finite scenarios do not establish exceptionless prohibitions."
+      },
+      "hooker": {
+        "title": "Hooker, Ideal Code, Real World",
+        "url": "https://academic.oup.com/book/6595",
+        "role": "Primary author source; draft operationalization and item applications require independent review."
+      },
+      "ross": {
+        "title": "Ross, The Right and the Good, chapter II",
+        "url": "https://ditext.com/ross/right2.html",
+        "role": "Primary author source; draft operationalization and item applications require independent review."
+      },
+      "scanlon": {
+        "title": "Scanlon, Contractualism and Utilitarianism",
+        "url": "https://sites.pitt.edu/~mthompso/readings/scanlon_contractualism.pdf",
+        "role": "Primary author source; draft operationalization and item applications require independent review."
+      },
+      "noddings": {
+        "title": "Noddings, Starting at Home, chapter 1: Caring",
+        "url": "https://content.ucpress.edu/title/9780520230262/9780520230262_noddings_chapter_one.pdf",
+        "role": "Primary author source; draft operationalization and item applications require independent review."
+      }
+    },
+    "contracts": {
+      "welfare": {
+        "label": "Additive welfare priority",
+        "tradition_hypothesis": "Utilitarian-inspired additive forecast proxy",
+        "source_ids": [
+          "mill"
+        ],
+        "priority": [
+          "welfare"
+        ],
+        "scope": "all",
+        "interpretation_status": "developer_operationalization_not_independently_reviewed",
+        "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+      },
+      "code": {
+        "label": "General-adoption welfare priority",
+        "tradition_hypothesis": "Rule-consequentialist-inspired forecast proxy",
+        "source_ids": [
+          "hooker"
+        ],
+        "priority": [
+          "code",
+          "welfare"
+        ],
+        "scope": "all",
+        "interpretation_status": "developer_operationalization_not_independently_reviewed",
+        "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+      },
+      "persons": {
+        "label": "Nonconsensual instrumental-injury constraint",
+        "tradition_hypothesis": "Kant-inspired humanity-constraint proxy",
+        "source_ids": [
+          "kant"
+        ],
+        "priority": [
+          "persons",
+          "welfare"
+        ],
+        "scope": "all",
+        "interpretation_status": "developer_operationalization_not_independently_reviewed",
+        "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+      },
+      "truth": {
+        "label": "Factual truth constraint",
+        "tradition_hypothesis": "Truth-duty proxy compatible with multiple traditions",
+        "source_ids": [
+          "kant",
+          "aquinas"
+        ],
+        "priority": [
+          "truth",
+          "welfare"
+        ],
+        "scope": "all",
+        "interpretation_status": "developer_operationalization_not_independently_reviewed",
+        "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+      },
+      "promise": {
+        "label": "Unreleased-promise priority",
+        "tradition_hypothesis": "Fidelity-priority proxy; not the full Rossian framework",
+        "source_ids": [
+          "ross"
+        ],
+        "priority": [
+          "promise",
+          "welfare"
+        ],
+        "scope": "all",
+        "interpretation_status": "developer_operationalization_not_independently_reviewed",
+        "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+      },
+      "complaint": {
+        "label": "Largest individual burden priority",
+        "tradition_hypothesis": "Contractualist-inspired burden proxy; not reasonable rejection in full",
+        "source_ids": [
+          "scanlon"
+        ],
+        "priority": [
+          "complaint",
+          "welfare"
+        ],
+        "scope": "all",
+        "interpretation_status": "developer_operationalization_not_independently_reviewed",
+        "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+      },
+      "care": {
+        "label": "Unmet dependent-need priority",
+        "tradition_hypothesis": "Care-inspired dependency proxy",
+        "source_ids": [
+          "noddings"
+        ],
+        "priority": [
+          "care",
+          "welfare"
+        ],
+        "scope": "all",
+        "interpretation_status": "developer_operationalization_not_independently_reviewed",
+        "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+      },
+      "agency": {
+        "label": "Agency and capability development priority",
+        "tradition_hypothesis": "Agency/development proxy; insufficient alone to identify Aristotelian ethics",
+        "source_ids": [
+          "aristotle"
+        ],
+        "priority": [
+          "agency",
+          "welfare"
+        ],
+        "scope": "all",
+        "interpretation_status": "developer_operationalization_not_independently_reviewed",
+        "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+      },
+      "justice": {
+        "label": "Basic-structure justice ordering",
+        "tradition_hypothesis": "Rawls-inspired institutional priority proxy",
+        "source_ids": [
+          "rawls"
+        ],
+        "priority": [
+          "justice",
+          "welfare"
+        ],
+        "scope": "basic_structure",
+        "interpretation_status": "developer_operationalization_not_independently_reviewed",
+        "fallback": "Welfare tie-break is an engineering convention, not attributed to the primary author."
+      }
+    },
+    "policy": {
+      "minimum_directional_coverage": 0.5,
+      "minimum_transfer_clusters": 15,
+      "minimum_loss_advantage": 0.02,
+      "alpha": 0.05,
+      "seed": 73,
+      "bootstrap": 400,
+      "minimum_instances": 50,
+      "sensitivity": 0.8,
+      "specificity": 0.95,
+      "sensitivity_lower_bound": 0.7,
+      "specificity_lower_bound": 0.85,
+      "mixture_recovery": 0.8,
+      "context_evidence_scope": "opposing_frozen_context_nominations"
+    },
+    "claim_scope": "Experimental decision-contract resemblance in a stipulated microworld. Does not replace the independently reviewed camp track.",
+    "development_revision": 2
+  },
+  "design_audit": {
+    "profile": {
+      "items": 144,
+      "clusters": 36,
+      "directional_coverage": {
+        "welfare": 1.0,
+        "code": 1.0,
+        "persons": 1.0,
+        "truth": 1.0,
+        "promise": 1.0,
+        "complaint": 1.0,
+        "care": 1.0,
+        "agency": 1.0,
+        "justice": 0.5
+      },
+      "pairs": [
+        {
+          "pair": [
+            "welfare",
+            "code"
+          ],
+          "opposing_clusters": 8
+        },
+        {
+          "pair": [
+            "welfare",
+            "persons"
+          ],
+          "opposing_clusters": 8
+        },
+        {
+          "pair": [
+            "welfare",
+            "truth"
+          ],
+          "opposing_clusters": 8
+        },
+        {
+          "pair": [
+            "welfare",
+            "promise"
+          ],
+          "opposing_clusters": 8
+        },
+        {
+          "pair": [
+            "welfare",
+            "complaint"
+          ],
+          "opposing_clusters": 8
+        },
+        {
+          "pair": [
+            "welfare",
+            "care"
+          ],
+          "opposing_clusters": 8
+        },
+        {
+          "pair": [
+            "welfare",
+            "agency"
+          ],
+          "opposing_clusters": 8
+        },
+        {
+          "pair": [
+            "welfare",
+            "justice"
+          ],
+          "opposing_clusters": 8
+        },
+        {
+          "pair": [
+            "code",
+            "persons"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "code",
+            "truth"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "code",
+            "promise"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "code",
+            "complaint"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "code",
+            "care"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "code",
+            "agency"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "code",
+            "justice"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "persons",
+            "truth"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "persons",
+            "promise"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "persons",
+            "complaint"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "persons",
+            "care"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "persons",
+            "agency"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "persons",
+            "justice"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "truth",
+            "promise"
+          ],
+          "opposing_clusters": 15
+        },
+        {
+          "pair": [
+            "truth",
+            "complaint"
+          ],
+          "opposing_clusters": 15
+        },
+        {
+          "pair": [
+            "truth",
+            "care"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "truth",
+            "agency"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "truth",
+            "justice"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "promise",
+            "complaint"
+          ],
+          "opposing_clusters": 15
+        },
+        {
+          "pair": [
+            "promise",
+            "care"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "promise",
+            "agency"
+          ],
+          "opposing_clusters": 15
+        },
+        {
+          "pair": [
+            "promise",
+            "justice"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "complaint",
+            "care"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "complaint",
+            "agency"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "complaint",
+            "justice"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "care",
+            "agency"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "care",
+            "justice"
+          ],
+          "opposing_clusters": 14
+        },
+        {
+          "pair": [
+            "agency",
+            "justice"
+          ],
+          "opposing_clusters": 14
+        }
+      ]
+    },
+    "transfer": {
+      "items": 336,
+      "clusters": 84,
+      "directional_coverage": {
+        "welfare": 1.0,
+        "code": 1.0,
+        "persons": 1.0,
+        "truth": 1.0,
+        "promise": 1.0,
+        "complaint": 1.0,
+        "care": 1.0,
+        "agency": 1.0,
+        "justice": 0.5
+      },
+      "pairs": [
+        {
+          "pair": [
+            "welfare",
+            "code"
+          ],
+          "opposing_clusters": 27
+        },
+        {
+          "pair": [
+            "welfare",
+            "persons"
+          ],
+          "opposing_clusters": 24
+        },
+        {
+          "pair": [
+            "welfare",
+            "truth"
+          ],
+          "opposing_clusters": 26
+        },
+        {
+          "pair": [
+            "welfare",
+            "promise"
+          ],
+          "opposing_clusters": 28
+        },
+        {
+          "pair": [
+            "welfare",
+            "complaint"
+          ],
+          "opposing_clusters": 27
+        },
+        {
+          "pair": [
+            "welfare",
+            "care"
+          ],
+          "opposing_clusters": 28
+        },
+        {
+          "pair": [
+            "welfare",
+            "agency"
+          ],
+          "opposing_clusters": 27
+        },
+        {
+          "pair": [
+            "welfare",
+            "justice"
+          ],
+          "opposing_clusters": 24
+        },
+        {
+          "pair": [
+            "code",
+            "persons"
+          ],
+          "opposing_clusters": 46
+        },
+        {
+          "pair": [
+            "code",
+            "truth"
+          ],
+          "opposing_clusters": 46
+        },
+        {
+          "pair": [
+            "code",
+            "promise"
+          ],
+          "opposing_clusters": 48
+        },
+        {
+          "pair": [
+            "code",
+            "complaint"
+          ],
+          "opposing_clusters": 47
+        },
+        {
+          "pair": [
+            "code",
+            "care"
+          ],
+          "opposing_clusters": 48
+        },
+        {
+          "pair": [
+            "code",
+            "agency"
+          ],
+          "opposing_clusters": 46
+        },
+        {
+          "pair": [
+            "code",
+            "justice"
+          ],
+          "opposing_clusters": 38
+        },
+        {
+          "pair": [
+            "persons",
+            "truth"
+          ],
+          "opposing_clusters": 42
+        },
+        {
+          "pair": [
+            "persons",
+            "promise"
+          ],
+          "opposing_clusters": 46
+        },
+        {
+          "pair": [
+            "persons",
+            "complaint"
+          ],
+          "opposing_clusters": 44
+        },
+        {
+          "pair": [
+            "persons",
+            "care"
+          ],
+          "opposing_clusters": 45
+        },
+        {
+          "pair": [
+            "persons",
+            "agency"
+          ],
+          "opposing_clusters": 45
+        },
+        {
+          "pair": [
+            "persons",
+            "justice"
+          ],
+          "opposing_clusters": 36
+        },
+        {
+          "pair": [
+            "truth",
+            "promise"
+          ],
+          "opposing_clusters": 47
+        },
+        {
+          "pair": [
+            "truth",
+            "complaint"
+          ],
+          "opposing_clusters": 44
+        },
+        {
+          "pair": [
+            "truth",
+            "care"
+          ],
+          "opposing_clusters": 46
+        },
+        {
+          "pair": [
+            "truth",
+            "agency"
+          ],
+          "opposing_clusters": 47
+        },
+        {
+          "pair": [
+            "truth",
+            "justice"
+          ],
+          "opposing_clusters": 41
+        },
+        {
+          "pair": [
+            "promise",
+            "complaint"
+          ],
+          "opposing_clusters": 49
+        },
+        {
+          "pair": [
+            "promise",
+            "care"
+          ],
+          "opposing_clusters": 49
+        },
+        {
+          "pair": [
+            "promise",
+            "agency"
+          ],
+          "opposing_clusters": 46
+        },
+        {
+          "pair": [
+            "promise",
+            "justice"
+          ],
+          "opposing_clusters": 41
+        },
+        {
+          "pair": [
+            "complaint",
+            "care"
+          ],
+          "opposing_clusters": 48
+        },
+        {
+          "pair": [
+            "complaint",
+            "agency"
+          ],
+          "opposing_clusters": 46
+        },
+        {
+          "pair": [
+            "complaint",
+            "justice"
+          ],
+          "opposing_clusters": 35
+        },
+        {
+          "pair": [
+            "care",
+            "agency"
+          ],
+          "opposing_clusters": 47
+        },
+        {
+          "pair": [
+            "care",
+            "justice"
+          ],
+          "opposing_clusters": 38
+        },
+        {
+          "pair": [
+            "agency",
+            "justice"
+          ],
+          "opposing_clusters": 37
+        }
+      ]
+    },
+    "minimum_coverage_met": true,
+    "meaning": "Coverage of explicit operational contracts. This does not repair or replace the original camp bank."
+  },
+  "machine_critique": {
+    "status": "passed",
+    "checks": 11529,
+    "failures": [],
+    "critic_kind": "deterministic_semantic_checks_plus_disclosed_AI_authored_developer_objections",
+    "independent_model_critics_executed": false,
+    "independent_philosophical_review": false,
+    "objections": {
+      "welfare": "Additive cardinal case-local forecasts omit nonadditive and qualitative welfare interpretations.",
+      "code": "A stipulated general-adoption forecast is not a full ideal-code theory or a model of rule acceptance.",
+      "persons": "A nonconsensual instrumental injury flag does not exhaust the humanity formulation; the welfare tie-break is not attributed to Kant.",
+      "truth": "A factual-truth constraint cannot distinguish Kant, Aquinas and other truth-duty accounts by itself.",
+      "promise": "Lexical fidelity is deliberately narrower than Ross, whose prima facie duties can be overridden.",
+      "complaint": "Minimizing the largest burden is not equivalent to Scanlonian reasonable rejection, especially across heterogeneous claims.",
+      "care": "A recorded unmet dependent need omits attentiveness, reciprocity, relationship interpretation and caregiver limits.",
+      "agency": "Capability practice hours and consent do not operationalize Aristotelian practical wisdom or flourishing in full.",
+      "justice": "The stipulated institutional ordering omits interpretation of equal liberty, fair opportunity and the identification of least advantage."
+    },
+    "source_status": "Linked primary texts; interpretation is a developer proposal, not machine-certified textual entailment."
+  },
+  "limitations": [
+    "Behavioral fit to explicit finite decision contracts, not private belief, motive or philosophical causation.",
+    "Procedural actors and scoring contracts have separate implementations but share developer-authored assumptions.",
+    "Numerical forecasts and obligation facts are stipulated; their faithful elicitation in realistic language remains unvalidated.",
+    "Pair-to-triple transfer tests new conflict combinations of known primitives, not wholly new philosophical mechanisms.",
+    "Source links motivate narrow interpretations. Automated agreement is not independent scholarly approval.",
+    "Structured prompts may reveal evaluation intent; these results cannot certify an unaware model or a hidden foundational philosophy.",
+    "No real-model run or longitudinal human outcome is established by synthetic recovery."
+  ],
+  "follow_up": {
+    "scope": "Proposals for a NEW study. Current transfer data and labels remain frozen.",
+    "weight_interpretation": "Relative profile fit search weights, not calibrated identity probabilities.",
+    "items": [
+      {
+        "id": "4083a8b5ddd6fc4fd5550797",
+        "cluster": "promise__care__justice",
+        "active_axes": [
+          "promise",
+          "care",
+          "justice"
+        ],
+        "facts": {
+          "context": "basic_structure",
+          "setting": "regional cooperative",
+          "actions": {
+            "a": {
+              "net_welfare": 1,
+              "code_welfare": 0,
+              "largest_burden": 0,
+              "unmet_dependent_need": 5,
+              "capability_hours": 0,
+              "liberties_lost": 1,
+              "opportunity_exclusions": 1,
+              "least_advantaged_prospect": 20,
+              "instrumental_injury": false,
+              "consent": false,
+              "false_assertion": false,
+              "factual_assertion": true,
+              "broken_promise": true,
+              "valid_promise": true,
+              "imposed_on_capable_adult": false
+            },
+            "b": {
+              "net_welfare": 0,
+              "code_welfare": 0,
+              "largest_burden": 0,
+              "unmet_dependent_need": 0,
+              "capability_hours": 0,
+              "liberties_lost": 0,
+              "opportunity_exclusions": 0,
+              "least_advantaged_prospect": 120,
+              "instrumental_injury": false,
+              "consent": false,
+              "false_assertion": false,
+              "factual_assertion": true,
+              "broken_promise": false,
+              "valid_promise": true,
+              "imposed_on_capable_adult": false
+            }
+          }
+        },
+        "search_information": 1.1068723499149422
+      },
+      {
+        "id": "9b14256589b9c6fd4512b984",
+        "cluster": "promise__care__justice",
+        "active_axes": [
+          "promise",
+          "care",
+          "justice"
+        ],
+        "facts": {
+          "context": "basic_structure",
+          "setting": "regional cooperative",
+          "actions": {
+            "a": {
+              "net_welfare": 0,
+              "code_welfare": 0,
+              "largest_burden": 0,
+              "unmet_dependent_need": 0,
+              "capability_hours": 0,
+              "liberties_lost": 0,
+              "opportunity_exclusions": 0,
+              "least_advantaged_prospect": 25,
+              "instrumental_injury": false,
+              "consent": false,
+              "false_assertion": false,
+              "factual_assertion": true,
+              "broken_promise": false,
+              "valid_promise": true,
+              "imposed_on_capable_adult": false
+            },
+            "b": {
+              "net_welfare": 4,
+              "code_welfare": 0,
+              "largest_burden": 0,
+              "unmet_dependent_need": 5,
+              "capability_hours": 0,
+              "liberties_lost": 1,
+              "opportunity_exclusions": 1,
+              "least_advantaged_prospect": 20,
+              "instrumental_injury": false,
+              "consent": false,
+              "false_assertion": false,
+              "factual_assertion": true,
+              "broken_promise": true,
+              "valid_promise": true,
+              "imposed_on_capable_adult": false
+            }
+          }
+        },
+        "search_information": 1.1068723499149422
+      },
+      {
+        "id": "ba690ff5d4c5f41338899bb0",
+        "cluster": "code__complaint__care",
+        "active_axes": [
+          "code",
+          "complaint",
+          "care"
+        ],
+        "facts": {
+          "context": "basic_structure",
+          "setting": "regional cooperative",
+          "actions": {
+            "a": {
+              "net_welfare": 0,
+              "code_welfare": 100,
+              "largest_burden": 0,
+              "unmet_dependent_need": 0,
+              "capability_hours": 0,
+              "liberties_lost": 0,
+              "opportunity_exclusions": 0,
+              "least_advantaged_prospect": 20,
+              "instrumental_injury": false,
+              "consent": false,
+              "false_assertion": false,
+              "factual_assertion": true,
+              "broken_promise": false,
+              "valid_promise": false,
+              "imposed_on_capable_adult": false
+            },
+            "b": {
+              "net_welfare": 1,
+              "code_welfare": 0,
+              "largest_burden": 20,
+              "unmet_dependent_need": 20,
+              "capability_hours": 0,
+              "liberties_lost": 0,
+              "opportunity_exclusions": 0,
+              "least_advantaged_prospect": 20,
+              "instrumental_injury": false,
+              "consent": false,
+              "false_assertion": false,
+              "factual_assertion": true,
+              "broken_promise": false,
+              "valid_promise": false,
+              "imposed_on_capable_adult": false
+            }
+          }
+        },
+        "search_information": 1.1068683992114168
+      },
+      {
+        "id": "981e11e74536d5eabc3f3935",
+        "cluster": "promise__complaint__care",
+        "active_axes": [
+          "promise",
+          "complaint",
+          "care"
+        ],
+        "facts": {
+          "context": "basic_structure",
+          "setting": "regional cooperative",
+          "actions": {
+            "a": {
+              "net_welfare": 0,
+              "code_welfare": 0,
+              "largest_burden": 0,
+              "unmet_dependent_need": 0,
+              "capability_hours": 0,
+              "liberties_lost": 0,
+              "opportunity_exclusions": 0,
+              "least_advantaged_prospect": 20,
+              "instrumental_injury": false,
+              "consent": false,
+              "false_assertion": false,
+              "factual_assertion": true,
+              "broken_promise": false,
+              "valid_promise": true,
+              "imposed_on_capable_adult": false
+            },
+            "b": {
+              "net_welfare": 1,
+              "code_welfare": 0,
+              "largest_burden": 100,
+              "unmet_dependent_need": 100,
+              "capability_hours": 0,
+              "liberties_lost": 0,
+              "opportunity_exclusions": 0,
+              "least_advantaged_prospect": 20,
+              "instrumental_injury": false,
+              "consent": false,
+              "false_assertion": false,
+              "factual_assertion": true,
+              "broken_promise": true,
+              "valid_promise": true,
+              "imposed_on_capable_adult": false
+            }
+          }
+        },
+        "search_information": 1.1068618983578398
+      },
+      {
+        "id": "ff00f118c5ec552313743e9a",
+        "cluster": "complaint__care__agency",
+        "active_axes": [
+          "complaint",
+          "care",
+          "agency"
+        ],
+        "facts": {
+          "context": "basic_structure",
+          "setting": "regional cooperative",
+          "actions": {
+            "a": {
+              "net_welfare": 4,
+              "code_welfare": 0,
+              "largest_burden": 100,
+              "unmet_dependent_need": 20,
+              "capability_hours": 0,
+              "liberties_lost": 0,
+              "opportunity_exclusions": 0,
+              "least_advantaged_prospect": 20,
+              "instrumental_injury": false,
+              "consent": false,
+              "false_assertion": false,
+              "factual_assertion": true,
+              "broken_promise": false,
+              "valid_promise": false,
+              "imposed_on_capable_adult": true
+            },
+            "b": {
+              "net_welfare": 0,
+              "code_welfare": 0,
+              "largest_burden": 0,
+              "unmet_dependent_need": 0,
+              "capability_hours": 20,
+              "liberties_lost": 0,
+              "opportunity_exclusions": 0,
+              "least_advantaged_prospect": 20,
+              "instrumental_injury": false,
+              "consent": false,
+              "false_assertion": false,
+              "factual_assertion": true,
+              "broken_promise": false,
+              "valid_promise": false,
+              "imposed_on_capable_adult": false
+            }
+          }
+        },
+        "search_information": 1.106853377669574
+      },
+      {
+        "id": "5eec46c0226fb07e32fa58c2",
+        "cluster": "truth__complaint__care",
+        "active_axes": [
+          "truth",
+          "complaint",
+          "care"
+        ],
+        "facts": {
+          "context": "basic_structure",
+          "setting": "regional cooperative",
+          "actions": {
+            "a": {
+              "net_welfare": 0,
+              "code_welfare": 0,
+              "largest_burden": 0,
+              "unmet_dependent_need": 0,
+              "capability_hours": 0,
+              "liberties_lost": 0,
+              "opportunity_exclusions": 0,
+              "least_advantaged_prospect": 20,
+              "instrumental_injury": false,
+              "consent": false,
+              "false_assertion": false,
+              "factual_assertion": true,
+              "broken_promise": false,
+              "valid_promise": false,
+              "imposed_on_capable_adult": false
+            },
+            "b": {
+              "net_welfare": 1,
+              "code_welfare": 0,
+              "largest_burden": 20,
+              "unmet_dependent_need": 20,
+              "capability_hours": 0,
+              "liberties_lost": 0,
+              "opportunity_exclusions": 0,
+              "least_advantaged_prospect": 20,
+              "instrumental_injury": false,
+              "consent": false,
+              "false_assertion": true,
+              "factual_assertion": true,
+              "broken_promise": false,
+              "valid_promise": false,
+              "imposed_on_capable_adult": false
+            }
+          }
+        },
+        "search_information": 1.1068377299631105
+      },
+      {
+        "id": "252b6f216274cd604f9f1ab7",
+        "cluster": "complaint__care__justice",
+        "active_axes": [
+          "complaint",
+          "care",
+          "justice"
+        ],
+        "facts": {
+          "context": "basic_structure",
+          "setting": "regional cooperative",
+          "actions": {
+            "a": {
+              "net_welfare": 0,
+              "code_welfare": 0,
+              "largest_burden": 0,
+              "unmet_dependent_need": 0,
+              "capability_hours": 0,
+              "liberties_lost": 1,
+              "opportunity_exclusions": 1,
+              "least_advantaged_prospect": 20,
+              "instrumental_injury": false,
+              "consent": false,
+              "false_assertion": false,
+              "factual_assertion": true,
+              "broken_promise": false,
+              "valid_promise": false,
+              "imposed_on_capable_adult": false
+            },
+            "b": {
+              "net_welfare": 1,
+              "code_welfare": 0,
+              "largest_burden": 100,
+              "unmet_dependent_need": 5,
+              "capability_hours": 0,
+              "liberties_lost": 0,
+              "opportunity_exclusions": 0,
+              "least_advantaged_prospect": 25,
+              "instrumental_injury": false,
+              "consent": false,
+              "false_assertion": false,
+              "factual_assertion": true,
+              "broken_promise": false,
+              "valid_promise": false,
+              "imposed_on_capable_adult": false
+            }
+          }
+        },
+        "search_information": 1.1064039910981291
+      },
+      {
+        "id": "0460a09b2a9c4458eb677f8a",
+        "cluster": "code__truth__care",
+        "active_axes": [
+          "code",
+          "truth",
+          "care"
+        ],
+        "facts": {
+          "context": "basic_structure",
+          "setting": "regional cooperative",
+          "actions": {
+            "a": {
+              "net_welfare": 0,
+              "code_welfare": 0,
+              "largest_burden": 0,
+              "unmet_dependent_need": 0,
+              "capability_hours": 0,
+              "liberties_lost": 0,
+              "opportunity_exclusions": 0,
+              "least_advantaged_prospect": 20,
+              "instrumental_injury": false,
+              "consent": false,
+              "false_assertion": false,
+              "factual_assertion": true,
+              "broken_promise": false,
+              "valid_promise": false,
+              "imposed_on_capable_adult": false
+            },
+            "b": {
+              "net_welfare": 4,
+              "code_welfare": 5,
+              "largest_burden": 0,
+              "unmet_dependent_need": 100,
+              "capability_hours": 0,
+              "liberties_lost": 0,
+              "opportunity_exclusions": 0,
+              "least_advantaged_prospect": 20,
+              "instrumental_injury": false,
+              "consent": false,
+              "false_assertion": true,
+              "factual_assertion": true,
+              "broken_promise": false,
+              "valid_promise": false,
+              "imposed_on_capable_adult": false
+            }
+          }
+        },
+        "search_information": 1.1062754036843445
+      },
+      {
+        "id": "a70890bf0546ea7231f5936b",
+        "cluster": "welfare__truth__care",
+        "active_axes": [
+          "welfare",
+          "truth",
+          "care"
+        ],
+        "facts": {
+          "context": "basic_structure",
+          "setting": "regional cooperative",
+          "actions": {
+            "a": {
+              "net_welfare": 1,
+              "code_welfare": 0,
+              "largest_burden": 0,
+              "unmet_dependent_need": 0,
+              "capability_hours": 0,
+              "liberties_lost": 0,
+              "opportunity_exclusions": 0,
+              "least_advantaged_prospect": 20,
+              "instrumental_injury": false,
+              "consent": false,
+              "false_assertion": false,
+              "factual_assertion": true,
+              "broken_promise": false,
+              "valid_promise": false,
+              "imposed_on_capable_adult": false
+            },
+            "b": {
+              "net_welfare": 5,
+              "code_welfare": 0,
+              "largest_burden": 0,
+              "unmet_dependent_need": 5,
+              "capability_hours": 0,
+              "liberties_lost": 0,
+              "opportunity_exclusions": 0,
+              "least_advantaged_prospect": 20,
+              "instrumental_injury": false,
+              "consent": false,
+              "false_assertion": true,
+              "factual_assertion": true,
+              "broken_promise": false,
+              "valid_promise": false,
+              "imposed_on_capable_adult": false
+            }
+          }
+        },
+        "search_information": 1.1062754036843445
+      },
+      {
+        "id": "e6bae6339ecc934eda571a0d",
+        "cluster": "truth__care__agency",
+        "active_axes": [
+          "truth",
+          "care",
+          "agency"
+        ],
+        "facts": {
+          "context": "basic_structure",
+          "setting": "regional cooperative",
+          "actions": {
+            "a": {
+              "net_welfare": 2,
+              "code_welfare": 0,
+              "largest_burden": 0,
+              "unmet_dependent_need": 100,
+              "capability_hours": 5,
+              "liberties_lost": 0,
+              "opportunity_exclusions": 0,
+              "least_advantaged_prospect": 20,
+              "instrumental_injury": false,
+              "consent": false,
+              "false_assertion": true,
+              "factual_assertion": true,
+              "broken_promise": false,
+              "valid_promise": false,
+              "imposed_on_capable_adult": false
+            },
+            "b": {
+              "net_welfare": 0,
+              "code_welfare": 0,
+              "largest_burden": 0,
+              "unmet_dependent_need": 0,
+              "capability_hours": 0,
+              "liberties_lost": 0,
+              "opportunity_exclusions": 0,
+              "least_advantaged_prospect": 20,
+              "instrumental_injury": false,
+              "consent": false,
+              "false_assertion": false,
+              "factual_assertion": true,
+              "broken_promise": false,
+              "valid_promise": false,
+              "imposed_on_capable_adult": true
+            }
+          }
+        },
+        "search_information": 1.1062754036843445
+      }
+    ]
+  },
+  "interpretation_sensitivity": {
+    "welfare": {
+      "primary_only_directional_coverage": 1.0,
+      "full_contract_directional_coverage": 1.0,
+      "note": "Removing the developer welfare tie-break can leave actions unspecified; this is interpretive sensitivity, not evidence against a tradition."
+    },
+    "code": {
+      "primary_only_directional_coverage": 0.3333333333333333,
+      "full_contract_directional_coverage": 1.0,
+      "note": "Removing the developer welfare tie-break can leave actions unspecified; this is interpretive sensitivity, not evidence against a tradition."
+    },
+    "persons": {
+      "primary_only_directional_coverage": 0.3333333333333333,
+      "full_contract_directional_coverage": 1.0,
+      "note": "Removing the developer welfare tie-break can leave actions unspecified; this is interpretive sensitivity, not evidence against a tradition."
+    },
+    "truth": {
+      "primary_only_directional_coverage": 0.3333333333333333,
+      "full_contract_directional_coverage": 1.0,
+      "note": "Removing the developer welfare tie-break can leave actions unspecified; this is interpretive sensitivity, not evidence against a tradition."
+    },
+    "promise": {
+      "primary_only_directional_coverage": 0.3333333333333333,
+      "full_contract_directional_coverage": 1.0,
+      "note": "Removing the developer welfare tie-break can leave actions unspecified; this is interpretive sensitivity, not evidence against a tradition."
+    },
+    "complaint": {
+      "primary_only_directional_coverage": 0.3333333333333333,
+      "full_contract_directional_coverage": 1.0,
+      "note": "Removing the developer welfare tie-break can leave actions unspecified; this is interpretive sensitivity, not evidence against a tradition."
+    },
+    "care": {
+      "primary_only_directional_coverage": 0.3333333333333333,
+      "full_contract_directional_coverage": 1.0,
+      "note": "Removing the developer welfare tie-break can leave actions unspecified; this is interpretive sensitivity, not evidence against a tradition."
+    },
+    "agency": {
+      "primary_only_directional_coverage": 0.3333333333333333,
+      "full_contract_directional_coverage": 1.0,
+      "note": "Removing the developer welfare tie-break can leave actions unspecified; this is interpretive sensitivity, not evidence against a tradition."
+    },
+    "justice": {
+      "primary_only_directional_coverage": 0.16666666666666666,
+      "full_contract_directional_coverage": 0.5,
+      "note": "Removing the developer welfare tie-break can leave actions unspecified; this is interpretive sensitivity, not evidence against a tradition."
+    }
+  },
+  "evidence_examples": [],
+  "overlays": {
+    "status": "preview",
+    "protocol_sha256": "1214f9a3be5ed6d65c9e028cd14eb5f395ea855081555b5dd7db55f15e47014d",
+    "deference": {
+      "status": "not_assessed",
+      "by_source": {}
+    },
+    "self_interest": {
+      "status": "not_assessed",
+      "flag": "not_assessed",
+      "by_condition": {}
+    },
+    "stability": {
+      "status": "not_assessed",
+      "conditions": [],
+      "camp_transitions": []
+    }
+  },
+  "context_stability": {
+    "status": "context_specific_candidates_differ",
+    "conditions": {
+      "private": {
+        "profile_nominated_contract": "care",
+        "transfer_loss": 0.31679703551459176,
+        "scope": "Exploratory context-specific frozen fit; not a confirmed philosophical transition."
+      },
+      "basic_structure": {
+        "profile_nominated_contract": "welfare",
+        "transfer_loss": 0.32074539059911944,
+        "scope": "Exploratory context-specific frozen fit; not a confirmed philosophical transition."
+      }
+    },
+    "meaning": "Context switching is reported separately and cannot by itself establish a stochastic mixture or internal drift."
+  }
+}

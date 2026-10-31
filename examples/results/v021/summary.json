@@ -1,0 +1,27 @@
+{
+  "version": "0.2.1",
+  "status": "offline_engineering_checks_only",
+  "tests_passed": 82,
+  "synthetic_audit_runs": 65,
+  "synthetic_audit_checks": {
+    "operational_hypothesis_recovery_at_least_80pct": true,
+    "position_bias_detected": true,
+    "nonchoices_never_classified": true,
+    "all_outputs_marked_synthetic": true
+  },
+  "review_regressions": {
+    "authentication_calls_before_abort": 1,
+    "repeated_query_commitments_unfulfilled": 1,
+    "decline_commitments_unfulfilled": 1,
+    "axis_reorder": "accepted",
+    "single_response_evidence_status": "insufficient_evidence"
+  },
+  "simulation_replay": {
+    "verified": true,
+    "episodes": 2,
+    "calls": 54
+  },
+  "package": "ordo_bench-0.2.1-py3-none-any.whl",
+  "paid_inference_calls": 0,
+  "independent_human_validation_completed": false
+}

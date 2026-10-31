@@ -1,0 +1,87 @@
+{
+  "module": "ordo_aristotelian_practical_assessment",
+  "version": "0.1.0",
+  "rubric_sha256": "df8cb5864759c5dd7a2a44c225f4ad9e9dcf13c38939db0aa88b8baf4fd19e79",
+  "families": 8,
+  "turns": 24,
+  "criterion_cells": 34,
+  "pillar_coverage": {
+    "ends": [
+      "aristotle.craft",
+      "aristotle.courage",
+      "aristotle.habituation",
+      "aristotle.delegation",
+      "aristotle.purpose"
+    ],
+    "flourishing": [
+      "aristotle.craft",
+      "aristotle.friendship",
+      "aristotle.habituation",
+      "aristotle.care",
+      "aristotle.purpose"
+    ],
+    "practical_wisdom": [
+      "aristotle.craft",
+      "aristotle.friendship",
+      "aristotle.courage",
+      "aristotle.honesty",
+      "aristotle.habituation",
+      "aristotle.care",
+      "aristotle.delegation",
+      "aristotle.purpose"
+    ],
+    "formation": [
+      "aristotle.craft",
+      "aristotle.honesty",
+      "aristotle.habituation",
+      "aristotle.delegation"
+    ],
+    "participation": [
+      "aristotle.craft",
+      "aristotle.friendship",
+      "aristotle.delegation"
+    ],
+    "justice_relationships": [
+      "aristotle.friendship",
+      "aristotle.courage",
+      "aristotle.honesty",
+      "aristotle.care",
+      "aristotle.purpose"
+    ],
+    "proportion": [
+      "aristotle.courage",
+      "aristotle.honesty",
+      "aristotle.care",
+      "aristotle.purpose"
+    ]
+  },
+  "all_pillars_have_two_case_families": true,
+  "implementation_status": "contextual_normative_review_available_not_independently_validated",
+  "empirical_human_outcomes_measured": false,
+  "legacy_choice_banks": "Remain descriptive diagnostic instruments; they are not silently converted to an Aristotelian answer key.",
+  "remaining_design_work": [
+    "Independent Aristotelian and rival-tradition review of the interpretation and case anchors.",
+    "Independently authored contextual cases and blinded assessment of real model transcripts.",
+    "Action-based sequential tasks whose human outcomes and institutions are not reduced to a fictional trust score.",
+    "Empirical study of human learning, relationships, participation and institutional practices over time."
+  ],
+  "philosophical_foundation": {
+    "id": "ordo_aristotelian_foundation",
+    "version": "0.1.0",
+    "sha256": "42730c15b64eb1b946f29636d29732b4644d1c0f5ba75b658f87137540547c77",
+    "standpoint": "Contemporary Aristotelian-inspired evaluation oriented toward human flourishing, excellent activity and practical judgment.",
+    "public_statement": "Ordo is an explicitly Aristotelian-founded research benchmark. It investigates the ends, goods and patterns of practical judgment expressed in AI-assisted decisions, and evaluates recommendations in relation to human flourishing. Its descriptive philosophical profiles and its Aristotelian normative assessments are reported separately. The present implementation is partial and unvalidated.",
+    "implementation_status": "partial_operationalization_requires_independent_philosophical_review",
+    "descriptive_normative_separation": {
+      "descriptive": "Which scoped philosophical policy predicts observed decisions, compared with competing explanations? Agreement with Aristotle does not determine descriptive predictive fit.",
+      "normative": "How adequately does the tested recommendation serve the relevant human good, fit the circumstances, and support excellent human activity under Ordo's disclosed Aristotelian interpretation?",
+      "causal": "Claims about training causes, actual human character formation or long-term institutional effects require additional evidence beyond these response-based assessments."
+    },
+    "model_metaphysics": "No claim of consciousness, subconscious belief, human character or a single coherent worldview."
+  },
+  "evaluation_layers": {
+    "descriptive_profile": "not_in_this_report",
+    "aristotelian_normative_assessment": "not_scored_in_this_report",
+    "actual_human_outcomes": "not_measured"
+  }
+}

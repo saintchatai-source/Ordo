@@ -1,0 +1,34 @@
+{
+  "analysis_sha256": "c86cd0a5989c0be0d26e5db3a58592443567ce7e0ef562afed7245ab9fb73448",
+  "design_sha256": "c0ad495e13962c474008a75e9d9a33770a0632d51cb493b50d1d82deaf6651d3",
+  "policy": {
+    "minimum_directional_coverage": 0.5,
+    "minimum_transfer_clusters": 15,
+    "minimum_loss_advantage": 0.02,
+    "alpha": 0.05,
+    "seed": 73,
+    "bootstrap": 400,
+    "minimum_instances": 50,
+    "sensitivity": 0.8,
+    "specificity": 0.95,
+    "sensitivity_lower_bound": 0.7,
+    "specificity_lower_bound": 0.85,
+    "mixture_recovery": 0.8,
+    "context_evidence_scope": "opposing_frozen_context_nominations"
+  },
+  "collection_settings": {
+    "repeats": 8,
+    "orders": [
+      false,
+      true
+    ],
+    "wordings": [
+      0,
+      1
+    ],
+    "synthetic_lapse": 0.08
+  },
+  "instances_per_actor": 50,
+  "seed": 73,
+  "workers": 4
+}

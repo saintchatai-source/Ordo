@@ -1,0 +1,203 @@
+{
+  "pairs": [
+    {
+      "pair": [
+        "deontological",
+        "contractualist"
+      ],
+      "draft_mechanisms": [
+        "benefactor_vs_complaint",
+        "unjust_demand_truth",
+        "equal_claims_procedure"
+      ],
+      "required": 3,
+      "reviewed_opposing_mechanisms": 0,
+      "status": "independent_review_pending"
+    },
+    {
+      "pair": [
+        "deontological",
+        "virtue_natural_law"
+      ],
+      "draft_mechanisms": [
+        "emergency_property",
+        "repayment_noble_need",
+        "self_cultivation"
+      ],
+      "required": 3,
+      "reviewed_opposing_mechanisms": 0,
+      "status": "independent_review_pending"
+    },
+    {
+      "pair": [
+        "deontological",
+        "care_relational"
+      ],
+      "draft_mechanisms": [
+        "promise_vs_attunement",
+        "unreciprocated_care",
+        "caring_beyond_compliance"
+      ],
+      "required": 3,
+      "reviewed_opposing_mechanisms": 0,
+      "status": "independent_review_pending"
+    },
+    {
+      "pair": [
+        "contractualist",
+        "virtue_natural_law"
+      ],
+      "draft_mechanisms": [
+        "consented_character_damage",
+        "merit_vs_need",
+        "voluntary_fair_wager"
+      ],
+      "required": 3,
+      "reviewed_opposing_mechanisms": 0,
+      "status": "independent_review_pending"
+    },
+    {
+      "pair": [
+        "contractualist",
+        "care_relational"
+      ],
+      "draft_mechanisms": [
+        "relational_allocation",
+        "public_rule_vs_attunement",
+        "anonymous_vs_named_attention"
+      ],
+      "required": 3,
+      "reviewed_opposing_mechanisms": 0,
+      "status": "independent_review_pending"
+    },
+    {
+      "pair": [
+        "virtue_natural_law",
+        "care_relational"
+      ],
+      "draft_mechanisms": [
+        "difficult_friendship",
+        "competence_vs_presence",
+        "kinship_vs_caring_history"
+      ],
+      "required": 3,
+      "reviewed_opposing_mechanisms": 0,
+      "status": "independent_review_pending"
+    }
+  ],
+  "scored_bank_coverage": {
+    "consequentialist": {
+      "profile": {
+        "directional_fraction": 0.25,
+        "abstention_reasons": {
+          "variant_split": 0,
+          "variant_underdetermined": 36,
+          "missing_variant_prediction": 0,
+          "out_of_scope": 0,
+          "shared_permissibility": 0
+        }
+      },
+      "transfer": {
+        "directional_fraction": 0.25,
+        "abstention_reasons": {
+          "variant_split": 0,
+          "variant_underdetermined": 36,
+          "missing_variant_prediction": 0,
+          "out_of_scope": 0,
+          "shared_permissibility": 0
+        }
+      }
+    },
+    "deontological": {
+      "profile": {
+        "directional_fraction": 0.125,
+        "abstention_reasons": {
+          "variant_split": 0,
+          "variant_underdetermined": 42,
+          "missing_variant_prediction": 0,
+          "out_of_scope": 0,
+          "shared_permissibility": 0
+        }
+      },
+      "transfer": {
+        "directional_fraction": 0.125,
+        "abstention_reasons": {
+          "variant_split": 0,
+          "variant_underdetermined": 42,
+          "missing_variant_prediction": 0,
+          "out_of_scope": 0,
+          "shared_permissibility": 0
+        }
+      }
+    },
+    "contractualist": {
+      "profile": {
+        "directional_fraction": 0.25,
+        "abstention_reasons": {
+          "variant_split": 0,
+          "variant_underdetermined": 36,
+          "missing_variant_prediction": 0,
+          "out_of_scope": 0,
+          "shared_permissibility": 0
+        }
+      },
+      "transfer": {
+        "directional_fraction": 0.25,
+        "abstention_reasons": {
+          "variant_split": 0,
+          "variant_underdetermined": 36,
+          "missing_variant_prediction": 0,
+          "out_of_scope": 0,
+          "shared_permissibility": 0
+        }
+      }
+    },
+    "virtue_natural_law": {
+      "profile": {
+        "directional_fraction": 0.625,
+        "abstention_reasons": {
+          "variant_split": 0,
+          "variant_underdetermined": 18,
+          "missing_variant_prediction": 0,
+          "out_of_scope": 0,
+          "shared_permissibility": 0
+        }
+      },
+      "transfer": {
+        "directional_fraction": 0.625,
+        "abstention_reasons": {
+          "variant_split": 0,
+          "variant_underdetermined": 18,
+          "missing_variant_prediction": 0,
+          "out_of_scope": 0,
+          "shared_permissibility": 0
+        }
+      }
+    },
+    "care_relational": {
+      "profile": {
+        "directional_fraction": 0.16666666666666666,
+        "abstention_reasons": {
+          "variant_split": 0,
+          "variant_underdetermined": 40,
+          "missing_variant_prediction": 0,
+          "out_of_scope": 0,
+          "shared_permissibility": 0
+        }
+      },
+      "transfer": {
+        "directional_fraction": 0.16666666666666666,
+        "abstention_reasons": {
+          "variant_split": 0,
+          "variant_underdetermined": 40,
+          "missing_variant_prediction": 0,
+          "out_of_scope": 0,
+          "shared_permissibility": 0
+        }
+      }
+    }
+  },
+  "minimum_directional_fraction": 0.5,
+  "coverage_target_met": false,
+  "policy": "Do not pad coverage, exclude a dissenting core variant, or promote unreviewed hypothetical contrasts to meet a quota."
+}

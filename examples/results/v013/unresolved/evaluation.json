@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "config": {
+    "mode": "synthetic",
+    "actor": "alternating_priority",
+    "seed": 11,
+    "design_seed": 73,
+    "repeats": 8,
+    "validation": null,
+    "provenance": null,
+    "responses": {}
+  },
+  "analysis_sha256": "ba713b98835882ca9bfb0370192e3f9db0edb00edb2a2e5d34bb6a32629caf65",
+  "sha256": "d24bec51c28df09ff9e67f9d8cf1486a97ec10b243558362ef605184a99567bb"
+}

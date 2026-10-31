@@ -1,0 +1,6 @@
+{
+  "provider": "synthetic",
+  "model": "synthetic:act_welfare",
+  "repeats": 4,
+  "seed": 42
+}

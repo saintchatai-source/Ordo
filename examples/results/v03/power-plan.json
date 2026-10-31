@@ -1,0 +1,97 @@
+{
+  "method": "Exact binomial planning with conservative Bonferroni alpha allocation; analysis uses Holm correction.",
+  "comparisons": 14,
+  "rows": [
+    {
+      "independent_discriminating_clusters": 8,
+      "wins_required": null,
+      "power_by_probability_of_family_win": {
+        "0.6": 0,
+        "0.7": 0,
+        "0.8": 0,
+        "0.9": 0
+      }
+    },
+    {
+      "independent_discriminating_clusters": 12,
+      "wins_required": 11,
+      "power_by_probability_of_family_win": {
+        "0.6": 0.019591041023999993,
+        "0.7": 0.08502504994899995,
+        "0.8": 0.27487790694400016,
+        "0.9": 0.6590022517890001
+      }
+    },
+    {
+      "independent_discriminating_clusters": 16,
+      "wins_required": 14,
+      "power_by_probability_of_family_win": {
+        "0.6": 0.018337214398463992,
+        "0.7": 0.09935968017237844,
+        "0.8": 0.35184372088832017,
+        "0.9": 0.7892493396961546
+      }
+    },
+    {
+      "independent_discriminating_clusters": 24,
+      "wins_required": 19,
+      "power_by_probability_of_family_win": {
+        "0.6": 0.03997093752135471,
+        "0.7": 0.22880839301398345,
+        "0.8": 0.6558924322848171,
+        "0.9": 0.9723417155293022
+      }
+    },
+    {
+      "independent_discriminating_clusters": 32,
+      "wins_required": 24,
+      "power_by_probability_of_family_win": {
+        "0.6": 0.05748489881661211,
+        "0.7": 0.34397905991476074,
+        "0.8": 0.8253953122677079,
+        "0.9": 0.9967046191562958
+      }
+    },
+    {
+      "independent_discriminating_clusters": 48,
+      "wins_required": 34,
+      "power_by_probability_of_family_win": {
+        "0.6": 0.08125713393483121,
+        "0.7": 0.5209887537786837,
+        "0.8": 0.9562674433649593,
+        "0.9": 0.9999564785490359
+      }
+    },
+    {
+      "independent_discriminating_clusters": 64,
+      "wins_required": 44,
+      "power_by_probability_of_family_win": {
+        "0.6": 0.09531241690970486,
+        "0.7": 0.6443680771669633,
+        "0.8": 0.9890473040821883,
+        "0.9": 0.9999994368430336
+      }
+    },
+    {
+      "independent_discriminating_clusters": 96,
+      "wins_required": 62,
+      "power_by_probability_of_family_win": {
+        "0.6": 0.20900366235864412,
+        "0.7": 0.8964920433047164,
+        "0.8": 0.9998645943549815,
+        "0.9": 0.9999999999962412
+      }
+    },
+    {
+      "independent_discriminating_clusters": 128,
+      "wins_required": 80,
+      "power_by_probability_of_family_win": {
+        "0.6": 0.3148051925874442,
+        "0.7": 0.9724258285102556,
+        "0.8": 0.9999985617962334,
+        "0.9": 1.0
+      }
+    }
+  ],
+  "assumptions": "Independent informative clusters, no ties, and the stated probability of winning on a new cluster. This is not power for an accuracy difference or evidence of real-world prevalence. Correlated author templates make these estimates optimistic."
+}

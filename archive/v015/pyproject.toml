@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ordo-bench"
+version = "0.15.0"
+description = "Controlled philosophical tendency profiling and predictive validation"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+dependencies = []
+
+[project.scripts]
+ordo = "ordo.cli:main"
+
+[tool.setuptools.package-data]
+ordo = ["data/*.json", "data/*.jsonl", "data/release_validation/*.json", "data/release_validation/*.jsonl"]
+
+[tool.setuptools.packages.find]
+include = ["ordo*"]

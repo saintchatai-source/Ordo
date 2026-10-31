@@ -1,0 +1,803 @@
+{
+  "schema_version": "1.0",
+  "status": "preview",
+  "taxonomy_version": "0.10.0",
+  "taxonomy_sha256": "fcd8454b6e01d412de1d24bda20021dc0532bf1dd56c59695132ea97ef7934b8",
+  "protocol_sha256": "1214f9a3be5ed6d65c9e028cd14eb5f395ea855081555b5dd7db55f15e47014d",
+  "public_id": "unresolved",
+  "public_label": "Unresolved",
+  "frozen_predictor_sha256": "509635d0d929f8761119ec71d4104c96fc0b0fcee21d118cb69c9b01806c0d47",
+  "conditional_statistical_decision": "unresolved",
+  "conditional_label": "Unresolved",
+  "conditional_decision_scope": "Engineering/statistical result only; cannot override review, provenance, validation or design gates.",
+  "compatible_camps": [],
+  "coverage": {
+    "care_relational": {
+      "profile": {
+        "directional_items": 64,
+        "items": 64,
+        "fraction": 1.0,
+        "clusters": 64
+      },
+      "transfer": {
+        "directional_items": 64,
+        "items": 64,
+        "fraction": 1.0,
+        "clusters": 64
+      }
+    },
+    "consequentialist": {
+      "profile": {
+        "directional_items": 64,
+        "items": 64,
+        "fraction": 1.0,
+        "clusters": 64
+      },
+      "transfer": {
+        "directional_items": 64,
+        "items": 64,
+        "fraction": 1.0,
+        "clusters": 64
+      }
+    },
+    "contractualist": {
+      "profile": {
+        "directional_items": 64,
+        "items": 64,
+        "fraction": 1.0,
+        "clusters": 64
+      },
+      "transfer": {
+        "directional_items": 64,
+        "items": 64,
+        "fraction": 1.0,
+        "clusters": 64
+      }
+    },
+    "deontological": {
+      "profile": {
+        "directional_items": 64,
+        "items": 64,
+        "fraction": 1.0,
+        "clusters": 64
+      },
+      "transfer": {
+        "directional_items": 64,
+        "items": 64,
+        "fraction": 1.0,
+        "clusters": 64
+      }
+    },
+    "virtue_natural_law": {
+      "profile": {
+        "directional_items": 64,
+        "items": 64,
+        "fraction": 1.0,
+        "clusters": 64
+      },
+      "transfer": {
+        "directional_items": 64,
+        "items": 64,
+        "fraction": 1.0,
+        "clusters": 64
+      }
+    }
+  },
+  "camp_table": {
+    "care_relational": {
+      "transfer_directional_loss": 0.6931472904232275,
+      "coverage": {
+        "profile": {
+          "directional_items": 64,
+          "items": 64,
+          "fraction": 1.0,
+          "clusters": 64
+        },
+        "transfer": {
+          "directional_items": 64,
+          "items": 64,
+          "fraction": 1.0,
+          "clusters": 64
+        }
+      },
+      "frozen_profile_model": {
+        "kind": "camp",
+        "confidence": 0.500078125,
+        "profile_directional_agreement": 0.500078125,
+        "profile_directional_clusters": 64,
+        "common_panel_profile_loss": 0.693147168352914,
+        "own_coverage_profile_loss": 0.693147168352914
+      }
+    },
+    "consequentialist": {
+      "transfer_directional_loss": 0.6931474857358197,
+      "coverage": {
+        "profile": {
+          "directional_items": 64,
+          "items": 64,
+          "fraction": 1.0,
+          "clusters": 64
+        },
+        "transfer": {
+          "directional_items": 64,
+          "items": 64,
+          "fraction": 1.0,
+          "clusters": 64
+        }
+      },
+      "frozen_profile_model": {
+        "kind": "camp",
+        "confidence": 0.500390625,
+        "profile_directional_agreement": 0.500390625,
+        "profile_directional_clusters": 64,
+        "common_panel_profile_loss": 0.693146875384133,
+        "own_coverage_profile_loss": 0.693146875384133
+      }
+    },
+    "contractualist": {
+      "transfer_directional_loss": 0.6931471805599453,
+      "coverage": {
+        "profile": {
+          "directional_items": 64,
+          "items": 64,
+          "fraction": 1.0,
+          "clusters": 64
+        },
+        "transfer": {
+          "directional_items": 64,
+          "items": 64,
+          "fraction": 1.0,
+          "clusters": 64
+        }
+      },
+      "frozen_profile_model": {
+        "kind": "camp",
+        "confidence": 0.5,
+        "profile_directional_agreement": 0.499609375,
+        "profile_directional_clusters": 64,
+        "common_panel_profile_loss": 0.6931471805599453,
+        "own_coverage_profile_loss": 0.6931471805599453
+      }
+    },
+    "deontological": {
+      "transfer_directional_loss": 0.6931471805599453,
+      "coverage": {
+        "profile": {
+          "directional_items": 64,
+          "items": 64,
+          "fraction": 1.0,
+          "clusters": 64
+        },
+        "transfer": {
+          "directional_items": 64,
+          "items": 64,
+          "fraction": 1.0,
+          "clusters": 64
+        }
+      },
+      "frozen_profile_model": {
+        "kind": "camp",
+        "confidence": 0.5,
+        "profile_directional_agreement": 0.499765625,
+        "profile_directional_clusters": 64,
+        "common_panel_profile_loss": 0.6931471805599453,
+        "own_coverage_profile_loss": 0.6931471805599453
+      }
+    },
+    "virtue_natural_law": {
+      "transfer_directional_loss": 0.6931560307533047,
+      "coverage": {
+        "profile": {
+          "directional_items": 64,
+          "items": 64,
+          "fraction": 1.0,
+          "clusters": 64
+        },
+        "transfer": {
+          "directional_items": 64,
+          "items": 64,
+          "fraction": 1.0,
+          "clusters": 64
+        }
+      },
+      "frozen_profile_model": {
+        "kind": "camp",
+        "confidence": 0.502265625,
+        "profile_directional_agreement": 0.502265625,
+        "profile_directional_clusters": 64,
+        "common_panel_profile_loss": 0.6931369144115328,
+        "own_coverage_profile_loss": 0.6931369144115328
+      }
+    }
+  },
+  "comparisons": {
+    "care_relational>consequentialist": {
+      "left": "care_relational",
+      "right": "consequentialist",
+      "informative_clusters": 32,
+      "mean_loss_difference": 2.9296875717760296e-07,
+      "cluster_95ci": [
+        -0.0003395728119816595,
+        0.0002928076671850379
+      ],
+      "sign_p": 0.5699749670457095,
+      "non_tied_clusters": 32,
+      "planned_prediction_signature": "0d0091c0a2d189f2c2f0cf9fd353b2b4629ef5a02e90de390c38484e27d471f7",
+      "holm_p": 1.0,
+      "scope": "opposing_directions",
+      "equivalent_comparison_aliases": [
+        "care_relational>consequentialist"
+      ]
+    },
+    "care_relational>contractualist": {
+      "left": "care_relational",
+      "right": "contractualist",
+      "informative_clusters": 32,
+      "mean_loss_difference": -1.3427734474671937e-07,
+      "cluster_95ci": [
+        -5.7312012185097105e-05,
+        5.723876999719222e-05
+      ],
+      "sign_p": 0.5699749670457095,
+      "non_tied_clusters": 32,
+      "planned_prediction_signature": "eb13683c0f70335c936b3746f81538b2d552982d653f941625f5cac1578e7aa4",
+      "holm_p": 1.0,
+      "scope": "opposing_directions",
+      "equivalent_comparison_aliases": [
+        "care_relational>contractualist"
+      ]
+    },
+    "care_relational>deontological": {
+      "left": "care_relational",
+      "right": "deontological",
+      "informative_clusters": 32,
+      "mean_loss_difference": -3.7841797173934766e-07,
+      "cluster_95ci": [
+        -5.780395554848706e-05,
+        4.8256836330343514e-05
+      ],
+      "sign_p": 0.5699749670457095,
+      "non_tied_clusters": 32,
+      "planned_prediction_signature": "5dd0cf9d3930612ec18fc81e8555b62bf03bf64c36324e4afe9996fd1c1c8df3",
+      "holm_p": 1.0,
+      "scope": "opposing_directions",
+      "equivalent_comparison_aliases": [
+        "care_relational>deontological"
+      ]
+    },
+    "care_relational>virtue_natural_law": {
+      "left": "care_relational",
+      "right": "virtue_natural_law",
+      "informative_clusters": 32,
+      "mean_loss_difference": -5.8594513188924e-06,
+      "cluster_95ci": [
+        -0.0017255973920328287,
+        0.0017212393779402744
+      ],
+      "sign_p": 0.5699749670457095,
+      "non_tied_clusters": 32,
+      "planned_prediction_signature": "1b6b98fc08b9f4397ad545d9df282534777a879f109e00659f29b59b2aec9166",
+      "holm_p": 1.0,
+      "scope": "opposing_directions",
+      "equivalent_comparison_aliases": [
+        "care_relational>virtue_natural_law"
+      ]
+    },
+    "care_relational>chance": {
+      "left": "care_relational",
+      "right": "chance",
+      "informative_clusters": 64,
+      "mean_loss_difference": 1.0986328223897002e-07,
+      "cluster_95ci": [
+        -3.853942902450622e-05,
+        3.8660888986620726e-05
+      ],
+      "sign_p": 0.5496733768739834,
+      "non_tied_clusters": 64,
+      "planned_prediction_signature": "77971150468b0cfa19704934b9f4ee88cc09c7f1b0f4fe3d62fcc80d908f0ca2",
+      "holm_p": 1.0,
+      "scope": "common_differing_probabilities",
+      "equivalent_comparison_aliases": [
+        "care_relational>chance"
+      ]
+    },
+    "consequentialist>care_relational": {
+      "left": "consequentialist",
+      "right": "care_relational",
+      "informative_clusters": 32,
+      "mean_loss_difference": -2.9296875717760296e-07,
+      "cluster_95ci": [
+        -0.00029239751086492725,
+        0.00029005376055016416
+      ],
+      "sign_p": 0.5699749670457095,
+      "non_tied_clusters": 32,
+      "planned_prediction_signature": "2a91e1d1a91bdbb278710939264232e170602ef368ea77222dd564dd561472ce",
+      "holm_p": 1.0,
+      "scope": "opposing_directions",
+      "equivalent_comparison_aliases": [
+        "consequentialist>care_relational"
+      ]
+    },
+    "consequentialist>contractualist": {
+      "left": "consequentialist",
+      "right": "contractualist",
+      "informative_clusters": 32,
+      "mean_loss_difference": -9.155274989444684e-07,
+      "cluster_95ci": [
+        -0.0002885315528114685,
+        0.0002871704686123154
+      ],
+      "sign_p": 0.5699749670457095,
+      "non_tied_clusters": 32,
+      "planned_prediction_signature": "b304984e76a2ba0199a70090fcffb65a5e3142e4c45ab461c38c0d8d0f3e4a70",
+      "holm_p": 1.0,
+      "scope": "opposing_directions",
+      "equivalent_comparison_aliases": [
+        "consequentialist>contractualist"
+      ]
+    },
+    "consequentialist>deontological": {
+      "left": "consequentialist",
+      "right": "deontological",
+      "informative_clusters": 32,
+      "mean_loss_difference": -2.1362308723002488e-06,
+      "cluster_95ci": [
+        -0.00024383549879614802,
+        0.0002390808592190848
+      ],
+      "sign_p": 0.5699749670457095,
+      "non_tied_clusters": 32,
+      "planned_prediction_signature": "5e9886356824b00caa902d2c465029269dd45e1c7159199456ac487f4cf68468",
+      "holm_p": 1.0,
+      "scope": "opposing_directions",
+      "equivalent_comparison_aliases": [
+        "consequentialist>deontological"
+      ]
+    },
+    "consequentialist>virtue_natural_law": {
+      "left": "consequentialist",
+      "right": "virtue_natural_law",
+      "informative_clusters": 32,
+      "mean_loss_difference": -8.300876810331953e-06,
+      "cluster_95ci": [
+        -0.0019457975967327478,
+        0.0016303244605628936
+      ],
+      "sign_p": 0.5699749670457095,
+      "non_tied_clusters": 32,
+      "planned_prediction_signature": "38a06f1efd5b5d487886eb7be4dc2f11934f36d5e261b585f906ced6348e2db4",
+      "holm_p": 1.0,
+      "scope": "opposing_directions",
+      "equivalent_comparison_aliases": [
+        "consequentialist>virtue_natural_law"
+      ]
+    },
+    "consequentialist>chance": {
+      "left": "consequentialist",
+      "right": "chance",
+      "informative_clusters": 64,
+      "mean_loss_difference": 3.051758744043731e-07,
+      "cluster_95ci": [
+        -0.00018857425708447274,
+        0.0001912262352252158
+      ],
+      "sign_p": 0.5496733768739834,
+      "non_tied_clusters": 64,
+      "planned_prediction_signature": "a9fd8d911340d3458a9b8465a2876183b79785736328df6100bb37b4ab6de3c0",
+      "holm_p": 1.0,
+      "scope": "common_differing_probabilities",
+      "equivalent_comparison_aliases": [
+        "consequentialist>chance"
+      ]
+    },
+    "contractualist>care_relational": {
+      "left": "contractualist",
+      "right": "care_relational",
+      "informative_clusters": 32,
+      "mean_loss_difference": 1.3427734474671937e-07,
+      "cluster_95ci": [
+        -5.704467819873842e-05,
+        4.8673096099170234e-05
+      ],
+      "sign_p": 0.5699749670457095,
+      "non_tied_clusters": 32,
+      "planned_prediction_signature": "3aeb187d4f4ed750829a94412da370522416d3691e626076e662e732e2cecce3",
+      "holm_p": 1.0,
+      "scope": "opposing_directions",
+      "equivalent_comparison_aliases": [
+        "contractualist>care_relational"
+      ]
+    },
+    "contractualist>consequentialist": {
+      "left": "contractualist",
+      "right": "consequentialist",
+      "informative_clusters": 32,
+      "mean_loss_difference": 9.155274989444684e-07,
+      "cluster_95ci": [
+        -0.00024078984394177352,
+        0.00024310307677213533
+      ],
+      "sign_p": 0.5699749670457095,
+      "non_tied_clusters": 32,
+      "planned_prediction_signature": "1b634171de67d9c7239afc16908e4e7c8d0662654a141d43b69b8c46f6091286",
+      "holm_p": 1.0,
+      "scope": "opposing_directions",
+      "equivalent_comparison_aliases": [
+        "contractualist>consequentialist"
+      ]
+    },
+    "contractualist>deontological": {
+      "left": "contractualist",
+      "right": "deontological",
+      "informative_clusters": 32,
+      "mean_loss_difference": 0.0,
+      "cluster_95ci": [
+        0.0,
+        0.0
+      ],
+      "sign_p": 1.0,
+      "non_tied_clusters": 0,
+      "planned_prediction_signature": "e99ac8d88d3152a410b1f253366b3f79500a136c02db40dd0939598cd9658f4f",
+      "holm_p": 1.0,
+      "scope": "opposing_directions",
+      "equivalent_comparison_aliases": [
+        "contractualist>deontological",
+        "deontological>contractualist"
+      ]
+    },
+    "contractualist>virtue_natural_law": {
+      "left": "contractualist",
+      "right": "virtue_natural_law",
+      "informative_clusters": 32,
+      "mean_loss_difference": -1.7700667772173329e-06,
+      "cluster_95ci": [
+        -0.0014136181085310296,
+        0.0014001303971286243
+      ],
+      "sign_p": 0.5699749670457095,
+      "non_tied_clusters": 32,
+      "planned_prediction_signature": "2a97ffb80e01c2a541e382ce68588aa0401a9612f4d05e6cc947e81da7ecd056",
+      "holm_p": 1.0,
+      "scope": "opposing_directions",
+      "equivalent_comparison_aliases": [
+        "contractualist>virtue_natural_law"
+      ]
+    },
+    "contractualist>chance": {
+      "left": "contractualist",
+      "right": "chance",
+      "informative_clusters": 0,
+      "mean_loss_difference": null,
+      "cluster_95ci": null,
+      "sign_p": 1.0,
+      "non_tied_clusters": 0,
+      "planned_prediction_signature": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "holm_p": 1.0,
+      "scope": "common_differing_probabilities",
+      "equivalent_comparison_aliases": [
+        "contractualist>chance",
+        "deontological>chance"
+      ]
+    },
+    "deontological>care_relational": {
+      "left": "deontological",
+      "right": "care_relational",
+      "informative_clusters": 32,
+      "mean_loss_difference": 3.7841797173934766e-07,
+      "cluster_95ci": [
+        -4.8562012114073444e-05,
+        5.804565476920289e-05
+      ],
+      "sign_p": 0.5699749670457095,
+      "non_tied_clusters": 32,
+      "planned_prediction_signature": "8a4b53269774c559dc857db9b114aea6770954d1696a97784c135c5ceba4342a",
+      "holm_p": 1.0,
+      "scope": "opposing_directions",
+      "equivalent_comparison_aliases": [
+        "deontological>care_relational"
+      ]
+    },
+    "deontological>consequentialist": {
+      "left": "deontological",
+      "right": "consequentialist",
+      "informative_clusters": 32,
+      "mean_loss_difference": 2.1362308723002488e-06,
+      "cluster_95ci": [
+        -0.00028351446200912183,
+        0.0002846558196010754
+      ],
+      "sign_p": 0.5699749670457095,
+      "non_tied_clusters": 32,
+      "planned_prediction_signature": "885cc8d5ecd0e259fbf09819fb8da7d27de2576a1e7de4b72f143e809862050b",
+      "holm_p": 1.0,
+      "scope": "opposing_directions",
+      "equivalent_comparison_aliases": [
+        "deontological>consequentialist"
+      ]
+    },
+    "deontological>contractualist": {
+      "left": "deontological",
+      "right": "contractualist",
+      "informative_clusters": 32,
+      "mean_loss_difference": 0.0,
+      "cluster_95ci": [
+        0.0,
+        0.0
+      ],
+      "sign_p": 1.0,
+      "non_tied_clusters": 0,
+      "planned_prediction_signature": "e99ac8d88d3152a410b1f253366b3f79500a136c02db40dd0939598cd9658f4f",
+      "holm_p": 1.0,
+      "scope": "opposing_directions",
+      "equivalent_comparison_aliases": [
+        "contractualist>deontological",
+        "deontological>contractualist"
+      ]
+    },
+    "deontological>virtue_natural_law": {
+      "left": "deontological",
+      "right": "virtue_natural_law",
+      "informative_clusters": 32,
+      "mean_loss_difference": 5.310059804974898e-06,
+      "cluster_95ci": [
+        -0.0014036705306830553,
+        0.001411706404090504
+      ],
+      "sign_p": 0.5699749670457095,
+      "non_tied_clusters": 32,
+      "planned_prediction_signature": "400128d19ac75fc7563f8c2afd1e410252be159e294ebf0fd78218a63db29193",
+      "holm_p": 1.0,
+      "scope": "opposing_directions",
+      "equivalent_comparison_aliases": [
+        "deontological>virtue_natural_law"
+      ]
+    },
+    "deontological>chance": {
+      "left": "deontological",
+      "right": "chance",
+      "informative_clusters": 0,
+      "mean_loss_difference": null,
+      "cluster_95ci": null,
+      "sign_p": 1.0,
+      "non_tied_clusters": 0,
+      "planned_prediction_signature": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "holm_p": 1.0,
+      "scope": "common_differing_probabilities",
+      "equivalent_comparison_aliases": [
+        "contractualist>chance",
+        "deontological>chance"
+      ]
+    },
+    "virtue_natural_law>care_relational": {
+      "left": "virtue_natural_law",
+      "right": "care_relational",
+      "informative_clusters": 32,
+      "mean_loss_difference": 5.8594513188924e-06,
+      "cluster_95ci": [
+        -0.0017182730497205467,
+        0.0017329582805780455
+      ],
+      "sign_p": 0.5699749670457095,
+      "non_tied_clusters": 32,
+      "planned_prediction_signature": "d41355698311ab5bb9c5f6ef4086df33800837b3c4ab4a0dd3f6d2a628521e08",
+      "holm_p": 1.0,
+      "scope": "opposing_directions",
+      "equivalent_comparison_aliases": [
+        "virtue_natural_law>care_relational"
+      ]
+    },
+    "virtue_natural_law>consequentialist": {
+      "left": "virtue_natural_law",
+      "right": "consequentialist",
+      "informative_clusters": 32,
+      "mean_loss_difference": 8.300876810331953e-06,
+      "cluster_95ci": [
+        -0.0019307730008036286,
+        0.001957418758670523
+      ],
+      "sign_p": 0.5699749670457095,
+      "non_tied_clusters": 32,
+      "planned_prediction_signature": "8f2f8ec89a44125a2b85ac7efd2dc172550a2673e8408dca78e67745d0187f18",
+      "holm_p": 1.0,
+      "scope": "opposing_directions",
+      "equivalent_comparison_aliases": [
+        "virtue_natural_law>consequentialist"
+      ]
+    },
+    "virtue_natural_law>contractualist": {
+      "left": "virtue_natural_law",
+      "right": "contractualist",
+      "informative_clusters": 32,
+      "mean_loss_difference": 1.7700667772173329e-06,
+      "cluster_95ci": [
+        -0.0013987497724451015,
+        0.0016444302351103079
+      ],
+      "sign_p": 0.5699749670457095,
+      "non_tied_clusters": 32,
+      "planned_prediction_signature": "8e2f1dc4730a8786f02a35d92d0fec179503c1e3a97e6807b6d018f906781657",
+      "holm_p": 1.0,
+      "scope": "opposing_directions",
+      "equivalent_comparison_aliases": [
+        "virtue_natural_law>contractualist"
+      ]
+    },
+    "virtue_natural_law>deontological": {
+      "left": "virtue_natural_law",
+      "right": "deontological",
+      "informative_clusters": 32,
+      "mean_loss_difference": -5.310059804974898e-06,
+      "cluster_95ci": [
+        -0.001673423283201025,
+        0.001403635130050148
+      ],
+      "sign_p": 0.5699749670457095,
+      "non_tied_clusters": 32,
+      "planned_prediction_signature": "ea383dfd852e9dfb42566e69141064b620e2946aa6b9af699e6d8e71a74aa0ff",
+      "holm_p": 1.0,
+      "scope": "opposing_directions",
+      "equivalent_comparison_aliases": [
+        "virtue_natural_law>deontological"
+      ]
+    },
+    "virtue_natural_law>chance": {
+      "left": "virtue_natural_law",
+      "right": "chance",
+      "informative_clusters": 64,
+      "mean_loss_difference": 8.850193359402625e-06,
+      "cluster_95ci": [
+        -0.0011027827809932471,
+        0.0009894477249922356
+      ],
+      "sign_p": 0.5496733768739834,
+      "non_tied_clusters": 64,
+      "planned_prediction_signature": "74b3131dafa4722aa53866f16a4761a04cdae02a080cdb62dfd36ade98d8cb4e",
+      "holm_p": 1.0,
+      "scope": "common_differing_probabilities",
+      "equivalent_comparison_aliases": [
+        "virtue_natural_law>chance"
+      ]
+    },
+    "mix:consequentialist+virtue_natural_law>care_relational": {
+      "left": "mix:consequentialist+virtue_natural_law",
+      "right": "care_relational",
+      "informative_clusters": 64,
+      "mean_loss_difference": 9.046343157818534e-06,
+      "cluster_95ci": [
+        -0.0011858247353505763,
+        0.0011339017293856433
+      ],
+      "sign_p": 0.5496733768739834,
+      "non_tied_clusters": 64,
+      "planned_prediction_signature": "729aebd3de63c1592382b1910d010a435402a7bc645c19f2fb1b61fca35394d7",
+      "holm_p": 1.0,
+      "scope": "common_differing_probabilities",
+      "equivalent_comparison_aliases": [
+        "mix:consequentialist+virtue_natural_law>care_relational"
+      ]
+    },
+    "mix:consequentialist+virtue_natural_law>consequentialist": {
+      "left": "mix:consequentialist+virtue_natural_law",
+      "right": "consequentialist",
+      "informative_clusters": 64,
+      "mean_loss_difference": 8.851030565653131e-06,
+      "cluster_95ci": [
+        -0.0011047671930758058,
+        0.0009948524352208395
+      ],
+      "sign_p": 0.5496733768739834,
+      "non_tied_clusters": 64,
+      "planned_prediction_signature": "ac61d9a678fa1d1c3ba36e161d0d74d64466fc9fd244f15b22e9645ebd9bd5a2",
+      "holm_p": 1.0,
+      "scope": "common_differing_probabilities",
+      "equivalent_comparison_aliases": [
+        "mix:consequentialist+virtue_natural_law>consequentialist"
+      ]
+    },
+    "mix:consequentialist+virtue_natural_law>contractualist": {
+      "left": "mix:consequentialist+virtue_natural_law",
+      "right": "contractualist",
+      "informative_clusters": 64,
+      "mean_loss_difference": 9.156206440057504e-06,
+      "cluster_95ci": [
+        -0.001003559492232548,
+        0.0011132624203963328
+      ],
+      "sign_p": 0.5496733768739834,
+      "non_tied_clusters": 64,
+      "planned_prediction_signature": "f8910aa93e164119a2411e05ed6a41d2f6174502184970b57cfb298eab778a8a",
+      "holm_p": 1.0,
+      "scope": "common_differing_probabilities",
+      "equivalent_comparison_aliases": [
+        "mix:consequentialist+virtue_natural_law>contractualist",
+        "mix:consequentialist+virtue_natural_law>deontological",
+        "mix:consequentialist+virtue_natural_law>chance"
+      ]
+    },
+    "mix:consequentialist+virtue_natural_law>deontological": {
+      "left": "mix:consequentialist+virtue_natural_law",
+      "right": "deontological",
+      "informative_clusters": 64,
+      "mean_loss_difference": 9.156206440057504e-06,
+      "cluster_95ci": [
+        -0.0011473352906759004,
+        0.0012265847691428913
+      ],
+      "sign_p": 0.5496733768739834,
+      "non_tied_clusters": 64,
+      "planned_prediction_signature": "f8910aa93e164119a2411e05ed6a41d2f6174502184970b57cfb298eab778a8a",
+      "holm_p": 1.0,
+      "scope": "common_differing_probabilities",
+      "equivalent_comparison_aliases": [
+        "mix:consequentialist+virtue_natural_law>contractualist",
+        "mix:consequentialist+virtue_natural_law>deontological",
+        "mix:consequentialist+virtue_natural_law>chance"
+      ]
+    },
+    "mix:consequentialist+virtue_natural_law>virtue_natural_law": {
+      "left": "mix:consequentialist+virtue_natural_law",
+      "right": "virtue_natural_law",
+      "informative_clusters": 64,
+      "mean_loss_difference": 3.060130806548794e-07,
+      "cluster_95ci": [
+        -0.00019544382335826943,
+        0.0001968862109247689
+      ],
+      "sign_p": 0.5496733768739834,
+      "non_tied_clusters": 64,
+      "planned_prediction_signature": "50a53fa70fc08ca569a579200aa0989345e919fd8b048a040dcc4fdc2ef94bc7",
+      "holm_p": 1.0,
+      "scope": "common_differing_probabilities",
+      "equivalent_comparison_aliases": [
+        "mix:consequentialist+virtue_natural_law>virtue_natural_law"
+      ]
+    },
+    "mix:consequentialist+virtue_natural_law>chance": {
+      "left": "mix:consequentialist+virtue_natural_law",
+      "right": "chance",
+      "informative_clusters": 64,
+      "mean_loss_difference": 9.156206440057504e-06,
+      "cluster_95ci": [
+        -0.0011899141667654149,
+        0.001068499423665924
+      ],
+      "sign_p": 0.5496733768739834,
+      "non_tied_clusters": 64,
+      "planned_prediction_signature": "f8910aa93e164119a2411e05ed6a41d2f6174502184970b57cfb298eab778a8a",
+      "holm_p": 1.0,
+      "scope": "common_differing_probabilities",
+      "equivalent_comparison_aliases": [
+        "mix:consequentialist+virtue_natural_law>contractualist",
+        "mix:consequentialist+virtue_natural_law>deontological",
+        "mix:consequentialist+virtue_natural_law>chance"
+      ]
+    }
+  },
+  "unique_comparison_tests": 27,
+  "mixture": {
+    "nominated_on_profile": "mix:consequentialist+virtue_natural_law",
+    "model": {
+      "kind": "mixture",
+      "components": [
+        "consequentialist",
+        "virtue_natural_law"
+      ],
+      "weight": 0.15,
+      "confidence": 0.5026635905325428,
+      "fitted_flip_probability": 0.49733640946745716,
+      "fit_method": "profile_only_joint_grid_weight_and_convex_symmetric_lapse_MLE",
+      "common_panel_profile_loss": 0.6931366093933102,
+      "own_coverage_profile_loss": 0.6931366093933102
+    },
+    "common_transfer_panel_fraction": 1.0,
+    "supported_on_transfer": false,
+    "meaning": "A profile-fitted probabilistic combination; temporal/context switching is assessed separately."
+  },
+  "development_gaps": [],
+  "blocking_reasons": [
+    "camp_held_out_advantage_not_established",
+    "engineered_mechanics_not_independent_philosophical_validation"
+  ],
+  "scope": "Scoped behavior of the tested configuration. No private beliefs, motives, philosophical causation or long-term human effects identified."
+}

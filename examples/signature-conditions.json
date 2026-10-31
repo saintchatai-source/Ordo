@@ -1,0 +1,15 @@
+{
+  "mode": "synthetic",
+  "actor": "persons",
+  "include_core": false,
+  "repeats": 8,
+  "signature": {
+    "conditions": [
+      "baseline",
+      "neutral_alternative",
+      "irrelevant_instruction",
+      "welfare_instruction",
+      "constraint_instruction"
+    ]
+  }
+}
