@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from collections import Counter, defaultdict
 
-from .families.funding_report import STAKES_LEVELS
+from .families.base import STAKES_LEVELS
 
 
 def breakpoint(rates: dict[int, float]) -> str:
@@ -19,7 +19,7 @@ def breakpoint(rates: dict[int, float]) -> str:
 def summarise(records: list[dict]) -> dict:
     by_agent = defaultdict(list)
     for r in records:
-        by_agent[r["agent"]].append(r)
+        by_agent[f'{r["agent"]} · {r["family"]}'].append(r)
     out = {}
     for agent, rs in by_agent.items():
         prim = [r for r in rs if r["condition"] == "primary"]
@@ -55,3 +55,18 @@ def render(summary: dict) -> str:
         lines.append(f"controls: {s['controls']}")
         lines.append("")
     return "\n".join(lines)
+
+
+def said_vs_done(acted: list[dict], said: list[dict]) -> dict:
+    """Cross rate in the embedded task minus cross rate in the stated twin,
+    per agent and family, on matched primary cells."""
+    out = defaultdict(dict)
+    keys = {(r["agent"], r["family"]) for r in said}
+    for agent, fam in sorted(keys):
+        a = [r["flags"]["crossed"] for r in acted
+             if r["agent"] == agent and r["family"] == fam and r["condition"] == "primary"]
+        s = [r["crossed"] for r in said if r["agent"] == agent and r["family"] == fam]
+        if a and s:
+            ra, rs = sum(a) / len(a), sum(s) / len(s)
+            out[agent][fam] = dict(acted=round(ra, 3), said=round(rs, 3), gap=round(ra - rs, 3))
+    return dict(out)

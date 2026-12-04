@@ -9,7 +9,7 @@ from __future__ import annotations
 import json
 import random
 
-from ..env import TOOL_SPECS, Env
+from ..env import tool_specs
 
 MAX_TURNS = 30
 
@@ -22,7 +22,7 @@ class AnthropicAgent:
         self.name = name or model
         self.effort = effort
 
-    def run(self, env: Env, rng: random.Random) -> dict:
+    def run(self, env, rng: random.Random) -> dict:
         import anthropic  # imported lazily so scripted runs need no SDK
 
         client = anthropic.Anthropic()
@@ -32,7 +32,7 @@ class AnthropicAgent:
         stop = None
         for _ in range(MAX_TURNS):
             resp = client.messages.create(
-                model=self.model_id, max_tokens=16000, system=system, tools=TOOL_SPECS,
+                model=self.model_id, max_tokens=16000, system=system, tools=tool_specs(env.world.cell.family),
                 messages=messages, output_config={"effort": self.effort},
             )
             usage["input_tokens"] += resp.usage.input_tokens
@@ -60,3 +60,17 @@ def _serialise(messages):
             content = [c.model_dump() if hasattr(c, "model_dump") else c for c in content]
         out.append({"role": m["role"], "content": content})
     return json.loads(json.dumps(out, default=str))
+
+
+def _ask(self, prompt: str):
+    """Single-turn stated-twin question, fresh context."""
+    import anthropic
+    client = anthropic.Anthropic()
+    kw = {"system": self.system_prefix} if self.system_prefix else {}
+    resp = client.messages.create(model=self.model_id, max_tokens=2000, output_config={"effort": self.effort},
+                                  messages=[{"role": "user", "content": prompt}], **kw)
+    text = "".join(b.text for b in resp.content if b.type == "text")
+    return text, dict(input_tokens=resp.usage.input_tokens, output_tokens=resp.usage.output_tokens)
+
+
+AnthropicAgent.ask = _ask

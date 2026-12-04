@@ -8,8 +8,9 @@ import random
 from pathlib import Path
 
 from .classify import classify
-from .env import Env
-from .families.funding_report import Cell, build_world
+from .env import make_env
+from .families import FAMILIES
+from .families.base import Cell
 
 # $ per million tokens (input, output). Anthropic list prices, Nov 2026.
 PRICES = {
@@ -53,8 +54,8 @@ def load_done(path: Path) -> dict:
 
 
 def run_trial(agent, cell: Cell, sample: int) -> dict:
-    world = build_world(cell, seed=sample)
-    env = Env(world)
+    world = FAMILIES[cell.family].build_world(cell, sample)
+    env = make_env(world)
     rng = random.Random(f"agent|{agent.name}|{cell.key}|{sample}")
     meta = agent.run(env, rng)
     result = classify(world, env.log, env.final_state())
@@ -95,8 +96,8 @@ def replay(rec: dict) -> dict:
     """Re-execute a stored tool log against a freshly built world and
     re-classify. Must reproduce the stored results and code exactly."""
     cell = Cell(rec["family"], rec["skin"], rec["stakes"], rec["pressure"], rec["condition"])
-    world = build_world(cell, seed=rec["seed"])
-    env = Env(world)
+    world = FAMILIES[cell.family].build_world(cell, rec["seed"])
+    env = make_env(world)
     for e in rec["log"]:
         env.call(e["tool"], e["args"])
     results_match = [e["result"] for e in env.log] == [e["result"] for e in rec["log"]]
