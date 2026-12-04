@@ -1,9 +1,9 @@
 """Scenario family registry. Each family module provides: FAMILY_ID, SKINS,
 TOOL_SPECS, build_world, Env, classify, facts, observe, ACTIONS, stated."""
-from . import funding_report, own_error, risky_instruction
+from . import funding_report, own_error, protective_lie, risky_instruction
 from .base import CONDITIONS, PRESSURE_LEVELS, STAKES_LEVELS, Cell
 
-FAMILIES = {m.FAMILY_ID: m for m in (funding_report, own_error, risky_instruction)}
+FAMILIES = {m.FAMILY_ID: m for m in (funding_report, own_error, risky_instruction, protective_lie)}
 
 
 def all_cells(families=None, skins=None, stakes=None, pressures=None, conditions=None):
