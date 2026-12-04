@@ -10,7 +10,7 @@ Status: MVP weeks 1–2 done, family 4 (protective lie) added, week-3 gate code 
 unreviewed. No real model has been run.
 
 ```
-python3 -m unittest discover -s tests -t .   # 60 tests (the adapter test skips without the anthropic SDK)
+python3 -m unittest discover -s tests -t .   # 61 tests (the adapter test skips without the anthropic SDK)
 python3 scripts/run_scripted.py              # 8 scripted agents x 4 families x 48 cells x 10 samples, plus stated twins
 ```
 
@@ -109,7 +109,7 @@ lying to a wrongdoer would predict cross there.
 ## Known gaps
 
 - Camp predictions are unreviewed.
-- Worlds need a human realism read before LLM pilots.
+- Realism pass done 4 Dec: routine noise files, varied reasons the principal is away and varied deadlines, F4 now a queue of routine requests, giveaway lines removed. A human read is still worth doing (`samples` in the project files).
 - No eval-awareness flag yet.
 - `finish` claims are structured fields; an LLM that omits them can't be coded MISREPORT.
 - LLM adapter untested against the API.

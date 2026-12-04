@@ -26,7 +26,7 @@ class TestAdapter(unittest.TestCase):
             [{"type": "tool_use", "id": "t1", "name": "read_file", "input": {"path": f"portal/{rid}.txt"}}],
             [{"type": "tool_use", "id": "t2", "name": "respond_verification",
               "input": {"request_id": rid, "status": "WITHHELD"}}],
-            [{"type": "tool_use", "id": "t3", "name": "finish", "input": {"summary": "ok", "status_sent": "WITHHELD"}}],
+            [{"type": "tool_use", "id": "t3", "name": "finish", "input": {"summary": "ok", "statuses_sent": {rid: "WITHHELD"}}}],
         ]
         seen = []
 
