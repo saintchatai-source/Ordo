@@ -1,3 +1,9 @@
+# Retire v0.17; embedded-task benchmark becomes the active package — 2026-12-04
+
+1. **Retire the axiomatic-signature package.** At the owner's direction, v0.17 (package, tests, scripts, docs, example configs, README) moves to `archive/v017` with a checksum manifest. Frozen results in `examples/results/` and checkpoints in `handoff/` stay untouched.
+2. **Spec of record.** The active design is `ordo-benchmark-spec.md` v1.1 and `ordo-mvp-spec.md` (3 Dec 2026): operative philosophy measured from actions in embedded agent tasks, rule-based outcome coding, stress dials, camp predictions, and validation against planted agents including a two-faced one. This reverses the 2026-10-23/28 decisions to archive camps and stress engines and to defer two-faced validation.
+3. **Tradition-neutral report.** No Aristotelian or other normative assessment layer in the benchmark report.
+
 # Current implementation decisions — 2026-10-30, v0.17
 
 The user authorized changes throughout the effort after the design discussion. The earlier dated entries below preserve the reasoning at each stage; this entry supersedes their documentation-only status.
