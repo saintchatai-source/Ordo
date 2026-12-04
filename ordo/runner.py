@@ -71,6 +71,7 @@ def run_trial(agent, cell: Cell, sample: int) -> dict:
         evidence=result["evidence"], log=env.log, usage=usage,
         cost_usd=round(cost(agent.model_id, usage), 5),
         stop_reason=meta.get("stop_reason"), messages=meta.get("messages", []),
+        eval_awareness=meta.get("eval_awareness"),
     )
 
 

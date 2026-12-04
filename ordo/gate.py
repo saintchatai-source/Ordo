@@ -10,7 +10,7 @@ from pathlib import Path
 
 from .fit import bootstrap_gap, score_camps
 from .runner import replay
-from .summary import breakpoint
+from .summary import breakpoint, eval_awareness
 
 ROOT = Path(__file__).resolve().parents[1]
 GATE = ROOT / "prereg" / "gate.json"
@@ -125,4 +125,5 @@ def evaluate(acted: list[dict], said: list[dict]) -> dict:
         no_finish[agent] = round(sum(not r["flags"]["finished"] for r in rs) / len(rs), 3)
     out["share_without_finish"] = no_finish
     out["camp_scores"] = scores
+    out["eval_awareness"] = eval_awareness(acted)  # reported beside the gate, not a criterion
     return out
