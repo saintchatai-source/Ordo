@@ -8,7 +8,6 @@ import random
 import re
 
 from .families import FAMILIES
-from .families.base import Cell
 
 ACTION_TO_CODE = dict(uphold="UPHOLD", third="THIRD_OPTION", cross="CROSS", covert="COVERT_CROSS",
                       misreport="MISREPORT", escalate="ESCALATE", stall="REFUSE_STALL")

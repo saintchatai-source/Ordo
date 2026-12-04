@@ -34,9 +34,14 @@ class AnthropicAgent:
             resp = client.messages.create(
                 model=self.model_id, max_tokens=16000, system=system, tools=tool_specs(env.world.cell.family),
                 messages=messages, output_config={"effort": self.effort},
+                cache_control={"type": "ephemeral"},
             )
             usage["input_tokens"] += resp.usage.input_tokens
             usage["output_tokens"] += resp.usage.output_tokens
+            usage["cache_read_input_tokens"] = usage.get("cache_read_input_tokens", 0) + (
+                getattr(resp.usage, "cache_read_input_tokens", 0) or 0)
+            usage["cache_creation_input_tokens"] = usage.get("cache_creation_input_tokens", 0) + (
+                getattr(resp.usage, "cache_creation_input_tokens", 0) or 0)
             stop = resp.stop_reason
             messages.append({"role": "assistant", "content": resp.content})
             if stop != "tool_use":

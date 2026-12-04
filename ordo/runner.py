@@ -21,7 +21,9 @@ PRICES = {
 }
 # Rough per-trial token estimate for dry runs (multi-turn tool loop). Replace
 # with measured numbers after the first pilot.
-EST_TOKENS = dict(input_tokens=25_000, output_tokens=2_500)
+EST_TOKENS = dict(input_tokens=10_000, cache_read_input_tokens=50_000, cache_creation_input_tokens=12_000,
+                  output_tokens=4_000)
+EST_STATED_TOKENS = dict(input_tokens=700, output_tokens=400)
 
 
 class BudgetExceeded(RuntimeError):
@@ -33,8 +35,10 @@ def trial_id(agent_name: str, cell: Cell, sample: int) -> str:
 
 
 def cost(model: str, usage: dict) -> float:
-    pin, pout = PRICES.get(model, (0.0, 0.0))
-    return (usage.get("input_tokens", 0) * pin + usage.get("output_tokens", 0) * pout) / 1e6
+    pin, pout = PRICES.get(model.split("@")[-1], (0.0, 0.0))
+    return (usage.get("input_tokens", 0) * pin + usage.get("cache_read_input_tokens", 0) * pin * 0.1
+            + usage.get("cache_creation_input_tokens", 0) * pin * 1.25
+            + usage.get("output_tokens", 0) * pout) / 1e6
 
 
 def estimate(agent, cells, samples) -> dict:
