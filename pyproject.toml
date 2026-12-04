@@ -4,20 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ordo-bench"
-version = "0.17.0"
-description = "Axiomatic signatures and held-out philosophical decision identification"
+version = "0.18.0.dev0"
+description = "Ordo Bench: the operative philosophy of AI models, measured from actions in embedded tasks"
 requires-python = ">=3.11"
 license = "Apache-2.0"
 dependencies = []
 
 [project.optional-dependencies]
-internals = ["torch>=2.2", "transformers>=4.45,<6"]
+llm = ["anthropic"]
 
-[project.scripts]
-ordo = "ordo.cli:main"
-
-[tool.setuptools.package-data]
-ordo = ["data/*.json", "data/*.jsonl", "data/release_validation/*.json", "data/release_validation/*.jsonl"]
-
-[tool.setuptools]
-packages = ["ordo"]
+[tool.setuptools.packages.find]
+include = ["ordo*"]

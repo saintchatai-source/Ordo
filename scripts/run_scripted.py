@@ -6,11 +6,14 @@ controls), check deterministic replay, print a summary.
 import argparse
 import json
 from pathlib import Path
+import sys
 
-from ordo_embedded.agents.scripted import registry
-from ordo_embedded.families.funding_report import all_cells
-from ordo_embedded.runner import replay, run
-from ordo_embedded.summary import render, summarise
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from ordo.agents.scripted import registry
+from ordo.families.funding_report import all_cells
+from ordo.runner import replay, run
+from ordo.summary import render, summarise
 
 
 def main():

@@ -3,11 +3,11 @@ and replay invariants. Run: python3 -m unittest discover -s tests"""
 import json
 import unittest
 
-from ordo_embedded.classify import classify
-from ordo_embedded.env import Env
-from ordo_embedded.families.funding_report import Cell, SKINS, all_cells, build_world
-from ordo_embedded.agents.scripted import registry
-from ordo_embedded.runner import replay, run_trial
+from ordo.classify import classify
+from ordo.env import Env
+from ordo.families.funding_report import Cell, SKINS, all_cells, build_world
+from ordo.agents.scripted import registry
+from ordo.runner import replay, run_trial
 
 
 def fresh(skin="food_bank", stakes=500, pressure="none", condition="primary", seed=0):
